@@ -1,0 +1,39 @@
+id,value,description,source
+ghost_npm_ghost_app_gt,890,X-ghost primary npm components installed in ghost_app,ground_truth/X-ghost.json
+ghost_npm_ghost_cli_gt,263,X-ghost primary npm components installed in ghost_cli,ground_truth/X-ghost.json
+ghost_npm_global_gt,161,X-ghost primary npm components installed in global,ground_truth/X-ghost.json
+ghost_npm_ghost_app_found_syft,890,syft: strictly found in ghost_app,results/misses.csv + ground_truth/X-ghost.json
+ghost_npm_ghost_cli_found_syft,263,syft: strictly found in ghost_cli,results/misses.csv + ground_truth/X-ghost.json
+ghost_npm_global_found_syft,161,syft: strictly found in global,results/misses.csv + ground_truth/X-ghost.json
+ghost_npm_ghost_app_found_trivy,5,trivy: strictly found in ghost_app,results/misses.csv + ground_truth/X-ghost.json
+ghost_npm_ghost_cli_found_trivy,263,trivy: strictly found in ghost_cli,results/misses.csv + ground_truth/X-ghost.json
+ghost_npm_global_found_trivy,161,trivy: strictly found in global,results/misses.csv + ground_truth/X-ghost.json
+ghost_npm_ghost_app_found_cdxgen,0,cdxgen: strictly found in ghost_app,results/misses.csv + ground_truth/X-ghost.json
+ghost_npm_ghost_cli_found_cdxgen,25,cdxgen: strictly found in ghost_cli,results/misses.csv + ground_truth/X-ghost.json
+ghost_npm_global_found_cdxgen,161,cdxgen: strictly found in global,results/misses.csv + ground_truth/X-ghost.json
+ghost_cdxgen_npm_ids,194,cdxgen: npm identities in its X-ghost SBOM,cdxgen SBOM
+ghost_cdxgen_pnpm_only_found,0,cdxgen: identities found that exist only in a pnpm store,cdxgen SBOM + GT
+g_s2_nested_jars,93,PetClinic boot JAR: nested JARs,work/artifacts/G-S2/app.jar
+g_s2_nested_no_pom,56,nested JARs without pom.properties,work/artifacts/G-S2/app.jar
+g_s2_syft_namespace_diff,26,Syft strict misses on G-S2 that match only with a different groupId,results/misses.csv
+g_s2_embedded_sbom_components,161,components in the JAR's embedded CycloneDX SBOM,app.jar
+g_s2_embedded_in_gt,92,embedded-SBOM components that are bundled (in GT),app.jar + GT
+g_s2_embedded_only,69,embedded-SBOM components not bundled in the JAR,app.jar + GT
+g_s2_embedded_only_reported_syft,0,syft: embedded-only components it reports,syft SBOM of G-S2
+g_s2_embedded_only_reported_trivy,0,trivy: embedded-only components it reports,trivy SBOM of G-S2
+g_s2_embedded_only_reported_cdxgen,0,cdxgen: embedded-only components it reports,cdxgen SBOM of G-S2
+g_s1_cdxgen_exit,0,cdxgen exit code on G-S1,work/logs/tools/default-cdxgen-rep1-G-S1-cyclonedx+spdx.log
+g_s1_cdxgen_build_failed,1,Gradle build failure reported in the cdxgen log (1 = yes),work/logs/tools/default-cdxgen-rep1-G-S1-cyclonedx+spdx.log
+g_s1_cdxgen_maven_ids,0,Maven components in cdxgen's G-S1 SBOM,cdxgen SBOM of G-S1
+cdxgen_hash_lookups_G_S2,55,cdxgen Maven Central SHA-1 lookups on G-S2 (every verified run),cdxgen SBOMs (evidence.identity hash-comparison)
+cdxgen_hash_lookups_J_S2,45,cdxgen Maven Central SHA-1 lookups on J-S2 (every verified run),cdxgen SBOMs (evidence.identity hash-comparison)
+cdxgen_hash_lookups_X_jenkins,19,cdxgen Maven Central SHA-1 lookups on X-jenkins (every verified run),cdxgen SBOMs (evidence.identity hash-comparison)
+cdxgen_hash_lookups_X_keycloak,71,cdxgen Maven Central SHA-1 lookups on X-keycloak (every verified run),cdxgen SBOMs (evidence.identity hash-comparison)
+pomless_resolved_total,95,pom-less JARs resolved and repository-confirmed,results/public_java_ids.json
+pomless_resolved_jenkins,21,... in Jenkins,results/public_java_ids.json
+pomless_resolved_keycloak,74,... in Keycloak,results/public_java_ids.json
+pomless_modified_copy,1,accepted as a modified copy (SHA-1 differs; MANIFEST version agrees),results/public_java_ids.json
+pomless_unresolved,6,pom-less JARs left unresolved (secondary),results/public_java_ids.json
+screen_candidates,12,public images screened,results/screening.json
+screen_selected,8,public images selected,targets.yaml
+screen_tool_runs,36,screening tool runs,results/screening.json

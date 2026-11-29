@@ -1,0 +1,11 @@
+id,value,description,source
+pnpm_pkgjson_ghost_app_hardlink,1302,package.json files under .pnpm stored as hardlink entries (ghost_app),work/images/X-ghost.tar (layer tars)
+pnpm_pkgjson_ghost_app_regular,20,package.json files under .pnpm stored as regular entries (ghost_app),work/images/X-ghost.tar (layer tars)
+pnpm_pkgjson_ghost_cli_hardlink,24,package.json files under .pnpm stored as hardlink entries (ghost_cli),work/images/X-ghost.tar (layer tars)
+pnpm_pkgjson_ghost_cli_regular,279,package.json files under .pnpm stored as regular entries (ghost_cli),work/images/X-ghost.tar (layer tars)
+probe_syft_regular_pkg,1,syft reports regular-pkg (1 = yes),variants/probes/npm-hardlink
+probe_syft_linked_pkg,1,syft reports linked-pkg (1 = yes),variants/probes/npm-hardlink
+probe_trivy_regular_pkg,1,trivy reports regular-pkg (1 = yes),variants/probes/npm-hardlink
+probe_trivy_linked_pkg,0,trivy reports linked-pkg (1 = yes),variants/probes/npm-hardlink
+probe_cdxgen_regular_pkg,1,cdxgen reports regular-pkg (1 = yes),variants/probes/npm-hardlink
+probe_cdxgen_linked_pkg,0,cdxgen reports linked-pkg (1 = yes),variants/probes/npm-hardlink

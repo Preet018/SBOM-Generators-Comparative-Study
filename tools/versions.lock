@@ -9,3 +9,6 @@ GRYPE_IMAGE=anchore/grype@sha256:661583704a253c0448ed63998b5ea2cd9d5a76ee71eedc4
 # Grype DB: schema v6.1.10, built 2026-11-22T06:19:59Z (vulnerability-db_v6.1.10_2026-11-22T00:23:04Z), GRYPE_DB_AUTO_UPDATE=false
 # Trivy vulnerability DB: version 2, UpdatedAt 2026-11-23 01:05:17 UTC (scans run with --skip-db-update --offline-scan)
 # Trivy Java DB (SBOM generation): version 1, UpdatedAt 2026-11-22 00:57:27 UTC (--skip-java-db-update)
+
+# Paper build (scripts/build_paper.py): TeX Live 2026, latexmk 4.89 (pulled 26 Nov 2026)
+TEXLIVE_IMAGE=texlive/texlive@sha256:b20c42c2a5b1be892c26e6d3b896e9aa20350528ddd0d4444d23e5925ea1545d  # texlive/texlive:latest-full, created 2026-11-22

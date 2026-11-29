@@ -1,0 +1,54 @@
+\section{Discussion}\label{sec:discussion}
+
+\subsection{No best generator, but a good combination}
+
+The question practitioners ask most often, which generator to use, has no single answer for container images. The tools rank differently depending on whether components or images are counted, and a single image with a pnpm installation was enough to reverse the pooled order. What the data do show is that the tools fail in different places. A component found by any of the tools usually comes with a correct identity, and the tools' blind spots overlap only partly. Merging the SBOMs of Syft and cdxgen, that is, taking the union of their components, raises image recall to \RecUnionSyftCdxgenImg{}, against \RecImgSyft{} for the best single tool, at a strict precision of \PrecUnionSyftCdxgenImg{}. Adding Trivy to this pair finds almost nothing new (\RecUnionAllImg{} for all three), Of the \NMissAllImg{} components that remain missed, the largest group are the Rust crates of the distroless Python image, which only cdxgen reads but which it misses there because the packages lie outside \texttt{site-packages}; the rest are the shared blind spots of RQ3 and a few runtimes installed from archives. The merged SBOM does contain some components twice, typically a Java library under Syft's guessed group and under its correct group, which a consumer could remove, for example by preferring the identity that a tool confirmed through the file's hash.
+
+On source trees and artifacts, combining tools does not help: all three together reach \RecUnionAllSrc{}, essentially cdxgen's own \RecSrcCdxgen{}. Here most misses do not come from detection gaps but from what the project files do not say, such as a missing lockfile, unpinned requirements or dependency scopes that the tools exclude by default.
+
+\subsection{Where an SBOM is generated matters}
+
+The CISA draft asks producers to state whether an SBOM was generated before, during or after the build~\cite{cisa2025minimum}. Our results show why this matters. An SBOM of a source tree records what the build is expected to resolve; it depends on lockfiles and scopes, and it differs strongly between tools. An SBOM of the built artifact or image records what was actually shipped; for the application layer it is stable across base images and differs much less between tools. For most purposes, and certainly for vulnerability management of deployed software, the SBOM should therefore be generated from the artifact or the image, and a source SBOM should be read as a statement of intent. Only cdxgen records the lifecycle phase in its output, so a consumer usually cannot tell which kind of SBOM it has received.
+
+\subsection{Silent failures are the real risk}
+
+The most dangerous behaviours we observed were not low recall but failures that leave no trace. cdxgen produced an empty SBOM with exit code \EvGSOneCdxgenExit{} after the Gradle build it had started failed, and it degraded silently when Maven Central throttled its lookups, because the service signals throttling as ``not found''. Trivy and cdxgen dropped most of a pnpm installation without any warning and with exit code zero. In each case the SBOM looked valid. Trivy's behaviour when the repository refused its requests, to stop with an error, is preferable: a missing SBOM is noticed, an incomplete one is not. SBOM pipelines should therefore check more than the exit code, for example by comparing the number of components with the previous build or, for cdxgen, by counting the components identified by hash.
+
+\subsection{Interoperability is a standards problem}
+
+The cross-vendor loss of vulnerability findings in RQ5 is not caused by any generator missing packages; all three list every operating-system package. It arises because the information that links a binary package to the source package named in distribution advisories has no standard place in CycloneDX or in the package URL, so each vendor uses its own field. This confirms, and explains, the variability that O'Donoghue et al.\ observed when they exchanged generators on Docker images~\cite{odonoghue2024impacts}. Until the specifications define such a field, an SBOM is only fully usable by the scanner of the same vendor. The same applies to the Go standard library, whose version each vendor writes differently, and to cdxgen's SPDX output, which loses information that its CycloneDX output carries.
+
+\subsection{Practitioner guide}
+
+Table~\ref{tab:guide} condenses the results into recommendations. They hold for the tool versions we studied and should be re-checked when tools change, but most of them follow from design decisions that change slowly.
+
+\begin{table*}[!t]
+\caption{Practitioner guide: recommendations derived from the results, with the research question that supports each.}
+\label{tab:guide}
+\centering
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.60\textwidth}l@{}}
+\toprule
+Situation & Recommendation & Basis \\
+\midrule
+Inventory of a container image & Merge the SBOMs of Syft and cdxgen (recall \RecUnionSyftCdxgenImg{}, precision \PrecUnionSyftCdxgenImg{}); if one tool must suffice, choose by ecosystem as below. & RQ1 \\
+Vulnerability scanning & Generate the SBOM with the scanner vendor's own tool (Syft for Grype, Trivy for Trivy). Do not rely on operating-system findings from a cross-vendor pair. & RQ5 \\
+Java image or JAR & Prefer Trivy or cdxgen, which identify JARs without Maven metadata by hash; Syft guesses the Maven group of such JARs, as found in Gradle and Quarkus builds. Only Syft and Trivy find libraries shaded into another JAR. & RQ1, RQ3 \\
+Node image installed with pnpm & Use Syft; Trivy and cdxgen do not read hard-linked package metadata. & RQ3 \\
+Python image & Use cdxgen if wheels embed SBOMs, as some Rust-based extensions do; do not rely on cdxgen when packages are installed outside \texttt{site-packages}, for example with \texttt{pip install -{}-target}. & RQ3 \\
+Source tree & Generate from the built artifact where possible. Otherwise commit lockfiles and pin requirements, enable development or transitive dependencies explicitly if they are wanted, and prefer cdxgen for Maven projects without a lockfile. For Gradle, commit a lockfile or use the JAR, and check that cdxgen's own build of the project succeeded. & RQ2 \\
+Bundled JavaScript, static linking, vendored code & No generator detects these. Record them during the build, for example from source maps or the build recipe, and add them to the SBOM. & RQ3 \\
+cdxgen on Java in CI & Ensure reliable access to Maven Central or a mirror, and check that the hash-based identifications are present; the exit code does not reveal degradation. & Network \\
+Licences & Use Syft or Trivy where Maven licences are needed; cdxgen reports none. & RQ4 \\
+SPDX required & Syft and Trivy give SPDX equivalent to their CycloneDX output; cdxgen's SPDX 3.0.1 output differs from its CycloneDX output. & RQ4 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Implications for tool developers}
+
+Several of the gaps we found have local fixes: following hard links in image layers, entering directories whose names start with a dot, reading every \texttt{pom.properties} in a JAR, searching for Python metadata outside \texttt{site-packages}, and treating a throttled lookup as an error. Others need new capabilities, such as using the SBOM that a build embeds in its artifact. None of the tools used the SBOM in the PetClinic JAR, although it would have helped only after filtering, because it lists components that the build resolved but did not ship. Finally, recording the lifecycle phase and the evidence behind each identification would let consumers judge an SBOM without re-running the generator.
+
+\subsection{Relation to prior findings}
+
+Our results agree with earlier source-level studies where they overlap. Prado et al.\ found that cdxgen covers far more JavaScript dependencies than Syft and Trivy and attributed the gap to design choices about dependency scope~\cite{prado2026mindthegap}; on our npm source tree, the whole difference is explained by development dependencies, which Syft and Trivy omit by default. Like Reichmann et al.~\cite{reichmann2026poking}, we find that no tool covers all inclusion mechanisms, and like Kawaguchi et al.~\cite{kawaguchi2024manual}, that software installed outside a package manager is often missed. The new picture is that of container images. There, the tools agree completely on operating-system packages and disagree on language ecosystems, so the low agreement between tools reported for source repositories~\cite{wang2026adherence} does not carry over to the operating-system layer, which holds \NGtLayerOs{} of the \NGtPrimaryImages{} components in our images. On the other hand, a ranking derived from a few large images, or from images of one kind, can be misleading; a study that reports a single recall value per tool for images should also report how it changes with the aggregation and the corpus.

@@ -485,7 +485,8 @@ def analyse(records: list, targets: list):
     summ.to_csv(TABLES / "rq5_summary.csv")
     md = pd.DataFrame(missed_rows)
     if not md.empty:
-        md.to_csv(TABLES / "rq5_missed_findings.csv", index=False)
+        # rows come from set differences, whose order varies between runs: sort for a byte-stable file
+        md.sort_values(list(md.columns)).to_csv(TABLES / "rq5_missed_findings.csv", index=False)
         md.groupby(["sbom", "scanner", "mechanism"]).size().unstack([0, 1]).fillna(0).astype(int) \
             .to_csv(TABLES / "rq5_missed_by_mechanism.csv")
     df[df.log4shell_in_ref][["target", "scanner", "sbom", "log4shell_found"]].to_csv(TABLES / "rq5_log4shell.csv", index=False)

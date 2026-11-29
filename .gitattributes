@@ -8,3 +8,4 @@
 
 # The corpus is a frozen snapshot: keep its bytes exactly as copied (no line-ending conversion).
 corpus/** -text
+

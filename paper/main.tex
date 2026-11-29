@@ -1,0 +1,58 @@
+%% IEEE journal format (IEEEtran V1.8b), two columns, IEEE numbered references.
+%% Build: python scripts/build_paper.py  (pinned TeX Live container; tools/versions.lock)
+%% Every number about OUR results is a macro from generated/numbers.tex (scripts/paper_numbers.py).
+%% Numbers quoted from other papers are wrapped in \prior{...} and were checked against those papers.
+\documentclass[journal]{IEEEtran}
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta}
+
+\graphicspath{{figures/}}
+\input{generated/numbers}
+\newcommand{\prior}[1]{#1}            % a number reported by a cited work (not one of our results)
+\newcommand{\tool}[1]{\textsf{#1}}    % tool and file names set consistently
+
+\begin{document}
+
+\title{Same Software, Different Inventories: A Ground-Truth Comparison of Syft, Trivy and cdxgen across the Software Lifecycle}
+
+\author{Chahak~Agarwal,
+        Devdeep~Sarkar,
+        and~Preet~Chandrakar%
+\thanks{C.~Agarwal (MT2025031), D.~Sarkar (MT2025042) and P.~Chandrakar (MT2025094) are with
+the International Institute of Information Technology Bangalore, Bengaluru, India (e-mail: [corresponding author]).}}
+
+\markboth{Draft for supervisor review}%
+{Agarwal \MakeLowercase{\textit{et al.}}: Same Software, Different Inventories}
+
+\maketitle
+
+\begin{abstract}
+Software bills of materials (SBOMs) are now required by regulation, yet most are produced by generators whose completeness is rarely checked. We compare three widely used open-source generators, Syft, Trivy and cdxgen, with a validated, component-level ground truth for \NTargets{} targets, \NImages{} of them container images, and follow the same applications from source tree to built artifact to image. On images, all three tools list operating-system packages completely and report few false components (precision \PrecImgSyft{} to \PrecImgTrivy{}), but none is best overall: Syft has the highest pooled recall (\RecImgSyft{}), cdxgen the highest mean recall per image (\RecMacroImgCdxgen{}), and removing a single image reverses the pooled ranking. Because the tools miss different components, merging the SBOMs of Syft and cdxgen raises recall to \RecUnionSyftCdxgenImg{}. SBOMs of source trees depend on lockfiles, pinning and default dependency scopes and differ widely between tools, whereas from the built artifact onwards the application layer is reported consistently across base images. All tools miss bundled JavaScript, statically linked and vendored native code, and native libraries inside Python wheels, and we trace each tool-specific gap to a concrete cause, such as unread hard-linked npm metadata and silent degradation when Maven Central throttles requests. Reported fields are rarely wrong but often missing. Finally, vulnerability scanners recover almost all findings from SBOMs of their own vendor's generator but lose most operating-system findings across vendors, because the link from a binary to its source package is not standardised. We derive a practitioner guide and provide a replication package.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Container images, CycloneDX, software bill of materials, software composition analysis, software supply chain security, SPDX, vulnerability scanning.
+\end{IEEEkeywords}
+
+\input{sections/01-introduction}
+\input{sections/02-background}
+\input{sections/03-related-work}
+\input{sections/04-study-design}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-threats}
+\input{sections/08-conclusion}
+\input{sections/09-backmatter}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

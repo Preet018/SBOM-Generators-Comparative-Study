@@ -30,7 +30,10 @@ function Invoke-Analysis {
     Invoke-Step @("scripts/analyze.py")
     Invoke-Step @("scripts/sensitivity.py")
     Invoke-Step @("scripts/vuln_scan.py", "--skip-scan")
+    Invoke-Step @("scripts/rootcause_evidence.py")
     Invoke-Step @("scripts/figures.py")
+    Invoke-Step @("scripts/paper_numbers.py")
+    Invoke-Step @("scripts/check_paper.py", "--numbers")
 }
 
 $NetTargets = @("J-S2", "J-S3-ubuntu", "J-S3-alpine", "J-S3-distroless", "J-S3-layered", "J-P",
@@ -58,6 +61,7 @@ if ($Level -eq "analysis") {
     Invoke-Step (@("scripts/rerun_online.py", "--targets") + $NetTargets + @("--reps", "1", "2", "--expect") + $NetExpect + @("--gap-minutes", "40", "--max-attempts", "5"))
     Invoke-Step (@("scripts/rerun_online.py", "--targets") + $NetTargets + @("--reps", "1", "--config", "best", "--expect") + $NetExpect + @("--gap-minutes", "40", "--max-attempts", "5"))
     Invoke-Step @("scripts/vuln_scan.py")
+    Invoke-Step @("scripts/rootcause_evidence.py", "--images")
     Invoke-Analysis
     & $Py scripts/check_reproduction.py
     if ($LASTEXITCODE -ne 0) { Write-Host "(differences listed above: see docs\REPLICATION.md, 'Full re-run')" }

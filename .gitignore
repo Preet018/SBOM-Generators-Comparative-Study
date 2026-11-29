@@ -25,3 +25,8 @@ results/matches/
 
 # Replication package output (scripts/make_archive.py)
 dist/
+
+# LaTeX intermediate files and build output
+paper/**/*.fdb_latexmk
+paper/**/*.fls
+paper/main.pdf

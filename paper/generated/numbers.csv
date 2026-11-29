@@ -1,0 +1,674 @@
+macro,value,printed,source,what
+\NTargets,45.0,45,targets.yaml,scan targets
+\NImages,34.0,34,targets.yaml,container-image targets (S3+P)
+\NSrcArt,11.0,11,targets.yaml,source-tree and artifact targets (S1+S2)
+\NSourceTrees,7.0,7,targets.yaml,S1 source trees
+\NArtifacts,4.0,4,targets.yaml,S2 built artifacts
+\NImagesSThree,31.0,31,targets.yaml,S3 images
+\NPlantedImages,3.0,3,targets.yaml,P images with planted components
+\NTargetsOwn,27.0,27,targets.yaml,targets in cohort own
+\NImagesOwn,18.0,18,targets.yaml,images in cohort own
+\NTargetsGradle,5.0,5,targets.yaml,targets in cohort gradle
+\NImagesGradle,3.0,3,targets.yaml,images in cohort gradle
+\NTargetsOS,5.0,5,targets.yaml,targets in cohort os
+\NImagesOS,5.0,5,targets.yaml,images in cohort os
+\NTargetsPublic,8.0,8,targets.yaml,targets in cohort public
+\NImagesPublic,8.0,8,targets.yaml,images in cohort public
+\NScoreable,43.0,43,results/metrics.csv,targets with at least one primary GT component or tool output
+\NScoreableSrcArt,9.0,9,results/metrics.csv,scoreable source/artifact targets
+\NGtPrimaryAll,8840.0,"8{,}840",ground_truth/*.json,"primary GT components, all targets"
+\NGtPrimaryImages,8029.0,"8{,}029",ground_truth/*.json,primary GT components in images
+\NGtSecondaryAll,1435.0,"1{,}435",ground_truth/*.json,"secondary GT records, all targets"
+\NGtEmptyTargets,2.0,2,ground_truth/*.json,targets without any primary GT component
+\NVerifyGtChecks,230.0,230,results/verify_gt.json,GT oracle/structural checks
+\NVerifyGtFailed,0.0,0,results/verify_gt.json,GT checks failed
+\NVerifyBuildChecks,268.0,268,results/verify_build.json,build checks
+\NVerifyBuildFailed,0.0,0,results/verify_build.json,build checks failed
+\NToolRuns,509.0,509,results/tool_runs.json,tool runs recorded (all configs)
+\NToolRunsFailed,5.0,5,results/tool_runs.json,tool runs that failed
+\NSbomsScoredMain,129.0,129,results/metrics.csv,SBOMs scored in the main condition
+\NDeterminismPairs,45.0,45,results/tables/determinism.csv,rep1/rep2 pairs per tool
+\NDeterminismIdentical,135.0,135,results/tables/determinism.csv,"identical pairs, all tools"
+\NDeterminismTotal,135.0,135,results/tables/determinism.csv,"pairs, all tools"
+\RecImgSyft,0.8818034624486237,0.882,results/metrics.csv,"syft: micro strict recall, images"
+\RecLenImgSyft,0.9121932992900735,0.912,results/metrics.csv,"syft: micro lenient recall, images"
+\PrecImgSyft,0.9550222921584055,0.955,results/metrics.csv,"syft: micro strict precision, images"
+\PrecLenImgSyft,0.9891161814843955,0.989,results/metrics.csv,"syft: micro lenient precision, images"
+\RecMacroImgSyft,0.8529631230188846,0.853,results/metrics.csv,syft: mean per-image strict recall
+\NToolIdsImgSyft,7626.0,"7{,}626",results/metrics.csv,syft: unique component identities reported on images
+\RecSrcSyft,0.2872996300863132,0.287,results/metrics.csv,"syft: micro strict recall, source/artifact"
+\PrecSrcSyft,0.7987012987012987,0.799,results/metrics.csv,"syft: micro strict precision, source/artifact"
+\RecImgOwnSyft,0.7945301542776999,0.795,results/metrics.csv,"syft: micro strict recall, images, cohort own"
+\RecImgGradleSyft,0.8433962264150944,0.843,results/metrics.csv,"syft: micro strict recall, images, cohort gradle"
+\RecImgOSSyft,1.0,1.000,results/metrics.csv,"syft: micro strict recall, images, cohort os"
+\RecImgPublicSyft,0.9354392437168549,0.935,results/metrics.csv,"syft: micro strict recall, images, cohort public"
+\RecImgTrivy,0.7868974965749159,0.787,results/metrics.csv,"trivy: micro strict recall, images"
+\RecLenImgTrivy,0.7896375638311122,0.790,results/metrics.csv,"trivy: micro lenient recall, images"
+\PrecImgTrivy,0.995424736922373,0.995,results/metrics.csv,"trivy: micro strict precision, images"
+\PrecLenImgTrivy,0.999389964922983,0.999,results/metrics.csv,"trivy: micro lenient precision, images"
+\RecMacroImgTrivy,0.8630291416432798,0.863,results/metrics.csv,trivy: mean per-image strict recall
+\NToolIdsImgTrivy,6557.0,"6{,}557",results/metrics.csv,trivy: unique component identities reported on images
+\RecSrcTrivy,0.4722564734895191,0.472,results/metrics.csv,"trivy: micro strict recall, source/artifact"
+\PrecSrcTrivy,0.9898477157360406,0.990,results/metrics.csv,"trivy: micro strict precision, source/artifact"
+\RecImgOwnTrivy,0.8253856942496494,0.825,results/metrics.csv,"trivy: micro strict recall, images, cohort own"
+\RecImgGradleTrivy,0.9849056603773585,0.985,results/metrics.csv,"trivy: micro strict recall, images, cohort gradle"
+\RecImgOSTrivy,1.0,1.000,results/metrics.csv,"trivy: micro strict recall, images, cohort os"
+\RecImgPublicTrivy,0.7221581738528937,0.722,results/metrics.csv,"trivy: micro strict recall, images, cohort public"
+\RecImgCdxgen,0.8213974343006601,0.821,results/metrics.csv,"cdxgen: micro strict recall, images"
+\RecLenImgCdxgen,0.8230165649520488,0.823,results/metrics.csv,"cdxgen: micro lenient recall, images"
+\PrecImgCdxgen,0.9907036797934151,0.991,results/metrics.csv,"cdxgen: micro strict precision, images"
+\PrecLenImgCdxgen,0.9961265332472563,0.996,results/metrics.csv,"cdxgen: micro lenient precision, images"
+\RecMacroImgCdxgen,0.9062825720106463,0.906,results/metrics.csv,cdxgen: mean per-image strict recall
+\NToolIdsImgCdxgen,7745.0,"7{,}745",results/metrics.csv,cdxgen: unique component identities reported on images
+\RecSrcCdxgen,0.7114673242909988,0.711,results/metrics.csv,"cdxgen: micro strict recall, source/artifact"
+\PrecSrcCdxgen,0.8833333333333333,0.883,results/metrics.csv,"cdxgen: micro strict precision, source/artifact"
+\RecImgOwnCdxgen,0.9302244039270687,0.930,results/metrics.csv,"cdxgen: micro strict recall, images, cohort own"
+\RecImgGradleCdxgen,0.9905660377358491,0.991,results/metrics.csv,"cdxgen: micro strict recall, images, cohort gradle"
+\RecImgOSCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: micro strict recall, images, cohort os"
+\RecImgPublicCdxgen,0.7163938206133272,0.716,results/metrics.csv,"cdxgen: micro strict recall, images, cohort public"
+\NGtLayerOs,2641.0,"2{,}641",results/tables/rq1_by_layer_images.csv,"GT components in images, layer os"
+\RecLayerOsSyft,1.0,1.000,results/tables/rq1_by_layer_images.csv,"syft: recall, layer os"
+\PrecLayerOsSyft,1.0,1.000,results/tables/rq1_by_layer_images.csv,"syft: precision, layer os"
+\RecLayerOsTrivy,1.0,1.000,results/tables/rq1_by_layer_images.csv,"trivy: recall, layer os"
+\PrecLayerOsTrivy,1.0,1.000,results/tables/rq1_by_layer_images.csv,"trivy: precision, layer os"
+\RecLayerOsCdxgen,1.0,1.000,results/tables/rq1_by_layer_images.csv,"cdxgen: recall, layer os"
+\PrecLayerOsCdxgen,1.0,1.000,results/tables/rq1_by_layer_images.csv,"cdxgen: precision, layer os"
+\NGtLayerJava,1348.0,"1{,}348",results/tables/rq1_by_layer_images.csv,"GT components in images, layer java"
+\RecLayerJavaSyft,0.81973293768546,0.820,results/tables/rq1_by_layer_images.csv,"syft: recall, layer java"
+\PrecLayerJavaSyft,0.8230874316939891,0.823,results/tables/rq1_by_layer_images.csv,"syft: precision, layer java"
+\RecLayerJavaTrivy,0.9851632047477745,0.985,results/tables/rq1_by_layer_images.csv,"trivy: recall, layer java"
+\PrecLayerJavaTrivy,0.9861878453038674,0.986,results/tables/rq1_by_layer_images.csv,"trivy: precision, layer java"
+\RecLayerJavaCdxgen,0.9799703264094956,0.980,results/tables/rq1_by_layer_images.csv,"cdxgen: recall, layer java"
+\PrecLayerJavaCdxgen,0.9895910780669145,0.990,results/tables/rq1_by_layer_images.csv,"cdxgen: precision, layer java"
+\NGtLayerNpm,1565.0,"1{,}565",results/tables/rq1_by_layer_images.csv,"GT components in images, layer npm"
+\RecLayerNpmSyft,0.9961661341853035,0.996,results/tables/rq1_by_layer_images.csv,"syft: recall, layer npm"
+\PrecLayerNpmSyft,0.9836785938480854,0.984,results/tables/rq1_by_layer_images.csv,"syft: precision, layer npm"
+\RecLayerNpmTrivy,0.4306709265175719,0.431,results/tables/rq1_by_layer_images.csv,"trivy: recall, layer npm"
+\PrecLayerNpmTrivy,0.9941690962099126,0.994,results/tables/rq1_by_layer_images.csv,"trivy: precision, layer npm"
+\RecLayerNpmCdxgen,0.27539936102236423,0.275,results/tables/rq1_by_layer_images.csv,"cdxgen: recall, layer npm"
+\PrecLayerNpmCdxgen,1.0,1.000,results/tables/rq1_by_layer_images.csv,"cdxgen: precision, layer npm"
+\NGtLayerPython,339.0,339,results/tables/rq1_by_layer_images.csv,"GT components in images, layer python"
+\RecLayerPythonSyft,0.9970501474926253,0.997,results/tables/rq1_by_layer_images.csv,"syft: recall, layer python"
+\PrecLayerPythonSyft,0.9930555555555556,0.993,results/tables/rq1_by_layer_images.csv,"syft: precision, layer python"
+\RecLayerPythonTrivy,0.9882005899705014,0.988,results/tables/rq1_by_layer_images.csv,"trivy: recall, layer python"
+\PrecLayerPythonTrivy,0.993103448275862,0.993,results/tables/rq1_by_layer_images.csv,"trivy: precision, layer python"
+\RecLayerPythonCdxgen,0.9174041297935103,0.917,results/tables/rq1_by_layer_images.csv,"cdxgen: recall, layer python"
+\PrecLayerPythonCdxgen,0.9310344827586207,0.931,results/tables/rq1_by_layer_images.csv,"cdxgen: precision, layer python"
+\NGtLayerGo,701.0,701,results/tables/rq1_by_layer_images.csv,"GT components in images, layer go"
+\RecLayerGoSyft,0.9985734664764622,0.999,results/tables/rq1_by_layer_images.csv,"syft: recall, layer go"
+\PrecLayerGoSyft,0.9985734664764622,0.999,results/tables/rq1_by_layer_images.csv,"syft: precision, layer go"
+\RecLayerGoTrivy,0.8744650499286734,0.874,results/tables/rq1_by_layer_images.csv,"trivy: recall, layer go"
+\PrecLayerGoTrivy,0.9951298701298701,0.995,results/tables/rq1_by_layer_images.csv,"trivy: precision, layer go"
+\RecLayerGoCdxgen,0.8744650499286734,0.874,results/tables/rq1_by_layer_images.csv,"cdxgen: recall, layer go"
+\PrecLayerGoCdxgen,0.9951298701298701,0.995,results/tables/rq1_by_layer_images.csv,"cdxgen: precision, layer go"
+\NGtLayerNative,65.0,65,results/tables/rq1_by_layer_images.csv,"GT components in images, layer native"
+\RecLayerNativeSyft,0.15384615384615385,0.154,results/tables/rq1_by_layer_images.csv,"syft: recall, layer native"
+\PrecLayerNativeSyft,0.625,0.625,results/tables/rq1_by_layer_images.csv,"syft: precision, layer native"
+\RecLayerNativeTrivy,0.0,0.000,results/tables/rq1_by_layer_images.csv,"trivy: recall, layer native"
+\PrecLayerNativeTrivy,,--,results/tables/rq1_by_layer_images.csv,"trivy: precision, layer native"
+\RecLayerNativeCdxgen,0.13846153846153847,0.138,results/tables/rq1_by_layer_images.csv,"cdxgen: recall, layer native"
+\PrecLayerNativeCdxgen,0.4634146341463415,0.463,results/tables/rq1_by_layer_images.csv,"cdxgen: precision, layer native"
+\CochranQ,430.16771084337347,430.2,results/tables/rq1_component_tests.csv,Cochran's Q
+\CochranP,3.892856939259248e-94,$p = 3.9 \times 10^{-94}$,results/tables/rq1_component_tests.csv,Cochran's Q p-value
+\NCochranComponents,8029.0,"8{,}029",results/tables/rq1_component_tests.csv,components in the paired test
+\McNemarPSyftTrivy,3.8730763350129226e-112,$p = 3.9 \times 10^{-112}$,results/tables/rq1_component_tests.csv,"McNemar syft vs trivy, Holm-adjusted"
+\OnlyASyftTrivy,994.0,994,results/tables/rq1_component_tests.csv,components found by syft but not trivy
+\OnlyBSyftTrivy,232.0,232,results/tables/rq1_component_tests.csv,components found by trivy but not syft
+\McNemarPSyftCdxgen,2.4089195342551058e-26,$p = 2.4 \times 10^{-26}$,results/tables/rq1_component_tests.csv,"McNemar syft vs cdxgen, Holm-adjusted"
+\OnlyASyftCdxgen,1278.0,"1{,}278",results/tables/rq1_component_tests.csv,components found by syft but not cdxgen
+\OnlyBSyftCdxgen,793.0,793,results/tables/rq1_component_tests.csv,components found by cdxgen but not syft
+\McNemarPTrivyCdxgen,1.5013250290819393e-21,$p = 1.5 \times 10^{-21}$,results/tables/rq1_component_tests.csv,"McNemar trivy vs cdxgen, Holm-adjusted"
+\OnlyATrivyCdxgen,288.0,288,results/tables/rq1_component_tests.csv,components found by trivy but not cdxgen
+\OnlyBTrivyCdxgen,565.0,565,results/tables/rq1_component_tests.csv,components found by cdxgen but not trivy
+\FriedmanChi,3.8717948717948194,3.87,results/tables/rq1_friedman.csv,"Friedman chi-square, per-image recall"
+\FriedmanP,0.14429471544186534,$p = 0.144$,results/tables/rq1_friedman.csv,Friedman p-value
+\NFriedmanImages,34.0,34,results/tables/rq1_friedman.csv,images in the Friedman test
+\SensBaselineSyft,0.8818034624486237,0.882,results/tables/sensitivity.csv,"syft: image recall, variant baseline"
+\SensBaselineTrivy,0.7868974965749159,0.787,results/tables/sensitivity.csv,"trivy: image recall, variant baseline"
+\SensBaselineCdxgen,0.8213974343006601,0.821,results/tables/sensitivity.csv,"cdxgen: image recall, variant baseline"
+\SensMacroSyft,0.8529631230188846,0.853,results/tables/sensitivity.csv,"syft: image recall, variant macro"
+\SensMacroTrivy,0.8630291416432797,0.863,results/tables/sensitivity.csv,"trivy: image recall, variant macro"
+\SensMacroCdxgen,0.9062825720106462,0.906,results/tables/sensitivity.csv,"cdxgen: image recall, variant macro"
+\SensLenientSyft,0.9121932992900735,0.912,results/tables/sensitivity.csv,"syft: image recall, variant lenient"
+\SensLenientTrivy,0.7896375638311122,0.790,results/tables/sensitivity.csv,"trivy: image recall, variant lenient"
+\SensLenientCdxgen,0.8230165649520488,0.823,results/tables/sensitivity.csv,"cdxgen: image recall, variant lenient"
+\SensCratesSecondarySyft,0.9541904475818564,0.954,results/tables/sensitivity.csv,"syft: image recall, variant crates-secondary"
+\SensCratesSecondaryTrivy,0.8397416641634124,0.840,results/tables/sensitivity.csv,"trivy: image recall, variant crates-secondary"
+\SensCratesSecondaryCdxgen,0.799789726644638,0.800,results/tables/sensitivity.csv,"cdxgen: image recall, variant crates-secondary"
+\SensNoTarballRuntimesSyft,0.882316236116311,0.882,results/tables/sensitivity.csv,"syft: image recall, variant no-tarball-runtimes"
+\SensNoTarballRuntimesTrivy,0.7882191438911769,0.788,results/tables/sensitivity.csv,"trivy: image recall, variant no-tarball-runtimes"
+\SensNoTarballRuntimesCdxgen,0.8227879695494821,0.823,results/tables/sensitivity.csv,"cdxgen: image recall, variant no-tarball-runtimes"
+\SensNoWheelSoSyft,0.8867735470941884,0.887,results/tables/sensitivity.csv,"syft: image recall, variant no-wheel-so"
+\SensNoWheelSoTrivy,0.7913326653306614,0.791,results/tables/sensitivity.csv,"trivy: image recall, variant no-wheel-so"
+\SensNoWheelSoCdxgen,0.8250250501002004,0.825,results/tables/sensitivity.csv,"cdxgen: image recall, variant no-wheel-so"
+\SensNoGoStdlibSyft,0.8815822310955828,0.882,results/tables/sensitivity.csv,"syft: image recall, variant no-go-stdlib"
+\SensNoGoStdlibTrivy,0.7866234090341901,0.787,results/tables/sensitivity.csv,"trivy: image recall, variant no-go-stdlib"
+\SensNoGoStdlibCdxgen,0.8211879211380085,0.821,results/tables/sensitivity.csv,"cdxgen: image recall, variant no-go-stdlib"
+\SensCombinedSyft,0.9614099058037071,0.961,results/tables/sensitivity.csv,"syft: image recall, variant combined"
+\SensCombinedTrivy,0.8470069887572167,0.847,results/tables/sensitivity.csv,"trivy: image recall, variant combined"
+\SensCombinedCdxgen,0.8053783044667274,0.805,results/tables/sensitivity.csv,"cdxgen: image recall, variant combined"
+\SensWithoutGhostSyft,0.8578490113840623,0.858,results/tables/sensitivity.csv,"syft: image recall, variant without-ghost"
+\SensWithoutGhostTrivy,0.8764230077890953,0.876,results/tables/sensitivity.csv,"trivy: image recall, variant without-ghost"
+\SensWithoutGhostCdxgen,0.9543139604553625,0.954,results/tables/sensitivity.csv,"cdxgen: image recall, variant without-ghost"
+\SensSrcRuntimeScopeSyft,0.398972602739726,0.399,results/tables/sensitivity.csv,"syft: source/artifact recall, variant runtime-scope"
+\SensSrcRuntimeScopeTrivy,0.6558219178082192,0.656,results/tables/sensitivity.csv,"trivy: source/artifact recall, variant runtime-scope"
+\SensSrcRuntimeScopeCdxgen,0.7791095890410958,0.779,results/tables/sensitivity.csv,"cdxgen: source/artifact recall, variant runtime-scope"
+\SensSrcMacroSyft,0.31648261020493784,0.316,results/tables/sensitivity.csv,"syft: source/artifact recall, variant macro"
+\SensSrcMacroTrivy,0.44402729594064194,0.444,results/tables/sensitivity.csv,"trivy: source/artifact recall, variant macro"
+\SensSrcMacroCdxgen,0.697664767003793,0.698,results/tables/sensitivity.csv,"cdxgen: source/artifact recall, variant macro"
+\NLooImages,34.0,34,results/tables/sensitivity_loo.csv,leave-one-image-out runs
+\NLooSameOrder,33.0,33,results/tables/sensitivity_loo.csv,omissions that keep the pooled order
+\NNetblockedRuns,9.0,9,results/metrics.csv,cdxgen runs made while Maven Central throttled us
+\RecCdxJavaOnline,0.9762419006479481,0.976,results/metrics.csv,"cdxgen Java recall, paired runs, Online"
+\PrecCdxJavaOnline,0.9902597402597403,0.990,results/metrics.csv,"cdxgen Java precision, paired runs, Online"
+\RecCdxJavaBlocked,0.91792656587473,0.918,results/metrics.csv,"cdxgen Java recall, paired runs, Blocked"
+\PrecCdxJavaBlocked,0.9318181818181818,0.932,results/metrics.csv,"cdxgen Java precision, paired runs, Blocked"
+\BvdImgDefaultRecSyft,0.8818034624486237,0.882,results/tables/best_vs_default.csv,syft images default recall
+\BvdImgDefaultPrecSyft,0.9550222921584055,0.955,results/tables/best_vs_default.csv,syft images default precision
+\BvdImgBestRecSyft,0.8829243990534313,0.883,results/tables/best_vs_default.csv,syft images best recall
+\BvdImgBestPrecSyft,0.9184980534974256,0.918,results/tables/best_vs_default.csv,syft images best precision
+\BvdImgDefaultRecTrivy,0.7868974965749159,0.787,results/tables/best_vs_default.csv,trivy images default recall
+\BvdImgDefaultPrecTrivy,0.995424736922373,0.995,results/tables/best_vs_default.csv,trivy images default precision
+\BvdImgBestRecTrivy,0.7977332170880558,0.798,results/tables/best_vs_default.csv,trivy images best recall
+\BvdImgBestPrecTrivy,0.9945954060951809,0.995,results/tables/best_vs_default.csv,trivy images best precision
+\BvdImgDefaultRecCdxgen,0.8213974343006601,0.821,results/tables/best_vs_default.csv,cdxgen images default recall
+\BvdImgDefaultPrecCdxgen,0.9907036797934151,0.991,results/tables/best_vs_default.csv,cdxgen images default precision
+\BvdImgBestRecCdxgen,0.8213974343006601,0.821,results/tables/best_vs_default.csv,cdxgen images best recall
+\BvdImgBestPrecCdxgen,0.9907036797934151,0.991,results/tables/best_vs_default.csv,cdxgen images best precision
+\BvdSrcDefaultRecSyft,0.2872996300863132,0.287,results/tables/best_vs_default.csv,syft source+artifact default recall
+\BvdSrcDefaultPrecSyft,0.7987012987012987,0.799,results/tables/best_vs_default.csv,syft source+artifact default precision
+\BvdSrcBestRecSyft,0.5351418002466092,0.535,results/tables/best_vs_default.csv,syft source+artifact best recall
+\BvdSrcBestPrecSyft,0.6103542234332425,0.610,results/tables/best_vs_default.csv,syft source+artifact best precision
+\BvdSrcDefaultRecTrivy,0.4722564734895191,0.472,results/tables/best_vs_default.csv,trivy source+artifact default recall
+\BvdSrcDefaultPrecTrivy,0.9898477157360406,0.990,results/tables/best_vs_default.csv,trivy source+artifact default precision
+\BvdSrcBestRecTrivy,0.5511713933415536,0.551,results/tables/best_vs_default.csv,trivy source+artifact best recall
+\BvdSrcBestPrecTrivy,0.9891067538126361,0.989,results/tables/best_vs_default.csv,trivy source+artifact best precision
+\BvdSrcDefaultRecCdxgen,0.7114673242909988,0.711,results/tables/best_vs_default.csv,cdxgen source+artifact default recall
+\BvdSrcDefaultPrecCdxgen,0.8833333333333333,0.883,results/tables/best_vs_default.csv,cdxgen source+artifact default precision
+\BvdSrcBestRecCdxgen,0.6966707768187423,0.697,results/tables/best_vs_default.csv,cdxgen source+artifact best recall
+\BvdSrcBestPrecCdxgen,0.8963893249607535,0.896,results/tables/best_vs_default.csv,cdxgen source+artifact best precision
+\PurlPresentSyft,1.0,"100.0\,\%",results/tables/rq4_field_correctness.csv,syft: matched components with a purl
+\CpePresentSyft,0.9929181420537389,"99.3\,\%",results/tables/rq4_field_correctness.csv,syft: with a CPE
+\HashPresentSyft,0.13049364715684234,"13.0\,\%",results/tables/rq4_field_correctness.csv,syft: with a hash
+\HashCorrectSyft,0.9992019154030327,"99.9\,\%",results/tables/rq4_field_correctness.csv,syft: hash correct when comparable
+\NHashComparisonsSyft,1253.0,"1{,}253",results/tables/rq4_field_correctness.csv,syft: hash comparisons
+\LicensePresentSyft,0.6072693188918975,"60.7\,\%",results/tables/rq4_field_correctness.csv,syft: with a license
+\LicenseCorrectSyft,0.9987347110923661,0.999,results/tables/rq4_field_correctness.csv,syft: license correct (SPDX) when both known
+\NLicenseComparisonsSyft,2371.0,"2{,}371",results/tables/rq4_field_correctness.csv,syft: license comparisons
+\SupplierPresentSyft,0.4704228285773797,"47.0\,\%",results/tables/rq4_field_correctness.csv,syft: with a supplier
+\SpdxIdenticalSyft,1.0,"100.0\,\%",results/tables/rq4_format_agreement_summary.csv,syft: SPDX output identical to CycloneDX
+\NSpdxPairsSyft,45.0,45,results/tables/rq4_format_agreement_summary.csv,syft: CycloneDX/SPDX pairs compared
+\PurlPresentTrivy,1.0,"100.0\,\%",results/tables/rq4_field_correctness.csv,trivy: matched components with a purl
+\CpePresentTrivy,0.0,"0.0\,\%",results/tables/rq4_field_correctness.csv,trivy: with a CPE
+\HashPresentTrivy,0.3924507042253521,"39.2\,\%",results/tables/rq4_field_correctness.csv,trivy: with a hash
+\HashCorrectTrivy,0.977491961414791,"97.7\,\%",results/tables/rq4_field_correctness.csv,trivy: hash correct when comparable
+\NHashComparisonsTrivy,1555.0,"1{,}555",results/tables/rq4_field_correctness.csv,trivy: hash comparisons
+\LicensePresentTrivy,0.5334084507042254,"53.3\,\%",results/tables/rq4_field_correctness.csv,trivy: with a license
+\LicenseCorrectTrivy,0.9985683607730852,0.999,results/tables/rq4_field_correctness.csv,trivy: license correct (SPDX) when both known
+\NLicenseComparisonsTrivy,1397.0,"1{,}397",results/tables/rq4_field_correctness.csv,trivy: license comparisons
+\SupplierPresentTrivy,0.29746478873239435,"29.7\,\%",results/tables/rq4_field_correctness.csv,trivy: with a supplier
+\SpdxIdenticalTrivy,1.0,"100.0\,\%",results/tables/rq4_format_agreement_summary.csv,trivy: SPDX output identical to CycloneDX
+\NSpdxPairsTrivy,45.0,45,results/tables/rq4_format_agreement_summary.csv,trivy: CycloneDX/SPDX pairs compared
+\PurlPresentCdxgen,0.9980539338337503,"99.8\,\%",results/tables/rq4_field_correctness.csv,cdxgen: matched components with a purl
+\CpePresentCdxgen,0.0,"0.0\,\%",results/tables/rq4_field_correctness.csv,cdxgen: with a CPE
+\HashPresentCdxgen,0.40519877675840976,"40.5\,\%",results/tables/rq4_field_correctness.csv,cdxgen: with a hash
+\HashCorrectCdxgen,,--,results/tables/rq4_field_correctness.csv,cdxgen: hash correct when comparable
+\NHashComparisonsCdxgen,0.0,0,results/tables/rq4_field_correctness.csv,cdxgen: hash comparisons
+\LicensePresentCdxgen,0.39380038921323324,"39.4\,\%",results/tables/rq4_field_correctness.csv,cdxgen: with a license
+\LicenseCorrectCdxgen,1.0,1.000,results/tables/rq4_field_correctness.csv,cdxgen: license correct (SPDX) when both known
+\NLicenseComparisonsCdxgen,856.0,856,results/tables/rq4_field_correctness.csv,cdxgen: license comparisons
+\SupplierPresentCdxgen,0.390325271059216,"39.0\,\%",results/tables/rq4_field_correctness.csv,cdxgen: with a supplier
+\SpdxIdenticalCdxgen,0.5,"50.0\,\%",results/tables/rq4_format_agreement_summary.csv,cdxgen: SPDX output identical to CycloneDX
+\NSpdxPairsCdxgen,42.0,42,results/tables/rq4_format_agreement_summary.csv,cdxgen: CycloneDX/SPDX pairs compared
+\LicComparedSyftMaven,321.0,321,results/tables/rq4_licenses.csv,syft maven: comparable license pairs
+\LicCorrectSyftMaven,0.9906542056074766,0.991,results/tables/rq4_licenses.csv,syft maven: license correct
+\LicNoneSyftMaven,0.0,0,results/tables/rq4_licenses.csv,"syft maven: GT knows a license, tool reports none"
+\LicComparedTrivyMaven,331.0,331,results/tables/rq4_licenses.csv,trivy maven: comparable license pairs
+\LicCorrectTrivyMaven,1.0,1.000,results/tables/rq4_licenses.csv,trivy maven: license correct
+\LicNoneTrivyMaven,0.0,0,results/tables/rq4_licenses.csv,"trivy maven: GT knows a license, tool reports none"
+\LicComparedCdxgenMaven,0.0,0,results/tables/rq4_licenses.csv,cdxgen maven: comparable license pairs
+\LicCorrectCdxgenMaven,,--,results/tables/rq4_licenses.csv,cdxgen maven: license correct
+\LicNoneCdxgenMaven,322.0,322,results/tables/rq4_licenses.csv,"cdxgen maven: GT knows a license, tool reports none"
+\LicComparedSyftNpm,1740.0,"1{,}740",results/tables/rq4_licenses.csv,syft npm: comparable license pairs
+\LicCorrectSyftNpm,1.0,1.000,results/tables/rq4_licenses.csv,syft npm: license correct
+\LicNoneSyftNpm,0.0,0,results/tables/rq4_licenses.csv,"syft npm: GT knows a license, tool reports none"
+\LicComparedTrivyNpm,757.0,757,results/tables/rq4_licenses.csv,trivy npm: comparable license pairs
+\LicCorrectTrivyNpm,1.0,1.000,results/tables/rq4_licenses.csv,trivy npm: license correct
+\LicNoneTrivyNpm,2.0,2,results/tables/rq4_licenses.csv,"trivy npm: GT knows a license, tool reports none"
+\LicComparedCdxgenNpm,570.0,570,results/tables/rq4_licenses.csv,cdxgen npm: comparable license pairs
+\LicCorrectCdxgenNpm,1.0,1.000,results/tables/rq4_licenses.csv,cdxgen npm: license correct
+\LicNoneCdxgenNpm,2.0,2,results/tables/rq4_licenses.csv,"cdxgen npm: GT knows a license, tool reports none"
+\LicComparedSyftPypi,310.0,310,results/tables/rq4_licenses.csv,syft pypi: comparable license pairs
+\LicCorrectSyftPypi,1.0,1.000,results/tables/rq4_licenses.csv,syft pypi: license correct
+\LicNoneSyftPypi,28.0,28,results/tables/rq4_licenses.csv,"syft pypi: GT knows a license, tool reports none"
+\LicComparedTrivyPypi,309.0,309,results/tables/rq4_licenses.csv,trivy pypi: comparable license pairs
+\LicCorrectTrivyPypi,0.9935275080906149,0.994,results/tables/rq4_licenses.csv,trivy pypi: license correct
+\LicNoneTrivyPypi,30.0,30,results/tables/rq4_licenses.csv,"trivy pypi: GT knows a license, tool reports none"
+\LicComparedCdxgenPypi,286.0,286,results/tables/rq4_licenses.csv,cdxgen pypi: comparable license pairs
+\LicCorrectCdxgenPypi,1.0,1.000,results/tables/rq4_licenses.csv,cdxgen pypi: license correct
+\LicNoneCdxgenPypi,35.0,35,results/tables/rq4_licenses.csv,"cdxgen pypi: GT knows a license, tool reports none"
+\NLicSpot,16.0,16,results/tables/rq4_license_spotcheck.csv,license spot-check items
+\NLicSpotGtCorrect,15.0,15,results/tables/rq4_license_spotcheck.csv,GT correct in spot-check
+\NLicSpotToolWrong,5.0,5,results/tables/rq4_license_spotcheck.csv,tool wrong in spot-check
+\CveRecGrypeSyft,0.9942729083665338,0.994,results/tables/rq5_summary.csv,grype on syft SBOMs: CVE-level recall
+\FindRecGrypeSyft,0.9969243113131854,0.997,results/tables/rq5_summary.csv,grype on syft SBOMs: finding-level recall
+\ScansFailedGrypeSyft,0.0,0,results/tables/rq5_summary.csv,grype on syft: aborted scans
+\FindRecOSGrypeSyft,0.9987536999532638,0.999,results/tables/rq5_by_layer.csv,"grype on syft: finding recall, os layer"
+\FindRecAppGrypeSyft,0.9858356940509915,0.986,results/tables/rq5_by_layer.csv,"grype on syft: finding recall, application layer"
+\CveRecGrypeTrivy,0.4312749003984064,0.431,results/tables/rq5_summary.csv,grype on trivy SBOMs: CVE-level recall
+\FindRecGrypeTrivy,0.23656057769457073,0.237,results/tables/rq5_summary.csv,grype on trivy SBOMs: finding-level recall
+\ScansFailedGrypeTrivy,0.0,0,results/tables/rq5_summary.csv,grype on trivy: aborted scans
+\FindRecOSGrypeTrivy,0.12914784234304408,0.129,results/tables/rq5_by_layer.csv,"grype on trivy: finding recall, os layer"
+\FindRecAppGrypeTrivy,0.8876298394711992,0.888,results/tables/rq5_by_layer.csv,"grype on trivy: finding recall, application layer"
+\CveRecGrypeCdxgen,0.9452191235059761,0.945,results/tables/rq5_summary.csv,grype on cdxgen SBOMs: CVE-level recall
+\FindRecGrypeCdxgen,0.2392350895961487,0.239,results/tables/rq5_summary.csv,grype on cdxgen SBOMs: finding-level recall
+\ScansFailedGrypeCdxgen,0.0,0,results/tables/rq5_summary.csv,grype on cdxgen: aborted scans
+\FindRecOSGrypeCdxgen,0.13210780495404267,0.132,results/tables/rq5_by_layer.csv,"grype on cdxgen: finding recall, os layer"
+\FindRecAppGrypeCdxgen,0.8885741265344664,0.889,results/tables/rq5_by_layer.csv,"grype on cdxgen: finding recall, application layer"
+\CveRecTrivySyft,0.3252619324796275,0.325,results/tables/rq5_summary.csv,trivy on syft SBOMs: CVE-level recall
+\FindRecTrivySyft,0.19364122242017268,0.194,results/tables/rq5_summary.csv,trivy on syft SBOMs: finding-level recall
+\ScansFailedTrivySyft,0.0,0,results/tables/rq5_summary.csv,trivy on syft: aborted scans
+\FindRecOSTrivySyft,0.10246215017586786,0.102,results/tables/rq5_by_layer.csv,"trivy on syft: finding recall, os layer"
+\FindRecAppTrivySyft,0.9802110817941952,0.980,results/tables/rq5_by_layer.csv,"trivy on syft: finding recall, application layer"
+\CveRecTrivyTrivy,0.9934807916181606,0.993,results/tables/rq5_summary.csv,trivy on trivy SBOMs: CVE-level recall
+\FindRecTrivyTrivy,0.9960257640126079,0.996,results/tables/rq5_summary.csv,trivy on trivy SBOMs: finding-level recall
+\ScansFailedTrivyTrivy,0.0,0,results/tables/rq5_summary.csv,trivy on trivy: aborted scans
+\FindRecOSTrivyTrivy,0.9987765713411837,0.999,results/tables/rq5_by_layer.csv,"trivy on trivy: finding recall, os layer"
+\FindRecAppTrivyTrivy,0.9722955145118733,0.972,results/tables/rq5_by_layer.csv,"trivy on trivy: finding recall, application layer"
+\CveRecTrivyCdxgen,0.08637951105937136,0.086,results/tables/rq5_summary.csv,trivy on cdxgen SBOMs: CVE-level recall
+\FindRecTrivyCdxgen,0.05084281211456763,0.051,results/tables/rq5_summary.csv,trivy on cdxgen SBOMs: finding-level recall
+\ScansFailedTrivyCdxgen,4.0,4,results/tables/rq5_summary.csv,trivy on cdxgen: aborted scans
+\FindRecOSTrivyCdxgen,0.0012234286588163328,0.001,results/tables/rq5_by_layer.csv,"trivy on cdxgen: finding recall, os layer"
+\FindRecAppTrivyCdxgen,0.4788918205804749,0.479,results/tables/rq5_by_layer.csv,"trivy on cdxgen: finding recall, application layer"
+\NRefCvesGrype,4016.0,"4{,}016",results/tables/rq5_summary.csv,distinct CVEs in Grype's reference scans
+\NRefCvesTrivy,4295.0,"4{,}295",results/tables/rq5_summary.csv,distinct CVEs in Trivy's reference scans
+\NRqFiveScans,272.0,272,results/rq5_scans.json,RQ5 scans
+\NRqFiveScansOk,268.0,268,results/rq5_scans.json,RQ5 scans completed
+\NValPairs,68.0,68,results/tables/rq5_reference_validation.csv,image x scanner validation pairs
+\NValExact,44.0,44,results/tables/rq5_reference_validation.csv,pairs with identical CVE sets
+\NValPrimaryGaps,0.0,0,results/tables/rq5_reference_validation.csv,direct-only findings on primary GT packages
+\NValSecondary,62.0,62,results/tables/rq5_reference_validation.csv,direct-only findings on secondary GT packages
+\NValNotInGt,0.0,0,results/tables/rq5_reference_validation.csv,direct-only findings on packages not in GT
+\NValRefOnly,352.0,352,results/tables/rq5_reference_validation.csv,reference-only findings
+\NLogShellPairs,6.0,6,results/tables/rq5_log4shell.csv,scanner x SBOM pairs checked for Log4Shell
+\NLogShellFound,6.0,6,results/tables/rq5_log4shell.csv,pairs that report Log4Shell
+\NMechOsPm,2641.0,"2{,}641",results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism os-pm"
+\RecMechOsPmSyft,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism os-pm"
+\RecMechOsPmTrivy,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism os-pm"
+\RecMechOsPmCdxgen,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism os-pm"
+\NMechLangPm,1560.0,"1{,}560",results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism lang-pm"
+\RecMechLangPmSyft,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism lang-pm"
+\RecMechLangPmTrivy,0.4326923076923077,0.433,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism lang-pm"
+\RecMechLangPmCdxgen,0.25961538461538464,0.260,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism lang-pm"
+\NMechWheelEmbeddedSbom,1371.0,"1{,}371",results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism wheel-embedded-sbom"
+\RecMechWheelEmbeddedSbomSyft,0.5302698760029175,0.530,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism wheel-embedded-sbom"
+\RecMechWheelEmbeddedSbomTrivy,0.5302698760029175,0.530,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism wheel-embedded-sbom"
+\RecMechWheelEmbeddedSbomCdxgen,0.9263311451495259,0.926,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism wheel-embedded-sbom"
+\NMechNestedJar,766.0,766,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism nested-jar"
+\RecMechNestedJarSyft,0.7780678851174935,0.778,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism nested-jar"
+\RecMechNestedJarTrivy,0.9817232375979112,0.982,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism nested-jar"
+\RecMechNestedJarCdxgen,0.9778067885117493,0.978,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism nested-jar"
+\NMechGoModuleInBinary,688.0,688,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism go-module-in-binary"
+\RecMechGoModuleInBinarySyft,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism go-module-in-binary"
+\RecMechGoModuleInBinaryTrivy,0.877906976744186,0.878,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism go-module-in-binary"
+\RecMechGoModuleInBinaryCdxgen,0.877906976744186,0.878,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism go-module-in-binary"
+\NMechManualCopy,478.0,478,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism manual-copy"
+\RecMechManualCopySyft,0.891213389121339,0.891,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism manual-copy"
+\RecMechManualCopyTrivy,0.9916317991631799,0.992,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism manual-copy"
+\RecMechManualCopyCdxgen,0.9874476987447699,0.987,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism manual-copy"
+\NMechRuntimeBundled,372.0,372,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism runtime-bundled"
+\RecMechRuntimeBundledSyft,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism runtime-bundled"
+\RecMechRuntimeBundledTrivy,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism runtime-bundled"
+\RecMechRuntimeBundledCdxgen,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism runtime-bundled"
+\NMechLayeredJar,102.0,102,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism layered-jar"
+\RecMechLayeredJarSyft,0.7941176470588235,0.794,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism layered-jar"
+\RecMechLayeredJarTrivy,0.9803921568627451,0.980,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism layered-jar"
+\RecMechLayeredJarCdxgen,0.9803921568627451,0.980,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism layered-jar"
+\NMechWheelVendoredSo,45.0,45,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism wheel-vendored-so"
+\RecMechWheelVendoredSoSyft,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism wheel-vendored-so"
+\RecMechWheelVendoredSoTrivy,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism wheel-vendored-so"
+\RecMechWheelVendoredSoCdxgen,0.17777777777777778,0.178,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism wheel-vendored-so"
+\NMechRuntimeOutsidePm,16.0,16,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism runtime-outside-pm"
+\RecMechRuntimeOutsidePmSyft,0.625,0.625,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism runtime-outside-pm"
+\RecMechRuntimeOutsidePmTrivy,0.125,0.125,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism runtime-outside-pm"
+\RecMechRuntimeOutsidePmCdxgen,0.125,0.125,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism runtime-outside-pm"
+\NMechManualDownload,13.0,13,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism manual-download"
+\RecMechManualDownloadSyft,0.9230769230769231,0.923,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism manual-download"
+\RecMechManualDownloadTrivy,0.6923076923076923,0.692,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism manual-download"
+\RecMechManualDownloadCdxgen,0.6923076923076923,0.692,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism manual-download"
+\NMechBundledJs,6.0,6,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism bundled-js"
+\RecMechBundledJsSyft,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism bundled-js"
+\RecMechBundledJsTrivy,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism bundled-js"
+\RecMechBundledJsCdxgen,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism bundled-js"
+\NMechLangInOsPkg,3.0,3,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism lang-in-os-pkg"
+\RecMechLangInOsPkgSyft,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism lang-in-os-pkg"
+\RecMechLangInOsPkgTrivy,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism lang-in-os-pkg"
+\RecMechLangInOsPkgCdxgen,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism lang-in-os-pkg"
+\NMechVendoredSource,2.0,2,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism vendored-source"
+\RecMechVendoredSourceSyft,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism vendored-source"
+\RecMechVendoredSourceTrivy,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism vendored-source"
+\RecMechVendoredSourceCdxgen,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism vendored-source"
+\NMechStaticLink,2.0,2,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism static-link"
+\RecMechStaticLinkSyft,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism static-link"
+\RecMechStaticLinkTrivy,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism static-link"
+\RecMechStaticLinkCdxgen,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism static-link"
+\NMechGoInOsPkg,1.0,1,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism go-in-os-pkg"
+\RecMechGoInOsPkgSyft,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism go-in-os-pkg"
+\RecMechGoInOsPkgTrivy,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism go-in-os-pkg"
+\RecMechGoInOsPkgCdxgen,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism go-in-os-pkg"
+\NMechNoPackageDb,1.0,1,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism no-package-db"
+\RecMechNoPackageDbSyft,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism no-package-db"
+\RecMechNoPackageDbTrivy,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism no-package-db"
+\RecMechNoPackageDbCdxgen,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism no-package-db"
+\NMechManualInstall,1.0,1,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism manual-install"
+\RecMechManualInstallSyft,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism manual-install"
+\RecMechManualInstallTrivy,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism manual-install"
+\RecMechManualInstallCdxgen,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism manual-install"
+\NMechShadedRelocated,1.0,1,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism shaded-relocated"
+\RecMechShadedRelocatedSyft,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism shaded-relocated"
+\RecMechShadedRelocatedTrivy,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism shaded-relocated"
+\RecMechShadedRelocatedCdxgen,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism shaded-relocated"
+\NMechShaded,1.0,1,results/tables/rq3_recall_by_mechanism_images.csv,"GT components, mechanism shaded"
+\RecMechShadedSyft,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"syft: recall, mechanism shaded"
+\RecMechShadedTrivy,1.0,1.000,results/tables/rq3_recall_by_mechanism_images.csv,"trivy: recall, mechanism shaded"
+\RecMechShadedCdxgen,0.0,0.000,results/tables/rq3_recall_by_mechanism_images.csv,"cdxgen: recall, mechanism shaded"
+\RecTgtCPCdxgen,0.9777777777777777,0.978,results/metrics.csv,"cdxgen: recall, target C-P (all layers)"
+\RecTgtCSThreeAlpineCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target C-S3-alpine (all layers)"
+\RecTgtCSThreeDebianCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target C-S3-debian (all layers)"
+\RecTgtCSThreeScratchCdxgen,0.0,0.000,results/metrics.csv,"cdxgen: recall, target C-S3-scratch (all layers)"
+\RecTgtGSOneCdxgen,0.0,0.000,results/metrics.csv,"cdxgen: recall, target G-S1 (all layers)"
+\RecTgtGSTwoCdxgen,0.989247311827957,0.989,results/metrics.csv,"cdxgen: recall, target G-S2 (all layers)"
+\RecTgtGSThreeAlpineCdxgen,0.9880239520958084,0.988,results/metrics.csv,"cdxgen: recall, target G-S3-alpine (all layers)"
+\RecTgtGSThreeDistrolessCdxgen,0.9915254237288136,0.992,results/metrics.csv,"cdxgen: recall, target G-S3-distroless (all layers)"
+\RecTgtGSThreeUbuntuCdxgen,0.9918367346938776,0.992,results/metrics.csv,"cdxgen: recall, target G-S3-ubuntu (all layers)"
+\RecTgtJPCdxgen,0.9776785714285714,0.978,results/metrics.csv,"cdxgen: recall, target J-P (all layers)"
+\RecTgtJSOneCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target J-S1 (all layers)"
+\RecTgtJSTwoCdxgen,0.9803921568627451,0.980,results/metrics.csv,"cdxgen: recall, target J-S2 (all layers)"
+\RecTgtJSThreeAlpineCdxgen,0.9795918367346939,0.980,results/metrics.csv,"cdxgen: recall, target J-S3-alpine (all layers)"
+\RecTgtJSThreeDistrolessCdxgen,0.984251968503937,0.984,results/metrics.csv,"cdxgen: recall, target J-S3-distroless (all layers)"
+\RecTgtJSThreeLayeredCdxgen,0.9863636363636363,0.986,results/metrics.csv,"cdxgen: recall, target J-S3-layered (all layers)"
+\RecTgtJSThreeUbuntuCdxgen,0.9863636363636363,0.986,results/metrics.csv,"cdxgen: recall, target J-S3-ubuntu (all layers)"
+\RecTgtMSThreeCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target M-S3 (all layers)"
+\RecTgtNSOneCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target N-S1 (all layers)"
+\RecTgtNSOneNolockCdxgen,0.43434343434343436,0.434,results/metrics.csv,"cdxgen: recall, target N-S1-nolock (all layers)"
+\RecTgtNSTwoCdxgen,0.0,0.000,results/metrics.csv,"cdxgen: recall, target N-S2 (all layers)"
+\RecTgtNSThreeNginxCdxgen,0.9230769230769231,0.923,results/metrics.csv,"cdxgen: recall, target N-S3-nginx (all layers)"
+\RecTgtNSThreeNodeCdxgen,0.9969879518072289,0.997,results/metrics.csv,"cdxgen: recall, target N-S3-node (all layers)"
+\RecTgtOAlpineCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target O-alpine (all layers)"
+\RecTgtODebianCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target O-debian (all layers)"
+\RecTgtODistrolessCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target O-distroless (all layers)"
+\RecTgtOUbiCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target O-ubi (all layers)"
+\RecTgtOUbuntuCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target O-ubuntu (all layers)"
+\RecTgtPPCdxgen,0.968,0.968,results/metrics.csv,"cdxgen: recall, target P-P (all layers)"
+\RecTgtPSOneCdxgen,0.9166666666666666,0.917,results/metrics.csv,"cdxgen: recall, target P-S1 (all layers)"
+\RecTgtPSOnePinnedCdxgen,0.9583333333333334,0.958,results/metrics.csv,"cdxgen: recall, target P-S1-pinned (all layers)"
+\RecTgtPSThreeDistrolessCdxgen,0.20359281437125748,0.204,results/metrics.csv,"cdxgen: recall, target P-S3-distroless (all layers)"
+\RecTgtPSThreeDriftCdxgen,0.9774774774774775,0.977,results/metrics.csv,"cdxgen: recall, target P-S3-drift (all layers)"
+\RecTgtPSThreeFrontCdxgen,0.896969696969697,0.897,results/metrics.csv,"cdxgen: recall, target P-S3-front (all layers)"
+\RecTgtPSThreeMlCdxgen,0.956140350877193,0.956,results/metrics.csv,"cdxgen: recall, target P-S3-ml (all layers)"
+\RecTgtPSThreePredCdxgen,0.9777777777777777,0.978,results/metrics.csv,"cdxgen: recall, target P-S3-pred (all layers)"
+\RecTgtXAirflowCdxgen,0.936661698956781,0.937,results/metrics.csv,"cdxgen: recall, target X-airflow (all layers)"
+\RecTgtXGhostCdxgen,0.1655580192165558,0.166,results/metrics.csv,"cdxgen: recall, target X-ghost (all layers)"
+\RecTgtXGiteaCdxgen,0.9967320261437909,0.997,results/metrics.csv,"cdxgen: recall, target X-gitea (all layers)"
+\RecTgtXJenkinsCdxgen,0.970954356846473,0.971,results/metrics.csv,"cdxgen: recall, target X-jenkins (all layers)"
+\RecTgtXKeycloakCdxgen,0.9884615384615385,0.988,results/metrics.csv,"cdxgen: recall, target X-keycloak (all layers)"
+\RecTgtXMysqlCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target X-mysql (all layers)"
+\RecTgtXPostgresCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, target X-postgres (all layers)"
+\RecTgtXPrometheusCdxgen,0.9918032786885246,0.992,results/metrics.csv,"cdxgen: recall, target X-prometheus (all layers)"
+\RecTgtCPSyft,0.9777777777777777,0.978,results/metrics.csv,"syft: recall, target C-P (all layers)"
+\RecTgtCSThreeAlpineSyft,1.0,1.000,results/metrics.csv,"syft: recall, target C-S3-alpine (all layers)"
+\RecTgtCSThreeDebianSyft,1.0,1.000,results/metrics.csv,"syft: recall, target C-S3-debian (all layers)"
+\RecTgtCSThreeScratchSyft,0.0,0.000,results/metrics.csv,"syft: recall, target C-S3-scratch (all layers)"
+\RecTgtGSOneSyft,0.0,0.000,results/metrics.csv,"syft: recall, target G-S1 (all layers)"
+\RecTgtGSTwoSyft,0.7096774193548387,0.710,results/metrics.csv,"syft: recall, target G-S2 (all layers)"
+\RecTgtGSThreeAlpineSyft,0.8323353293413174,0.832,results/metrics.csv,"syft: recall, target G-S3-alpine (all layers)"
+\RecTgtGSThreeDistrolessSyft,0.7711864406779662,0.771,results/metrics.csv,"syft: recall, target G-S3-distroless (all layers)"
+\RecTgtGSThreeUbuntuSyft,0.8857142857142857,0.886,results/metrics.csv,"syft: recall, target G-S3-ubuntu (all layers)"
+\RecTgtJPSyft,0.9017857142857143,0.902,results/metrics.csv,"syft: recall, target J-P (all layers)"
+\RecTgtJSOneSyft,0.032679738562091505,0.033,results/metrics.csv,"syft: recall, target J-S1 (all layers)"
+\RecTgtJSTwoSyft,0.7941176470588235,0.794,results/metrics.csv,"syft: recall, target J-S2 (all layers)"
+\RecTgtJSThreeAlpineSyft,0.8503401360544217,0.850,results/metrics.csv,"syft: recall, target J-S3-alpine (all layers)"
+\RecTgtJSThreeDistrolessSyft,0.8346456692913385,0.835,results/metrics.csv,"syft: recall, target J-S3-distroless (all layers)"
+\RecTgtJSThreeLayeredSyft,0.9,0.900,results/metrics.csv,"syft: recall, target J-S3-layered (all layers)"
+\RecTgtJSThreeUbuntuSyft,0.9,0.900,results/metrics.csv,"syft: recall, target J-S3-ubuntu (all layers)"
+\RecTgtMSThreeSyft,1.0,1.000,results/metrics.csv,"syft: recall, target M-S3 (all layers)"
+\RecTgtNSOneSyft,0.35353535353535354,0.354,results/metrics.csv,"syft: recall, target N-S1 (all layers)"
+\RecTgtNSOneNolockSyft,0.0,0.000,results/metrics.csv,"syft: recall, target N-S1-nolock (all layers)"
+\RecTgtNSTwoSyft,0.0,0.000,results/metrics.csv,"syft: recall, target N-S2 (all layers)"
+\RecTgtNSThreeNginxSyft,0.9230769230769231,0.923,results/metrics.csv,"syft: recall, target N-S3-nginx (all layers)"
+\RecTgtNSThreeNodeSyft,1.0,1.000,results/metrics.csv,"syft: recall, target N-S3-node (all layers)"
+\RecTgtOAlpineSyft,1.0,1.000,results/metrics.csv,"syft: recall, target O-alpine (all layers)"
+\RecTgtODebianSyft,1.0,1.000,results/metrics.csv,"syft: recall, target O-debian (all layers)"
+\RecTgtODistrolessSyft,1.0,1.000,results/metrics.csv,"syft: recall, target O-distroless (all layers)"
+\RecTgtOUbiSyft,1.0,1.000,results/metrics.csv,"syft: recall, target O-ubi (all layers)"
+\RecTgtOUbuntuSyft,1.0,1.000,results/metrics.csv,"syft: recall, target O-ubuntu (all layers)"
+\RecTgtPPSyft,0.568,0.568,results/metrics.csv,"syft: recall, target P-P (all layers)"
+\RecTgtPSOneSyft,0.0,0.000,results/metrics.csv,"syft: recall, target P-S1 (all layers)"
+\RecTgtPSOnePinnedSyft,0.9583333333333334,0.958,results/metrics.csv,"syft: recall, target P-S1-pinned (all layers)"
+\RecTgtPSThreeDistrolessSyft,0.3652694610778443,0.365,results/metrics.csv,"syft: recall, target P-S3-distroless (all layers)"
+\RecTgtPSThreeDriftSyft,0.527027027027027,0.527,results/metrics.csv,"syft: recall, target P-S3-drift (all layers)"
+\RecTgtPSThreeFrontSyft,0.7696969696969697,0.770,results/metrics.csv,"syft: recall, target P-S3-front (all layers)"
+\RecTgtPSThreeMlSyft,0.956140350877193,0.956,results/metrics.csv,"syft: recall, target P-S3-ml (all layers)"
+\RecTgtPSThreePredSyft,0.5288888888888889,0.529,results/metrics.csv,"syft: recall, target P-S3-pred (all layers)"
+\RecTgtXAirflowSyft,0.8658718330849479,0.866,results/metrics.csv,"syft: recall, target X-airflow (all layers)"
+\RecTgtXGhostSyft,1.0,1.000,results/metrics.csv,"syft: recall, target X-ghost (all layers)"
+\RecTgtXGiteaSyft,1.0,1.000,results/metrics.csv,"syft: recall, target X-gitea (all layers)"
+\RecTgtXJenkinsSyft,0.979253112033195,0.979,results/metrics.csv,"syft: recall, target X-jenkins (all layers)"
+\RecTgtXKeycloakSyft,0.9,0.900,results/metrics.csv,"syft: recall, target X-keycloak (all layers)"
+\RecTgtXMysqlSyft,0.7637362637362637,0.764,results/metrics.csv,"syft: recall, target X-mysql (all layers)"
+\RecTgtXPostgresSyft,1.0,1.000,results/metrics.csv,"syft: recall, target X-postgres (all layers)"
+\RecTgtXPrometheusSyft,1.0,1.000,results/metrics.csv,"syft: recall, target X-prometheus (all layers)"
+\RecTgtCPTrivy,0.9777777777777777,0.978,results/metrics.csv,"trivy: recall, target C-P (all layers)"
+\RecTgtCSThreeAlpineTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, target C-S3-alpine (all layers)"
+\RecTgtCSThreeDebianTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, target C-S3-debian (all layers)"
+\RecTgtCSThreeScratchTrivy,0.0,0.000,results/metrics.csv,"trivy: recall, target C-S3-scratch (all layers)"
+\RecTgtGSOneTrivy,0.0,0.000,results/metrics.csv,"trivy: recall, target G-S1 (all layers)"
+\RecTgtGSTwoTrivy,0.978494623655914,0.978,results/metrics.csv,"trivy: recall, target G-S2 (all layers)"
+\RecTgtGSThreeAlpineTrivy,0.9820359281437125,0.982,results/metrics.csv,"trivy: recall, target G-S3-alpine (all layers)"
+\RecTgtGSThreeDistrolessTrivy,0.9830508474576272,0.983,results/metrics.csv,"trivy: recall, target G-S3-distroless (all layers)"
+\RecTgtGSThreeUbuntuTrivy,0.9877551020408163,0.988,results/metrics.csv,"trivy: recall, target G-S3-ubuntu (all layers)"
+\RecTgtJPTrivy,0.9866071428571429,0.987,results/metrics.csv,"trivy: recall, target J-P (all layers)"
+\RecTgtJSOneTrivy,0.7254901960784313,0.725,results/metrics.csv,"trivy: recall, target J-S1 (all layers)"
+\RecTgtJSTwoTrivy,0.9803921568627451,0.980,results/metrics.csv,"trivy: recall, target J-S2 (all layers)"
+\RecTgtJSThreeAlpineTrivy,0.9795918367346939,0.980,results/metrics.csv,"trivy: recall, target J-S3-alpine (all layers)"
+\RecTgtJSThreeDistrolessTrivy,0.984251968503937,0.984,results/metrics.csv,"trivy: recall, target J-S3-distroless (all layers)"
+\RecTgtJSThreeLayeredTrivy,0.9863636363636363,0.986,results/metrics.csv,"trivy: recall, target J-S3-layered (all layers)"
+\RecTgtJSThreeUbuntuTrivy,0.9863636363636363,0.986,results/metrics.csv,"trivy: recall, target J-S3-ubuntu (all layers)"
+\RecTgtMSThreeTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, target M-S3 (all layers)"
+\RecTgtNSOneTrivy,0.35353535353535354,0.354,results/metrics.csv,"trivy: recall, target N-S1 (all layers)"
+\RecTgtNSOneNolockTrivy,0.0,0.000,results/metrics.csv,"trivy: recall, target N-S1-nolock (all layers)"
+\RecTgtNSTwoTrivy,0.0,0.000,results/metrics.csv,"trivy: recall, target N-S2 (all layers)"
+\RecTgtNSThreeNginxTrivy,0.9230769230769231,0.923,results/metrics.csv,"trivy: recall, target N-S3-nginx (all layers)"
+\RecTgtNSThreeNodeTrivy,0.9969879518072289,0.997,results/metrics.csv,"trivy: recall, target N-S3-node (all layers)"
+\RecTgtOAlpineTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, target O-alpine (all layers)"
+\RecTgtODebianTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, target O-debian (all layers)"
+\RecTgtODistrolessTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, target O-distroless (all layers)"
+\RecTgtOUbiTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, target O-ubi (all layers)"
+\RecTgtOUbuntuTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, target O-ubuntu (all layers)"
+\RecTgtPPTrivy,0.56,0.560,results/metrics.csv,"trivy: recall, target P-P (all layers)"
+\RecTgtPSOneTrivy,0.0,0.000,results/metrics.csv,"trivy: recall, target P-S1 (all layers)"
+\RecTgtPSOnePinnedTrivy,0.9583333333333334,0.958,results/metrics.csv,"trivy: recall, target P-S1-pinned (all layers)"
+\RecTgtPSThreeDistrolessTrivy,0.3652694610778443,0.365,results/metrics.csv,"trivy: recall, target P-S3-distroless (all layers)"
+\RecTgtPSThreeDriftTrivy,0.5225225225225225,0.523,results/metrics.csv,"trivy: recall, target P-S3-drift (all layers)"
+\RecTgtPSThreeFrontTrivy,0.7636363636363637,0.764,results/metrics.csv,"trivy: recall, target P-S3-front (all layers)"
+\RecTgtPSThreeMlTrivy,0.9473684210526315,0.947,results/metrics.csv,"trivy: recall, target P-S3-ml (all layers)"
+\RecTgtPSThreePredTrivy,0.5244444444444445,0.524,results/metrics.csv,"trivy: recall, target P-S3-pred (all layers)"
+\RecTgtXAirflowTrivy,0.8002980625931445,0.800,results/metrics.csv,"trivy: recall, target X-airflow (all layers)"
+\RecTgtXGhostTrivy,0.3451589061345159,0.345,results/metrics.csv,"trivy: recall, target X-ghost (all layers)"
+\RecTgtXGiteaTrivy,0.9967320261437909,0.997,results/metrics.csv,"trivy: recall, target X-gitea (all layers)"
+\RecTgtXJenkinsTrivy,0.995850622406639,0.996,results/metrics.csv,"trivy: recall, target X-jenkins (all layers)"
+\RecTgtXKeycloakTrivy,0.9923076923076923,0.992,results/metrics.csv,"trivy: recall, target X-keycloak (all layers)"
+\RecTgtXMysqlTrivy,0.7637362637362637,0.764,results/metrics.csv,"trivy: recall, target X-mysql (all layers)"
+\RecTgtXPostgresTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, target X-postgres (all layers)"
+\RecTgtXPrometheusTrivy,0.9918032786885246,0.992,results/metrics.csv,"trivy: recall, target X-prometheus (all layers)"
+\NAppGtGSOne,163.0,163,results/metrics.csv,primary GT components in the java layer of G-S1
+\RecAppGSOneSyft,0.0,0.000,results/metrics.csv,"syft: recall, java layer of G-S1"
+\RecAppGSOneTrivy,0.0,0.000,results/metrics.csv,"trivy: recall, java layer of G-S1"
+\RecAppGSOneCdxgen,0.0,0.000,results/metrics.csv,"cdxgen: recall, java layer of G-S1"
+\NAppGtGSTwo,93.0,93,results/metrics.csv,primary GT components in the java layer of G-S2
+\RecAppGSTwoSyft,0.7096774193548387,0.710,results/metrics.csv,"syft: recall, java layer of G-S2"
+\RecAppGSTwoTrivy,0.978494623655914,0.978,results/metrics.csv,"trivy: recall, java layer of G-S2"
+\RecAppGSTwoCdxgen,0.989247311827957,0.989,results/metrics.csv,"cdxgen: recall, java layer of G-S2"
+\NAppGtGSThreeAlpine,93.0,93,results/metrics.csv,primary GT components in the java layer of G-S3-alpine
+\RecAppGSThreeAlpineSyft,0.7096774193548387,0.710,results/metrics.csv,"syft: recall, java layer of G-S3-alpine"
+\RecAppGSThreeAlpineTrivy,0.978494623655914,0.978,results/metrics.csv,"trivy: recall, java layer of G-S3-alpine"
+\RecAppGSThreeAlpineCdxgen,0.989247311827957,0.989,results/metrics.csv,"cdxgen: recall, java layer of G-S3-alpine"
+\NAppGtGSThreeDistroless,93.0,93,results/metrics.csv,primary GT components in the java layer of G-S3-distroless
+\RecAppGSThreeDistrolessSyft,0.7096774193548387,0.710,results/metrics.csv,"syft: recall, java layer of G-S3-distroless"
+\RecAppGSThreeDistrolessTrivy,0.978494623655914,0.978,results/metrics.csv,"trivy: recall, java layer of G-S3-distroless"
+\RecAppGSThreeDistrolessCdxgen,0.989247311827957,0.989,results/metrics.csv,"cdxgen: recall, java layer of G-S3-distroless"
+\NAppGtGSThreeUbuntu,93.0,93,results/metrics.csv,primary GT components in the java layer of G-S3-ubuntu
+\RecAppGSThreeUbuntuSyft,0.7096774193548387,0.710,results/metrics.csv,"syft: recall, java layer of G-S3-ubuntu"
+\RecAppGSThreeUbuntuTrivy,0.978494623655914,0.978,results/metrics.csv,"trivy: recall, java layer of G-S3-ubuntu"
+\RecAppGSThreeUbuntuCdxgen,0.989247311827957,0.989,results/metrics.csv,"cdxgen: recall, java layer of G-S3-ubuntu"
+\NAppGtJP,106.0,106,results/metrics.csv,primary GT components in the java layer of J-P
+\RecAppJPSyft,0.8018867924528302,0.802,results/metrics.csv,"syft: recall, java layer of J-P"
+\RecAppJPTrivy,0.9811320754716981,0.981,results/metrics.csv,"trivy: recall, java layer of J-P"
+\RecAppJPCdxgen,0.9622641509433962,0.962,results/metrics.csv,"cdxgen: recall, java layer of J-P"
+\NAppGtJSOne,153.0,153,results/metrics.csv,primary GT components in the java layer of J-S1
+\RecAppJSOneSyft,0.032679738562091505,0.033,results/metrics.csv,"syft: recall, java layer of J-S1"
+\RecAppJSOneTrivy,0.7254901960784313,0.725,results/metrics.csv,"trivy: recall, java layer of J-S1"
+\RecAppJSOneCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, java layer of J-S1"
+\NAppGtJSTwo,102.0,102,results/metrics.csv,primary GT components in the java layer of J-S2
+\RecAppJSTwoSyft,0.7941176470588235,0.794,results/metrics.csv,"syft: recall, java layer of J-S2"
+\RecAppJSTwoTrivy,0.9803921568627451,0.980,results/metrics.csv,"trivy: recall, java layer of J-S2"
+\RecAppJSTwoCdxgen,0.9803921568627451,0.980,results/metrics.csv,"cdxgen: recall, java layer of J-S2"
+\NAppGtJSThreeAlpine,102.0,102,results/metrics.csv,primary GT components in the java layer of J-S3-alpine
+\RecAppJSThreeAlpineSyft,0.7941176470588235,0.794,results/metrics.csv,"syft: recall, java layer of J-S3-alpine"
+\RecAppJSThreeAlpineTrivy,0.9803921568627451,0.980,results/metrics.csv,"trivy: recall, java layer of J-S3-alpine"
+\RecAppJSThreeAlpineCdxgen,0.9803921568627451,0.980,results/metrics.csv,"cdxgen: recall, java layer of J-S3-alpine"
+\NAppGtJSThreeDistroless,102.0,102,results/metrics.csv,primary GT components in the java layer of J-S3-distroless
+\RecAppJSThreeDistrolessSyft,0.7941176470588235,0.794,results/metrics.csv,"syft: recall, java layer of J-S3-distroless"
+\RecAppJSThreeDistrolessTrivy,0.9803921568627451,0.980,results/metrics.csv,"trivy: recall, java layer of J-S3-distroless"
+\RecAppJSThreeDistrolessCdxgen,0.9803921568627451,0.980,results/metrics.csv,"cdxgen: recall, java layer of J-S3-distroless"
+\NAppGtJSThreeLayered,102.0,102,results/metrics.csv,primary GT components in the java layer of J-S3-layered
+\RecAppJSThreeLayeredSyft,0.7941176470588235,0.794,results/metrics.csv,"syft: recall, java layer of J-S3-layered"
+\RecAppJSThreeLayeredTrivy,0.9803921568627451,0.980,results/metrics.csv,"trivy: recall, java layer of J-S3-layered"
+\RecAppJSThreeLayeredCdxgen,0.9803921568627451,0.980,results/metrics.csv,"cdxgen: recall, java layer of J-S3-layered"
+\NAppGtJSThreeUbuntu,102.0,102,results/metrics.csv,primary GT components in the java layer of J-S3-ubuntu
+\RecAppJSThreeUbuntuSyft,0.7941176470588235,0.794,results/metrics.csv,"syft: recall, java layer of J-S3-ubuntu"
+\RecAppJSThreeUbuntuTrivy,0.9803921568627451,0.980,results/metrics.csv,"trivy: recall, java layer of J-S3-ubuntu"
+\RecAppJSThreeUbuntuCdxgen,0.9803921568627451,0.980,results/metrics.csv,"cdxgen: recall, java layer of J-S3-ubuntu"
+\NAppGtNSOne,99.0,99,results/metrics.csv,primary GT components in the npm layer of N-S1
+\RecAppNSOneSyft,0.35353535353535354,0.354,results/metrics.csv,"syft: recall, npm layer of N-S1"
+\RecAppNSOneTrivy,0.35353535353535354,0.354,results/metrics.csv,"trivy: recall, npm layer of N-S1"
+\RecAppNSOneCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, npm layer of N-S1"
+\NAppGtNSOneNolock,99.0,99,results/metrics.csv,primary GT components in the npm layer of N-S1-nolock
+\RecAppNSOneNolockSyft,0.0,0.000,results/metrics.csv,"syft: recall, npm layer of N-S1-nolock"
+\RecAppNSOneNolockTrivy,0.0,0.000,results/metrics.csv,"trivy: recall, npm layer of N-S1-nolock"
+\RecAppNSOneNolockCdxgen,0.43434343434343436,0.434,results/metrics.csv,"cdxgen: recall, npm layer of N-S1-nolock"
+\NAppGtNSTwo,6.0,6,results/metrics.csv,primary GT components in the npm layer of N-S2
+\RecAppNSTwoSyft,0.0,0.000,results/metrics.csv,"syft: recall, npm layer of N-S2"
+\RecAppNSTwoTrivy,0.0,0.000,results/metrics.csv,"trivy: recall, npm layer of N-S2"
+\RecAppNSTwoCdxgen,0.0,0.000,results/metrics.csv,"cdxgen: recall, npm layer of N-S2"
+\NAppGtNSThreeNginx,6.0,6,results/metrics.csv,primary GT components in the npm layer of N-S3-nginx
+\RecAppNSThreeNginxSyft,0.0,0.000,results/metrics.csv,"syft: recall, npm layer of N-S3-nginx"
+\RecAppNSThreeNginxTrivy,0.0,0.000,results/metrics.csv,"trivy: recall, npm layer of N-S3-nginx"
+\RecAppNSThreeNginxCdxgen,0.0,0.000,results/metrics.csv,"cdxgen: recall, npm layer of N-S3-nginx"
+\NAppGtNSThreeNode,243.0,243,results/metrics.csv,primary GT components in the npm layer of N-S3-node
+\RecAppNSThreeNodeSyft,1.0,1.000,results/metrics.csv,"syft: recall, npm layer of N-S3-node"
+\RecAppNSThreeNodeTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, npm layer of N-S3-node"
+\RecAppNSThreeNodeCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, npm layer of N-S3-node"
+\NAppGtPP,32.0,32,results/metrics.csv,primary GT components in the python layer of P-P
+\RecAppPPSyft,0.96875,0.969,results/metrics.csv,"syft: recall, python layer of P-P"
+\RecAppPPTrivy,0.96875,0.969,results/metrics.csv,"trivy: recall, python layer of P-P"
+\RecAppPPCdxgen,0.96875,0.969,results/metrics.csv,"cdxgen: recall, python layer of P-P"
+\NAppGtPSOne,48.0,48,results/metrics.csv,primary GT components in the python layer of P-S1
+\RecAppPSOneSyft,0.0,0.000,results/metrics.csv,"syft: recall, python layer of P-S1"
+\RecAppPSOneTrivy,0.0,0.000,results/metrics.csv,"trivy: recall, python layer of P-S1"
+\RecAppPSOneCdxgen,0.9166666666666666,0.917,results/metrics.csv,"cdxgen: recall, python layer of P-S1"
+\NAppGtPSOnePinned,48.0,48,results/metrics.csv,primary GT components in the python layer of P-S1-pinned
+\RecAppPSOnePinnedSyft,0.9583333333333334,0.958,results/metrics.csv,"syft: recall, python layer of P-S1-pinned"
+\RecAppPSOnePinnedTrivy,0.9583333333333334,0.958,results/metrics.csv,"trivy: recall, python layer of P-S1-pinned"
+\RecAppPSOnePinnedCdxgen,0.9583333333333334,0.958,results/metrics.csv,"cdxgen: recall, python layer of P-S1-pinned"
+\NAppGtPSThreeDistroless,27.0,27,results/metrics.csv,primary GT components in the python layer of P-S3-distroless
+\RecAppPSThreeDistrolessSyft,1.0,1.000,results/metrics.csv,"syft: recall, python layer of P-S3-distroless"
+\RecAppPSThreeDistrolessTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, python layer of P-S3-distroless"
+\RecAppPSThreeDistrolessCdxgen,0.0,0.000,results/metrics.csv,"cdxgen: recall, python layer of P-S3-distroless"
+\NAppGtPSThreeDrift,29.0,29,results/metrics.csv,primary GT components in the python layer of P-S3-drift
+\RecAppPSThreeDriftSyft,1.0,1.000,results/metrics.csv,"syft: recall, python layer of P-S3-drift"
+\RecAppPSThreeDriftTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, python layer of P-S3-drift"
+\RecAppPSThreeDriftCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, python layer of P-S3-drift"
+\NAppGtPSThreeFront,39.0,39,results/metrics.csv,primary GT components in the python layer of P-S3-front
+\RecAppPSThreeFrontSyft,1.0,1.000,results/metrics.csv,"syft: recall, python layer of P-S3-front"
+\RecAppPSThreeFrontTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, python layer of P-S3-front"
+\RecAppPSThreeFrontCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, python layer of P-S3-front"
+\NAppGtPSThreeMl,21.0,21,results/metrics.csv,primary GT components in the python layer of P-S3-ml
+\RecAppPSThreeMlSyft,1.0,1.000,results/metrics.csv,"syft: recall, python layer of P-S3-ml"
+\RecAppPSThreeMlTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, python layer of P-S3-ml"
+\RecAppPSThreeMlCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, python layer of P-S3-ml"
+\NAppGtPSThreePred,31.0,31,results/metrics.csv,primary GT components in the python layer of P-S3-pred
+\RecAppPSThreePredSyft,1.0,1.000,results/metrics.csv,"syft: recall, python layer of P-S3-pred"
+\RecAppPSThreePredTrivy,1.0,1.000,results/metrics.csv,"trivy: recall, python layer of P-S3-pred"
+\RecAppPSThreePredCdxgen,1.0,1.000,results/metrics.csv,"cdxgen: recall, python layer of P-S3-pred"
+\NFpImgSyft,83.0,83,results/false_positives.csv,syft: image components matching no GT record (genuine false positives)
+\NJavaMissImgSyft,243.0,243,results/misses.csv,syft: strict misses of Maven components in images
+\NJavaMissNsImgSyft,237.0,237,results/misses.csv,syft: ... of which reported with a different Maven groupId
+\NFpImgTrivy,4.0,4,results/false_positives.csv,trivy: image components matching no GT record (genuine false positives)
+\NJavaMissImgTrivy,20.0,20,results/misses.csv,trivy: strict misses of Maven components in images
+\NJavaMissNsImgTrivy,11.0,11,results/misses.csv,trivy: ... of which reported with a different Maven groupId
+\NFpImgCdxgen,30.0,30,results/false_positives.csv,cdxgen: image components matching no GT record (genuine false positives)
+\NJavaMissImgCdxgen,27.0,27,results/misses.csv,cdxgen: strict misses of Maven components in images
+\NJavaMissNsImgCdxgen,9.0,9,results/misses.csv,cdxgen: ... of which reported with a different Maven groupId
+\RecUnionSyftTrivyImg,0.91069871715033,0.911,results/misses.csv,"merged SBOM syft+trivy: recall, images"
+\RecUnionSyftTrivySrc,0.47472256473489516,0.475,results/misses.csv,"merged SBOM syft+trivy: recall, source/artifact"
+\PrecUnionSyftTrivyImg,0.9549892227716495,0.955,results/matches/,"merged SBOM syft+trivy: strict precision, images"
+\RecUnionSyftCdxgenImg,0.9805704321833354,0.981,results/misses.csv,"merged SBOM syft+cdxgen: recall, images"
+\RecUnionSyftCdxgenSrc,0.7151664611590629,0.715,results/misses.csv,"merged SBOM syft+cdxgen: recall, source/artifact"
+\PrecUnionSyftCdxgenImg,0.9562282459656154,0.956,results/matches/,"merged SBOM syft+cdxgen: strict precision, images"
+\RecUnionTrivyCdxgenImg,0.8572674056545024,0.857,results/misses.csv,"merged SBOM trivy+cdxgen: recall, images"
+\RecUnionTrivyCdxgenSrc,0.7127003699136868,0.713,results/misses.csv,"merged SBOM trivy+cdxgen: recall, source/artifact"
+\PrecUnionTrivyCdxgenImg,0.9878987898789879,0.988,results/matches/,"merged SBOM trivy+cdxgen: strict precision, images"
+\RecUnionAllImg,0.9806949806949807,0.981,results/misses.csv,"merged SBOM syft+trivy+cdxgen: recall, images"
+\NMissAllImg,155.0,155,results/misses.csv,"primary components missed by all three tools, images"
+\RecUnionAllSrc,0.7151664611590629,0.715,results/misses.csv,"merged SBOM syft+trivy+cdxgen: recall, source/artifact"
+\NMissAllSrc,231.0,231,results/misses.csv,"primary components missed by all three tools, source/artifact"
+\PrecUnionAllImg,0.9554059739167017,0.955,results/matches/,"merged SBOM syft+trivy+cdxgen: strict precision, images"
+\EvGhostNpmGhostAppGt,890.0,890,results/tables/rootcause_evidence.csv,X-ghost primary npm components installed in ghost_app
+\EvGhostNpmGhostCliGt,263.0,263,results/tables/rootcause_evidence.csv,X-ghost primary npm components installed in ghost_cli
+\EvGhostNpmGlobalGt,161.0,161,results/tables/rootcause_evidence.csv,X-ghost primary npm components installed in global
+\EvGhostNpmGhostAppFoundSyft,890.0,890,results/tables/rootcause_evidence.csv,syft: strictly found in ghost_app
+\EvGhostNpmGhostCliFoundSyft,263.0,263,results/tables/rootcause_evidence.csv,syft: strictly found in ghost_cli
+\EvGhostNpmGlobalFoundSyft,161.0,161,results/tables/rootcause_evidence.csv,syft: strictly found in global
+\EvGhostNpmGhostAppFoundTrivy,5.0,5,results/tables/rootcause_evidence.csv,trivy: strictly found in ghost_app
+\EvGhostNpmGhostCliFoundTrivy,263.0,263,results/tables/rootcause_evidence.csv,trivy: strictly found in ghost_cli
+\EvGhostNpmGlobalFoundTrivy,161.0,161,results/tables/rootcause_evidence.csv,trivy: strictly found in global
+\EvGhostNpmGhostAppFoundCdxgen,0.0,0,results/tables/rootcause_evidence.csv,cdxgen: strictly found in ghost_app
+\EvGhostNpmGhostCliFoundCdxgen,25.0,25,results/tables/rootcause_evidence.csv,cdxgen: strictly found in ghost_cli
+\EvGhostNpmGlobalFoundCdxgen,161.0,161,results/tables/rootcause_evidence.csv,cdxgen: strictly found in global
+\EvGhostCdxgenNpmIds,194.0,194,results/tables/rootcause_evidence.csv,cdxgen: npm identities in its X-ghost SBOM
+\EvGhostCdxgenPnpmOnlyFound,0.0,0,results/tables/rootcause_evidence.csv,cdxgen: identities found that exist only in a pnpm store
+\EvGSTwoNestedJars,93.0,93,results/tables/rootcause_evidence.csv,PetClinic boot JAR: nested JARs
+\EvGSTwoNestedNoPom,56.0,56,results/tables/rootcause_evidence.csv,nested JARs without pom.properties
+\EvGSTwoSyftNamespaceDiff,26.0,26,results/tables/rootcause_evidence.csv,Syft strict misses on G-S2 that match only with a different groupId
+\EvGSTwoEmbeddedSbomComponents,161.0,161,results/tables/rootcause_evidence.csv,components in the JAR's embedded CycloneDX SBOM
+\EvGSTwoEmbeddedInGt,92.0,92,results/tables/rootcause_evidence.csv,embedded-SBOM components that are bundled (in GT)
+\EvGSTwoEmbeddedOnly,69.0,69,results/tables/rootcause_evidence.csv,embedded-SBOM components not bundled in the JAR
+\EvGSTwoEmbeddedOnlyReportedSyft,0.0,0,results/tables/rootcause_evidence.csv,syft: embedded-only components it reports
+\EvGSTwoEmbeddedOnlyReportedTrivy,0.0,0,results/tables/rootcause_evidence.csv,trivy: embedded-only components it reports
+\EvGSTwoEmbeddedOnlyReportedCdxgen,0.0,0,results/tables/rootcause_evidence.csv,cdxgen: embedded-only components it reports
+\EvGSOneCdxgenExit,0.0,0,results/tables/rootcause_evidence.csv,cdxgen exit code on G-S1
+\EvGSOneCdxgenBuildFailed,1.0,1,results/tables/rootcause_evidence.csv,Gradle build failure reported in the cdxgen log (1 = yes)
+\EvGSOneCdxgenMavenIds,0.0,0,results/tables/rootcause_evidence.csv,Maven components in cdxgen's G-S1 SBOM
+\EvCdxgenHashLookupsGSTwo,55.0,55,results/tables/rootcause_evidence.csv,cdxgen Maven Central SHA-1 lookups on G-S2 (every verified run)
+\EvCdxgenHashLookupsJSTwo,45.0,45,results/tables/rootcause_evidence.csv,cdxgen Maven Central SHA-1 lookups on J-S2 (every verified run)
+\EvCdxgenHashLookupsXJenkins,19.0,19,results/tables/rootcause_evidence.csv,cdxgen Maven Central SHA-1 lookups on X-jenkins (every verified run)
+\EvCdxgenHashLookupsXKeycloak,71.0,71,results/tables/rootcause_evidence.csv,cdxgen Maven Central SHA-1 lookups on X-keycloak (every verified run)
+\EvPomlessResolvedTotal,95.0,95,results/tables/rootcause_evidence.csv,pom-less JARs resolved and repository-confirmed
+\EvPomlessResolvedJenkins,21.0,21,results/tables/rootcause_evidence.csv,... in Jenkins
+\EvPomlessResolvedKeycloak,74.0,74,results/tables/rootcause_evidence.csv,... in Keycloak
+\EvPomlessModifiedCopy,1.0,1,results/tables/rootcause_evidence.csv,accepted as a modified copy (SHA-1 differs; MANIFEST version agrees)
+\EvPomlessUnresolved,6.0,6,results/tables/rootcause_evidence.csv,pom-less JARs left unresolved (secondary)
+\EvScreenCandidates,12.0,12,results/tables/rootcause_evidence.csv,public images screened
+\EvScreenSelected,8.0,8,results/tables/rootcause_evidence.csv,public images selected
+\EvScreenToolRuns,36.0,36,results/tables/rootcause_evidence.csv,screening tool runs
+\EvPnpmPkgjsonGhostAppHardlink,1302.0,"1{,}302",results/tables/rootcause_evidence_images.csv,package.json files under .pnpm stored as hardlink entries (ghost_app)
+\EvPnpmPkgjsonGhostAppRegular,20.0,20,results/tables/rootcause_evidence_images.csv,package.json files under .pnpm stored as regular entries (ghost_app)
+\EvPnpmPkgjsonGhostCliHardlink,24.0,24,results/tables/rootcause_evidence_images.csv,package.json files under .pnpm stored as hardlink entries (ghost_cli)
+\EvPnpmPkgjsonGhostCliRegular,279.0,279,results/tables/rootcause_evidence_images.csv,package.json files under .pnpm stored as regular entries (ghost_cli)
+\EvProbeSyftRegularPkg,1.0,1,results/tables/rootcause_evidence_images.csv,syft reports regular-pkg (1 = yes)
+\EvProbeSyftLinkedPkg,1.0,1,results/tables/rootcause_evidence_images.csv,syft reports linked-pkg (1 = yes)
+\EvProbeTrivyRegularPkg,1.0,1,results/tables/rootcause_evidence_images.csv,trivy reports regular-pkg (1 = yes)
+\EvProbeTrivyLinkedPkg,0.0,0,results/tables/rootcause_evidence_images.csv,trivy reports linked-pkg (1 = yes)
+\EvProbeCdxgenRegularPkg,1.0,1,results/tables/rootcause_evidence_images.csv,cdxgen reports regular-pkg (1 = yes)
+\EvProbeCdxgenLinkedPkg,0.0,0,results/tables/rootcause_evidence_images.csv,cdxgen reports linked-pkg (1 = yes)

@@ -38,7 +38,10 @@ analysis() {
   run scripts/analyze.py
   run scripts/sensitivity.py
   run scripts/vuln_scan.py --skip-scan
+  run scripts/rootcause_evidence.py
   run scripts/figures.py
+  run scripts/paper_numbers.py          # every number and table the paper prints
+  run scripts/check_paper.py --numbers  # independent recomputation of the headline numbers
 }
 
 case "$LEVEL" in
@@ -65,6 +68,7 @@ case "$LEVEL" in
     run scripts/rerun_online.py --targets "${NET_TARGETS[@]}" --reps 1 2 --expect "${NET_EXPECT[@]}" --gap-minutes 40 --max-attempts 5
     run scripts/rerun_online.py --targets "${NET_TARGETS[@]}" --reps 1 --config best --expect "${NET_EXPECT[@]}" --gap-minutes 40 --max-attempts 5
     run scripts/vuln_scan.py
+    run scripts/rootcause_evidence.py --images   # image-layer evidence (pnpm hard links, controlled probe)
     analysis
     # rebuilt images and live registries drift over time: differences are expected and explained in docs/REPLICATION.md
     run scripts/check_reproduction.py || echo "(differences listed above: see docs/REPLICATION.md, 'Full re-run')"

@@ -412,7 +412,7 @@ Results (micro, strict):
 
 - **G-S1:** Syft and Trivy read only `gradle.lockfile`, and this project (like most Gradle projects) has none.
 - cdxgen runs Gradle, but its image has no Java 17 toolchain. The build fails ("Cannot find a Java installation … languageVersion=17"), yet cdxgen **exits 0 and writes an SBOM with no dependencies**. This is a silent failure.
-- **G-S2:** Gradle-published JARs (Spring's own modules, Hibernate, AspectJ, JSpecify) carry **no `pom.properties`**. Syft guesses their groupId (e.g. `pkg:maven/spring-boot-cache/spring-boot-cache`, `org.aspectj.weaver`), which gives 27 namespace-diff misses. Trivy and cdxgen look up the SHA-1 and mostly get it right.
+- **G-S2:** Gradle-published JARs (Spring's own modules, Hibernate, AspectJ, JSpecify) carry **no `pom.properties`**. Syft guesses their groupId (e.g. `pkg:maven/spring-boot-cache/spring-boot-cache`, `org.aspectj.weaver`), which gives 26 of its 27 strict misses (namespace-diff; the 27th, `font-awesome`, is not found at all). Trivy and cdxgen look up the SHA-1 and mostly get it right.
 - Syft names the outer JAR after its `Main-Class` (`org.springframework.boot.loader.launch.jarlauncher:app`).
 - The petclinic JAR embeds its own CycloneDX SBOM (`META-INF/sbom/application.cdx.json`). Whether tools use it is checked in Step 3.
 - GT fix: an action in a sub-directory (`gradle/actions/setup-gradle@v4`) is recorded as purl name `actions` with subpath `setup-gradle`. Both spellings are aliases.
