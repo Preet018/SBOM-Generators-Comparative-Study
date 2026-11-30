@@ -25,17 +25,20 @@
 
 \author{Chahak~Agarwal,
         Devdeep~Sarkar,
-        and~Preet~Chandrakar%
-\thanks{C.~Agarwal (MT2025031), D.~Sarkar (MT2025042) and P.~Chandrakar (MT2025094) are with
-the International Institute of Information Technology Bangalore, Bengaluru, India (e-mail: [corresponding author]).}}
+        Preet~Chandrakar,
+        and~B.~Thangaraju%
+\thanks{C.~Agarwal (MT2025031), D.~Sarkar (MT2025042), P.~Chandrakar (MT2025094) and B.~Thangaraju are with
+the International Institute of Information Technology Bangalore, Bengaluru, India
+(e-mail: Chahak.Agarwal@iiitb.ac.in; Devdeep.Sarkar@iiitb.ac.in; Preet.Chandrakar@iiitb.ac.in; b.thangaraju@iiitb.ac.in).
+(Corresponding author: Devdeep Sarkar.)}}
 
-\markboth{Draft for supervisor review}%
+\markboth{}%
 {Agarwal \MakeLowercase{\textit{et al.}}: Same Software, Different Inventories}
 
 \maketitle
 
 \begin{abstract}
-Software bills of materials (SBOMs) are now required by regulation, yet most are produced by generators whose completeness is rarely checked. We compare three widely used open-source generators, Syft, Trivy and cdxgen, with a validated, component-level ground truth for \NTargets{} targets, \NImages{} of them container images, and follow the same applications from source tree to built artifact to image. On images, all three tools list operating-system packages completely and report few false components (precision \PrecImgSyft{} to \PrecImgTrivy{}), but none is best overall: Syft has the highest pooled recall (\RecImgSyft{}), cdxgen the highest mean recall per image (\RecMacroImgCdxgen{}), and removing a single image reverses the pooled ranking. Because the tools miss different components, merging the SBOMs of Syft and cdxgen raises recall to \RecUnionSyftCdxgenImg{}. SBOMs of source trees depend on lockfiles, pinning and default dependency scopes and differ widely between tools, whereas from the built artifact onwards the application layer is reported consistently across base images. All tools miss bundled JavaScript, statically linked and vendored native code, and native libraries inside Python wheels, and we trace each tool-specific gap to a concrete cause, such as unread hard-linked npm metadata and silent degradation when Maven Central throttles requests. Reported fields are rarely wrong but often missing. Finally, vulnerability scanners recover almost all findings from SBOMs of their own vendor's generator but lose most operating-system findings across vendors, because the link from a binary to its source package is not standardised. We derive a practitioner guide and provide a replication package.
+Software bills of materials (SBOMs) are now required by regulation, yet most are produced by generators whose completeness is rarely checked. We compare three widely used open-source generators, Syft, Trivy and cdxgen, with a validated, component-level ground truth for \NTargets{} targets, \NImages{} of them container images, and follow the same applications from source tree to built artifact to image. On images, all three tools list operating-system packages completely and report few false components (precision \PrecImgSyft{} to \PrecImgTrivy{}), but none is best overall: Syft has the highest pooled recall (\RecImgSyft{}), cdxgen the highest mean recall per image (\RecMacroImgCdxgen{}), and removing a single image reverses the pooled ranking. Because the tools miss different components, merging the SBOMs of Syft and cdxgen raises recall to \RecUnionSyftCdxgenImg{}. SBOMs of source trees depend on lockfiles, pinning and default dependency scopes and differ widely between tools, whereas from the built artifact onwards the application layer is reported consistently across base images. All tools miss bundled JavaScript, statically linked and vendored native code, and native libraries inside Python wheels, and we trace each tool-specific gap to a concrete cause, such as unread hard-linked npm metadata and silent degradation when Maven Central throttles requests. Reported fields are rarely wrong but often missing. Finally, vulnerability scanners recover almost all findings from SBOMs of their own vendor's generator but lose most operating-system findings across vendors, because the link from a binary to its source package is not standardized. We derive a practitioner guide and provide a replication package.
 \end{abstract}
 
 \begin{IEEEkeywords}

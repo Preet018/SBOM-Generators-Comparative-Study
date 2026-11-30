@@ -173,7 +173,7 @@ pipeline {
         success {
             echo 'Pipeline successfully completed!'
             emailext(
-                to: 'chandrakarpreet.1100@gmail.com',
+                to: 'team@example.com',
                 subject: 'Build Success: Log Anomaly Detection',
                 body: """The Jenkins pipeline for the Log Anomaly Detection project has completed successfully.\n\nJob: ${env.JOB_NAME}\nBuild Number: ${env.BUILD_NUMBER}\nBuild URL: ${env.BUILD_URL}"""
             )
@@ -181,7 +181,7 @@ pipeline {
         failure {
             echo 'Pipeline failed!'
             emailext(
-                to: 'chandrakarpreet.1100@gmail.com',
+                to: 'team@example.com',
                 subject: 'Build Failure: Log Anomaly Detection',
                 body: """The Jenkins pipeline for the Log Anomaly Detection project has failed.\n\nJob: ${env.JOB_NAME}\nBuild Number: ${env.BUILD_NUMBER}\nBuild URL: ${env.BUILD_URL}"""
             )

@@ -300,7 +300,7 @@ def build(R: Registry):
         rows.append([TOOLTEX[t], R.get(f"PurlPresent{w}"), R.get(f"CpePresent{w}"), R.get(f"HashPresent{w}"), R.get(f"HashCorrect{w}"),
                      R.get(f"LicensePresent{w}"), R.get(f"LicenseCorrect{w}"), R.get(f"SpdxIdentical{w}")])
     tables["rq4_fields"] = table(["Tool", "purl", "CPE", "present", "correct", "present", "correct", "identical"], rows, "lrrrrrrr",
-                                 groups=[("", 3), ("Hash", 2), ("Licence", 2), ("SPDX", 1)])
+                                 groups=[("", 3), ("Hash", 2), ("License", 2), ("SPDX", 1)])
     lic = pd.read_csv(T / "rq4_licenses.csv").set_index(["tool", "eco"])
     rows = []
     for eco, ename in (("maven", "Maven"), ("npm", "npm"), ("pypi", "PyPI")):

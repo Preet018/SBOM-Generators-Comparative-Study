@@ -12,7 +12,7 @@ The CISA draft asks producers to state whether an SBOM was generated before, dur
 
 \subsection{Silent failures are the real risk}
 
-The most dangerous behaviours we observed were not low recall but failures that leave no trace. cdxgen produced an empty SBOM with exit code \EvGSOneCdxgenExit{} after the Gradle build it had started failed, and it degraded silently when Maven Central throttled its lookups, because the service signals throttling as ``not found''. Trivy and cdxgen dropped most of a pnpm installation without any warning and with exit code zero. In each case the SBOM looked valid. Trivy's behaviour when the repository refused its requests, to stop with an error, is preferable: a missing SBOM is noticed, an incomplete one is not. SBOM pipelines should therefore check more than the exit code, for example by comparing the number of components with the previous build or, for cdxgen, by counting the components identified by hash.
+The most dangerous behaviors we observed were not low recall but failures that leave no trace. cdxgen produced an empty SBOM with exit code \EvGSOneCdxgenExit{} after the Gradle build it had started failed, and it degraded silently when Maven Central throttled its lookups, because the service signals throttling as ``not found''. Trivy and cdxgen dropped most of a pnpm installation without any warning and with exit code zero. In each case the SBOM looked valid. Trivy's behavior when the repository refused its requests, to stop with an error, is preferable: a missing SBOM is noticed, an incomplete one is not. SBOM pipelines should therefore check more than the exit code, for example by comparing the number of components with the previous build or, for cdxgen, by counting the components identified by hash.
 
 \subsection{Interoperability is a standards problem}
 
@@ -39,7 +39,7 @@ Python image & Use cdxgen if wheels embed SBOMs, as some Rust-based extensions d
 Source tree & Generate from the built artifact where possible. Otherwise commit lockfiles and pin requirements, enable development or transitive dependencies explicitly if they are wanted, and prefer cdxgen for Maven projects without a lockfile. For Gradle, commit a lockfile or use the JAR, and check that cdxgen's own build of the project succeeded. & RQ2 \\
 Bundled JavaScript, static linking, vendored code & No generator detects these. Record them during the build, for example from source maps or the build recipe, and add them to the SBOM. & RQ3 \\
 cdxgen on Java in CI & Ensure reliable access to Maven Central or a mirror, and check that the hash-based identifications are present; the exit code does not reveal degradation. & Network \\
-Licences & Use Syft or Trivy where Maven licences are needed; cdxgen reports none. & RQ4 \\
+Licenses & Use Syft or Trivy where Maven licenses are needed; cdxgen reports none. & RQ4 \\
 SPDX required & Syft and Trivy give SPDX equivalent to their CycloneDX output; cdxgen's SPDX 3.0.1 output differs from its CycloneDX output. & RQ4 \\
 \bottomrule
 \end{tabular}

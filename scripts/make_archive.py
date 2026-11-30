@@ -18,11 +18,14 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import json
+import re
 import subprocess
 import tarfile
 import zipfile
 from datetime import datetime, timezone
+from pathlib import Path
 
 from common import ROOT, WORK, log, plain, write_json
 
@@ -46,8 +49,23 @@ def repo_files() -> list[str]:
     return sorted(f for f in out.split("\0") if f and (ROOT / f).is_file())
 
 
-def tar_dirs(dest, dirs: list[str]) -> dict:
-    n = size = 0
+def _local_path_patterns() -> list[tuple[re.Pattern, bytes]]:
+    """The machine's own paths (they appear in the docker command recorded at the top of each tool log).
+    This checkout and the main checkout it belongs to (they differ for a git worktree) -> <repo>;
+    any other path under the home folder -> <home>. Longest path first, so a nested checkout is replaced whole."""
+    home = str(Path.home())
+    common = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=plain(ROOT),
+                            capture_output=True, text=True, check=True).stdout.strip()
+    roots = sorted({str(Path(plain(ROOT))), str(Path(common).parent)}, key=len, reverse=True)
+    sep = r"[\\/]"
+    esc = lambda s: sep.join(re.escape(x) for x in re.split(r"[\\/]", s))
+    pats = [(re.compile(esc(r).encode(), re.I), b"<repo>") for r in roots]
+    return pats + [(re.compile(esc(home).encode(), re.I), b"<home>")]
+
+
+def tar_dirs(dest, dirs: list[str], sanitize: bool = False) -> dict:
+    n = size = cleaned = 0
+    pats = _local_path_patterns() if sanitize else []
     with tarfile.open(dest, "w:gz", compresslevel=6) as tf:
         for d in dirs:
             src = WORK / d
@@ -55,10 +73,21 @@ def tar_dirs(dest, dirs: list[str]) -> dict:
                 raise SystemExit(f"missing {plain(src)}")
             for p in sorted(src.rglob("*")):
                 if p.is_file():
-                    tf.add(p, arcname=f"work/{p.relative_to(WORK).as_posix()}", recursive=False)
+                    arc = f"work/{p.relative_to(WORK).as_posix()}"
+                    data = p.read_bytes() if pats else b""
+                    new = data
+                    for rx, repl in pats:
+                        new = rx.sub(repl, new)
+                    if pats and new != data:
+                        info = tf.gettarinfo(p, arcname=arc)
+                        info.size = len(new)
+                        tf.addfile(info, io.BytesIO(new))
+                        cleaned += 1
+                    else:
+                        tf.add(p, arcname=arc, recursive=False)
                     n += 1
-                    size += p.stat().st_size
-    return {"files": n, "bytes_uncompressed": size}
+                    size += len(new) if pats else p.stat().st_size
+    return {"files": n, "bytes_uncompressed": size, **({"files_with_local_paths_replaced": cleaned} if sanitize else {})}
 
 
 def main() -> int:
@@ -79,7 +108,7 @@ def main() -> int:
     log(f"{code.name}: {len(files)} files")
 
     data = DIST / f"p16-data-{stamp}.tar.gz"
-    manifest["archives"][data.name] = {**tar_dirs(data, DATA_DIRS), "contents": "work/" + ", work/".join(DATA_DIRS)}
+    manifest["archives"][data.name] = {**tar_dirs(data, DATA_DIRS, sanitize=True), "contents": "work/" + ", work/".join(DATA_DIRS)}
     log(f"{data.name}: {manifest['archives'][data.name]['files']} files")
 
     if a.with_db:
