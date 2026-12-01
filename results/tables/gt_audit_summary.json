@@ -1,0 +1,26 @@
+{
+ "components": {
+  "sampled": 150,
+  "auto": {
+   "correct": 148,
+   "review": 2
+  },
+  "final": {
+   "correct": 150
+  },
+  "unresolved": 0
+ },
+ "matches": {
+  "sampled": 149,
+  "auto": {
+   "correct": 60,
+   "review": 89
+  },
+  "final": {
+   "correct": 147,
+   "wrong": 2
+  },
+  "unresolved": 0
+ },
+ "seed": 16
+}
