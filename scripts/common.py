@@ -37,19 +37,28 @@ STAGING_DIR = WORK / "staging"      # derived source trees
 BUILDINFO_DIR = WORK / "buildinfo"  # ground-truth inputs from build stages
 LOGS_DIR = WORK / "logs"
 TMP_DIR = WORK / "tmp"
-RESULTS_DIR = ROOT / "results"
+# Two study contexts share the tools, the data folder and the ground-truth directory but never mix their results:
+#   main   (default)          the 45-target corpus: targets.yaml, results/
+#   sample (P16_STUDY=sample) the in-the-wild check, images drawn from Docker Hub official images:
+#                             targets_sample.yaml, results/sample/
+STUDY = os.environ.get("P16_STUDY", "main")
+if STUDY not in ("main", "sample"):
+    raise SystemExit(f"P16_STUDY must be 'main' or 'sample', not {STUDY!r}")
+CATALOG_FILE = ROOT / ("targets_sample.yaml" if STUDY == "sample" else "targets.yaml")
+RESULTS_DIR = ROOT / "results" / "sample" if STUDY == "sample" else ROOT / "results"
 
 PLATFORM = "linux/amd64"
 
 
 def load_catalog(include_cut: bool = False) -> dict:
     """Target catalog. Targets marked `cut:` stay documented in targets.yaml but are excluded by default."""
-    with open(ROOT / "targets.yaml", encoding="utf-8") as fh:
+    with open(CATALOG_FILE, encoding="utf-8") as fh:
         catalog = yaml.safe_load(fh)
+    catalog.setdefault("buildinfo", [])
     ids = [t["id"] for t in catalog["targets"]]
     dupes = {i for i in ids if ids.count(i) > 1}
     if dupes:
-        raise SystemExit(f"duplicate target ids in targets.yaml: {sorted(dupes)}")
+        raise SystemExit(f"duplicate target ids in {CATALOG_FILE.name}: {sorted(dupes)}")
     catalog["cut"] = {t["id"]: t["cut"] for t in catalog["targets"] if t.get("cut")}
     if not include_cut:
         catalog["targets"] = [t for t in catalog["targets"] if not t.get("cut")]

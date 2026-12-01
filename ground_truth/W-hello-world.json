@@ -1,0 +1,22 @@
+{
+  "components": [],
+  "generated_utc": "2026-12-01T09:55:30+00:00",
+  "kind": "image",
+  "notes": [
+    "os-release: ID=None VERSION_ID=None"
+  ],
+  "os": {
+    "id": null,
+    "pretty_name": null,
+    "version_id": null
+  },
+  "stage": "S3",
+  "stats": {
+    "by_eco": {},
+    "by_mechanism": {},
+    "by_tier": {},
+    "total": 0
+  },
+  "subject": "sample-hello-world",
+  "target": "W-hello-world"
+}

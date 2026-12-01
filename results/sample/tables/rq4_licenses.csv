@@ -1,0 +1,8 @@
+tool,eco,equal,partial,conflict,tool-none,gt-unknown,unmappable,compared,correct,correct_or_partial,present_when_gt_known
+cdxgen,maven,0,0,0,39,114,0,0,,,0.0
+cdxgen,npm,1,0,0,0,0,0,1,1.0,1.0,1.0
+cdxgen,pypi,0,0,0,0,0,1,0,,,1.0
+syft,maven,57,0,0,0,148,9,57,1.0,1.0,1.0
+syft,npm,1,0,0,0,0,0,1,1.0,1.0,1.0
+syft,pypi,0,0,0,2,0,5,0,,,0.7142857142857143
+trivy,npm,1,0,0,0,0,0,1,1.0,1.0,1.0

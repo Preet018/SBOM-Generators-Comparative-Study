@@ -100,7 +100,7 @@ def os_oracles(c: Checker, targets: list[dict]):
                 out = sh(tid, "apk info -v 2>/dev/null")
                 gt_strings = {f"{n}-{v}" for n, v in gt_apk}
                 compare(c, tid, "apk packages (apk info -v)", set(out.split()), gt_strings)
-            if gt_rpm and (not tid.startswith("X-") or has_cmd(tid, "rpm")):
+            if gt_rpm and (not tid.startswith(("X-", "W-")) or has_cmd(tid, "rpm")):
                 out = sh(tid, "rpm -qa --qf '%{NAME}\\t%{EPOCHNUM}\\t%{VERSION}-%{RELEASE}\\n'")
                 oracle = {(n, (f"{e}:" if e != "0" else "") + v) for n, e, v in (l.split("\t") for l in out.splitlines())}
                 compare(c, tid, "rpm packages (rpm -qa)", oracle, gt_rpm)
@@ -147,8 +147,20 @@ def go_oracle(c: Checker):
             (tmp / fname).write_bytes(data)
             out = subprocess.run(["docker", "run", "--rm", "-v", f"{plain(tmp)}:/b:ro", GOLANG_IMAGE, "go", "version",
                                   "-m", f"/b/{fname}"], capture_output=True, text=True).stdout
-            official = {(m.group(1), m.group(2)) for m in re.finditer(r"^\s+dep\s+(\S+)\s+(\S+)", out, re.M)}
-            ours = {(d["path"], d["version"]) for d in mine["deps"]}
+            # effective identities: a `=>` line replaces the dep above it (a fork: its path and version; a local
+            # directory: part of the main module, left out on both sides)
+            official, last = set(), None
+            for line in out.splitlines():
+                f = line.split()
+                if len(f) >= 3 and f[0] == "dep":
+                    last = (f[1], f[2])
+                    official.add(last)
+                elif len(f) >= 2 and f[0] == "=>" and last:
+                    official.discard(last)
+                    if not f[1].startswith((".", "/")):
+                        official.add((f[1], f[2]))
+            ours = {(d.get("replaced_by") or d["path"], d["version"]) for d in mine["deps"]
+                    if not (d.get("replaced_by") or "").startswith((".", "/"))}
             go_ver = out.split(":", 1)[1].split()[0] if ":" in out else None
             c.check(tid, f"Go deps of {p} == go version -m ({len(official)} deps, {go_ver})",
                     ours == official and go_ver == mine["go_version"],
@@ -172,7 +184,7 @@ def elf_oracle(c: Checker):
 
 # ----------------------------------------------------------------------------- public images (generic oracles)
 def public_targets() -> list[dict]:
-    return [t for t in load_catalog()["targets"] if t["id"].startswith("X-")]
+    return [t for t in load_catalog()["targets"] if t["id"].startswith(("X-", "W-"))]
 
 
 def has_cmd(tid: str, cmd: str) -> bool:

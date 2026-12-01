@@ -1,0 +1,2515 @@
+{
+  "runs": [
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-amazonlinux.json --no-progress -t docker --format cyclonedx,spdx /img/W-amazonlinux.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-amazonlinux-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 3762302,
+          "components": 3816,
+          "path": "work/sboms/default/cdxgen/rep1/W-amazonlinux.json",
+          "sha256": "a468315e4ca55feda29a24dadf24aea326a6feb3fec371d5cd5cf37fdb8e90f9"
+        },
+        "spdx": {
+          "bytes": 8234812,
+          "components": 147,
+          "path": "work/sboms/default/cdxgen/rep1/W-amazonlinux.spdx.json",
+          "sha256": "bc5da60f9db00e1c0f53ac07b4984f4663dbff520bfe0817cd28f54e36d9cc90"
+        }
+      },
+      "rep": 1,
+      "seconds": 25.8,
+      "status": "ok",
+      "target": "W-amazonlinux",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-docker.json --no-progress -t docker --format cyclonedx,spdx /img/W-docker.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-docker-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1075184,
+          "components": 1135,
+          "path": "work/sboms/default/cdxgen/rep1/W-docker.json",
+          "sha256": "e9a0c3c14f19858002119a32b0959834c94550eaf71fe7ffc14b1a28d15e4319"
+        },
+        "spdx": {
+          "bytes": 2340245,
+          "components": 608,
+          "path": "work/sboms/default/cdxgen/rep1/W-docker.spdx.json",
+          "sha256": "3f5239bf85f0c31eae1460c00a8974f1f4c7e42e4b34d0c2b7872620d7f23dd9"
+        }
+      },
+      "rep": 1,
+      "seconds": 16.3,
+      "status": "ok",
+      "target": "W-docker",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-eclipse-mosquitto.json --no-progress -t docker --format cyclonedx,spdx /img/W-eclipse-mosquitto.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-eclipse-mosquitto-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 585659,
+          "components": 438,
+          "path": "work/sboms/default/cdxgen/rep1/W-eclipse-mosquitto.json",
+          "sha256": "4f36b8ca7d40b945b0edfd1152ea7a15f6b65675b4ecaea57b5996158f8c1aee"
+        },
+        "spdx": {
+          "bytes": 1165250,
+          "components": 166,
+          "path": "work/sboms/default/cdxgen/rep1/W-eclipse-mosquitto.spdx.json",
+          "sha256": "14510fcb13d18f53b257107df36115dd014dffd59d780a8fb69de3ce0eef2079"
+        }
+      },
+      "rep": 1,
+      "seconds": 8.2,
+      "status": "ok",
+      "target": "W-eclipse-mosquitto",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-fedora.json --no-progress -t docker --format cyclonedx,spdx /img/W-fedora.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-fedora-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 2703716,
+          "components": 2920,
+          "path": "work/sboms/default/cdxgen/rep1/W-fedora.json",
+          "sha256": "b3d61f37e022d3b616986ae36733058449237b2df1ca088888e0b97c2fbc3276"
+        },
+        "spdx": {
+          "bytes": 6414154,
+          "components": 184,
+          "path": "work/sboms/default/cdxgen/rep1/W-fedora.spdx.json",
+          "sha256": "bbc63847f307b60cffe9a43eaddd38a33e1fe5c6caf4f8360bfbbe7cb7f77f9f"
+        }
+      },
+      "rep": 1,
+      "seconds": 73.5,
+      "status": "ok",
+      "target": "W-fedora",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-golang.json --no-progress -t docker --format cyclonedx,spdx /img/W-golang.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-golang-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 8656139,
+          "components": 9737,
+          "path": "work/sboms/default/cdxgen/rep1/W-golang.json",
+          "sha256": "30252dcf321dfe4b0a2c9366a747dc19bc7ad15b1496c40f075d00d6385f3da6"
+        },
+        "spdx": {
+          "bytes": 19694775,
+          "components": 506,
+          "path": "work/sboms/default/cdxgen/rep1/W-golang.spdx.json",
+          "sha256": "08d8f0abc5cb457528d8d119a11ef5abf1874c5a6f84c931f5ddd5aefe88b4c6"
+        }
+      },
+      "rep": 1,
+      "seconds": 108.9,
+      "status": "ok",
+      "target": "W-golang",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-haproxy.json --no-progress -t docker --format cyclonedx,spdx /img/W-haproxy.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-haproxy-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 2078333,
+          "components": 2025,
+          "path": "work/sboms/default/cdxgen/rep1/W-haproxy.json",
+          "sha256": "39f4b26b07ef51212009eb8629da667ea62a0c4c893247caeb4eb3220ef2e08d"
+        },
+        "spdx": {
+          "bytes": 4573333,
+          "components": 293,
+          "path": "work/sboms/default/cdxgen/rep1/W-haproxy.spdx.json",
+          "sha256": "4bda13b27c18bfb8a386de5fc6bc71d296a97e417b50240814df6706d8e20e86"
+        }
+      },
+      "rep": 1,
+      "seconds": 17.2,
+      "status": "ok",
+      "target": "W-haproxy",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-hello-world.json --no-progress -t docker --format cyclonedx,spdx /img/W-hello-world.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-hello-world-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 3984,
+          "components": 0,
+          "path": "work/sboms/default/cdxgen/rep1/W-hello-world.json",
+          "sha256": "21723b92e825e5dbce2d003cf97b1ab43935e2f2c12258f4fb76aa251826196c"
+        },
+        "spdx": {
+          "bytes": 4869,
+          "components": 1,
+          "path": "work/sboms/default/cdxgen/rep1/W-hello-world.spdx.json",
+          "sha256": "88c9eb3ccee26b2aa9d2ed9f26c780e64886fb15e36004f6b200260405604bea"
+        }
+      },
+      "rep": 1,
+      "seconds": 5.7,
+      "status": "ok",
+      "target": "W-hello-world",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-httpd.json --no-progress -t docker --format cyclonedx,spdx /img/W-httpd.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-httpd-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 2171703,
+          "components": 2124,
+          "path": "work/sboms/default/cdxgen/rep1/W-httpd.json",
+          "sha256": "95239a7d0e18eb03257675dedfe3e5a3c9604c226b8eba21453bb14d0e71568a"
+        },
+        "spdx": {
+          "bytes": 4801051,
+          "components": 344,
+          "path": "work/sboms/default/cdxgen/rep1/W-httpd.spdx.json",
+          "sha256": "98def86bf3de60243b607aa630fcd8f9cf1235772b7f94c278182d1a151e7227"
+        }
+      },
+      "rep": 1,
+      "seconds": 17.4,
+      "status": "ok",
+      "target": "W-httpd",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-influxdb.json --no-progress -t docker --format cyclonedx,spdx /img/W-influxdb.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-influxdb-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 2284417,
+          "components": 2374,
+          "path": "work/sboms/default/cdxgen/rep1/W-influxdb.json",
+          "sha256": "4131bb60b440faf32170b2be6e37f78f866ed6dff72841e41dea8da99a294398"
+        },
+        "spdx": {
+          "bytes": 5109636,
+          "components": 634,
+          "path": "work/sboms/default/cdxgen/rep1/W-influxdb.spdx.json",
+          "sha256": "36e7fc47ee8c198c350482de765c9d2a49321f9b2340a3a8b2a087f57b116c93"
+        }
+      },
+      "rep": 1,
+      "seconds": 22.8,
+      "status": "ok",
+      "target": "W-influxdb",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-kong.json --no-progress -t docker --format cyclonedx,spdx /img/W-kong.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-kong-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 3608518,
+          "components": 3867,
+          "path": "work/sboms/default/cdxgen/rep1/W-kong.json",
+          "sha256": "a28ea35b4f45dec7562d1afc44d50c1d445e3cbf942d03228a0edf27c81e87e2"
+        },
+        "spdx": {
+          "bytes": 8129978,
+          "components": 309,
+          "path": "work/sboms/default/cdxgen/rep1/W-kong.spdx.json",
+          "sha256": "6957fccfd05eadba18952680c81497bd676643e4f0b075786b6c181034602cd4"
+        }
+      },
+      "rep": 1,
+      "seconds": 46.0,
+      "status": "ok",
+      "target": "W-kong",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-memcached.json --no-progress -t docker --format cyclonedx,spdx /img/W-memcached.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-memcached-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1613159,
+          "components": 1725,
+          "path": "work/sboms/default/cdxgen/rep1/W-memcached.json",
+          "sha256": "9d171bef9fda366d9676b594a9fba61e8430fac75b493558ac2822e893a15e29"
+        },
+        "spdx": {
+          "bytes": 3738940,
+          "components": 145,
+          "path": "work/sboms/default/cdxgen/rep1/W-memcached.spdx.json",
+          "sha256": "b144d33cb7af29d4b3295d8b2d5dc9f93493bdebe92ea8b30066797b346eb9f5"
+        }
+      },
+      "rep": 1,
+      "seconds": 16.9,
+      "status": "ok",
+      "target": "W-memcached",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-nextcloud.json --no-progress -t docker --format cyclonedx,spdx /img/W-nextcloud.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-nextcloud-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 8871323,
+          "components": 9704,
+          "path": "work/sboms/default/cdxgen/rep1/W-nextcloud.json",
+          "sha256": "7816cbe1644f6b6877005e8f12e25c02c1a2a3f96d0a019749bbc90286b0b274"
+        },
+        "spdx": {
+          "bytes": 20237995,
+          "components": 835,
+          "path": "work/sboms/default/cdxgen/rep1/W-nextcloud.spdx.json",
+          "sha256": "2566a0ad3654e752e5e9641a7f0a8a88b20931f59fec03722cbec0115a52c402"
+        }
+      },
+      "rep": 1,
+      "seconds": 167.1,
+      "status": "ok",
+      "target": "W-nextcloud",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-rabbitmq.json --no-progress -t docker --format cyclonedx,spdx /img/W-rabbitmq.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-rabbitmq-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 4497846,
+          "components": 5077,
+          "path": "work/sboms/default/cdxgen/rep1/W-rabbitmq.json",
+          "sha256": "2f8d8f71893b295eae373615541688820960800758c9526beee6e2a1aa0c8849"
+        },
+        "spdx": {
+          "bytes": 10256602,
+          "components": 272,
+          "path": "work/sboms/default/cdxgen/rep1/W-rabbitmq.spdx.json",
+          "sha256": "55aa1f0aa5cb5c279c36e7f35977f49c501737fb481b27649a997aa500a65eff"
+        }
+      },
+      "rep": 1,
+      "seconds": 38.1,
+      "status": "ok",
+      "target": "W-rabbitmq",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-redis.json --no-progress -t docker --format cyclonedx,spdx /img/W-redis.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-redis-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1598439,
+          "components": 1711,
+          "path": "work/sboms/default/cdxgen/rep1/W-redis.json",
+          "sha256": "d23e9c5178b43a281bbadbbfa38785e77cc97a2ae74b2ba4f18f1e8568d932e3"
+        },
+        "spdx": {
+          "bytes": 3705113,
+          "components": 139,
+          "path": "work/sboms/default/cdxgen/rep1/W-redis.spdx.json",
+          "sha256": "9bdf5d1bee8ad7f01090df0b52885caeeaa8ac68307ae5214fb17a41c94cef5f"
+        }
+      },
+      "rep": 1,
+      "seconds": 17.3,
+      "status": "ok",
+      "target": "W-redis",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-ruby.json --no-progress -t docker --format cyclonedx,spdx /img/W-ruby.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-ruby-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 12573744,
+          "components": 14153,
+          "path": "work/sboms/default/cdxgen/rep1/W-ruby.json",
+          "sha256": "063bf276b54ead71db66adee0aec773349f65c58f01809529ffd5244b2dfe494"
+        },
+        "spdx": {
+          "bytes": 28756404,
+          "components": 870,
+          "path": "work/sboms/default/cdxgen/rep1/W-ruby.spdx.json",
+          "sha256": "b36752e4cb50a4e2f35bb8672dcd74441d261323bbe519c80045b978bba289a7"
+        }
+      },
+      "rep": 1,
+      "seconds": 98.3,
+      "status": "ok",
+      "target": "W-ruby",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-sonarqube.json --no-progress -t docker --format cyclonedx,spdx /img/W-sonarqube.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-sonarqube-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 16799554,
+          "components": 2777,
+          "path": "work/sboms/default/cdxgen/rep1/W-sonarqube.json",
+          "sha256": "c2b9fa2302616fe085d9dbb13f09f4143b95439a9b727af7109fbf52e83b3a0a"
+        },
+        "spdx": {
+          "bytes": 20124237,
+          "components": 599,
+          "path": "work/sboms/default/cdxgen/rep1/W-sonarqube.spdx.json",
+          "sha256": "7110efd35671fc472dacd06e6aaedfb637c327301a285c2babf7ff179119a7ff"
+        }
+      },
+      "rep": 1,
+      "seconds": 526.0,
+      "status": "ok",
+      "target": "W-sonarqube",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-spiped.json --no-progress -t docker --format cyclonedx,spdx /img/W-spiped.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-spiped-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 3129071,
+          "components": 3684,
+          "path": "work/sboms/default/cdxgen/rep1/W-spiped.json",
+          "sha256": "9e240498d7d1649b724dc5b78391529e1b5d6148926461ef4e453d4f3229007a"
+        },
+        "spdx": {
+          "bytes": 7389190,
+          "components": 149,
+          "path": "work/sboms/default/cdxgen/rep1/W-spiped.spdx.json",
+          "sha256": "b997396d62ebc0040f32474905ea856c637287e71987969d098e686ae5f53824"
+        }
+      },
+      "rep": 1,
+      "seconds": 20.6,
+      "status": "ok",
+      "target": "W-spiped",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-telegraf.json --no-progress -t docker --format cyclonedx,spdx /img/W-telegraf.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-telegraf-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 4600973,
+          "components": 5195,
+          "path": "work/sboms/default/cdxgen/rep1/W-telegraf.json",
+          "sha256": "c1ef8ffaa817bbf259f403d2c65f9c008084d9ecf78d53c29bc34b1cab257f75"
+        },
+        "spdx": {
+          "bytes": 10448918,
+          "components": 942,
+          "path": "work/sboms/default/cdxgen/rep1/W-telegraf.spdx.json",
+          "sha256": "df90329a024f56a5d1a0cc38f024b714966b0639f7efeecb58434bf8fbcbde99"
+        }
+      },
+      "rep": 1,
+      "seconds": 39.0,
+      "status": "ok",
+      "target": "W-telegraf",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-traefik.json --no-progress -t docker --format cyclonedx,spdx /img/W-traefik.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-traefik-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 684269,
+          "components": 708,
+          "path": "work/sboms/default/cdxgen/rep1/W-traefik.json",
+          "sha256": "17dcc5eec7d2a66cb23b8f28e3895ce667818149b9d71b5ccca11f5094415252"
+        },
+        "spdx": {
+          "bytes": 1405618,
+          "components": 511,
+          "path": "work/sboms/default/cdxgen/rep1/W-traefik.spdx.json",
+          "sha256": "e6085ecf3bfba2a59a5b88523f48fcc7b0cf9c7d81dedff60450d3ad71555b86"
+        }
+      },
+      "rep": 1,
+      "seconds": 12.5,
+      "status": "ok",
+      "target": "W-traefik",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e -o /out/W-wordpress.json --no-progress -t docker --format cyclonedx,spdx /img/W-wordpress.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-cdxgen-rep1-W-wordpress-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 8175814,
+          "components": 9079,
+          "path": "work/sboms/default/cdxgen/rep1/W-wordpress.json",
+          "sha256": "353fb237759723bcec9bf0d1732573778eee9b97a8e115ffd16e7685607fdb85"
+        },
+        "spdx": {
+          "bytes": 18551754,
+          "components": 547,
+          "path": "work/sboms/default/cdxgen/rep1/W-wordpress.spdx.json",
+          "sha256": "d6a89bf6a70fba39b4d1bc55bb0929906445a8881b96ae5332c0c103ab06e146"
+        }
+      },
+      "rep": 1,
+      "seconds": 77.6,
+      "status": "ok",
+      "target": "W-wordpress",
+      "tool": "cdxgen",
+      "tool_image": "ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-amazonlinux.tar -o cyclonedx-json=/out/W-amazonlinux.json -o spdx-json=/out/W-amazonlinux.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-amazonlinux-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 2006535,
+          "components": 6437,
+          "path": "work/sboms/default/syft/rep1/W-amazonlinux.json",
+          "sha256": "7ca01cb6826c769fd680359bc83e5fe47a247e7749fe761fd016d36a576d26a4"
+        },
+        "spdx": {
+          "bytes": 5009246,
+          "components": 110,
+          "path": "work/sboms/default/syft/rep1/W-amazonlinux.spdx.json",
+          "sha256": "d885a66e170f0c23f9db9513f6c854aab910c1faa9adb2bdc35121d5a139961f"
+        }
+      },
+      "rep": 1,
+      "seconds": 9.8,
+      "status": "ok",
+      "target": "W-amazonlinux",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-docker.tar -o cyclonedx-json=/out/W-docker.json -o spdx-json=/out/W-docker.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-docker-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1102774,
+          "components": 1341,
+          "path": "work/sboms/default/syft/rep1/W-docker.json",
+          "sha256": "b8b90fe60a2a3f227dde21a36d1f8744133174018a70a01f1803fa48aaba1fd2"
+        },
+        "spdx": {
+          "bytes": 1649566,
+          "components": 793,
+          "path": "work/sboms/default/syft/rep1/W-docker.spdx.json",
+          "sha256": "2904f3dd45301f5d27421e77e56f9dadbd15256d939c8ec6498a9b9eef7d8b60"
+        }
+      },
+      "rep": 1,
+      "seconds": 10.8,
+      "status": "ok",
+      "target": "W-docker",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-eclipse-mosquitto.tar -o cyclonedx-json=/out/W-eclipse-mosquitto.json -o spdx-json=/out/W-eclipse-mosquitto.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-eclipse-mosquitto-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 310645,
+          "components": 904,
+          "path": "work/sboms/default/syft/rep1/W-eclipse-mosquitto.json",
+          "sha256": "5ce661f7690453111d5a71f2f9b8353152793e4c2381251893e19949810b44b3"
+        },
+        "spdx": {
+          "bytes": 724110,
+          "components": 36,
+          "path": "work/sboms/default/syft/rep1/W-eclipse-mosquitto.spdx.json",
+          "sha256": "091c5b16c51e409852dd079ef076a068a5a08059833657b3527a927479a9b58d"
+        }
+      },
+      "rep": 1,
+      "seconds": 3.8,
+      "status": "ok",
+      "target": "W-eclipse-mosquitto",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-fedora.tar -o cyclonedx-json=/out/W-fedora.json -o spdx-json=/out/W-fedora.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-fedora-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1636954,
+          "components": 5021,
+          "path": "work/sboms/default/syft/rep1/W-fedora.json",
+          "sha256": "ddb15cf9b5aeddc11ec52dd119e210179539868332913867664a8c88623ec65d"
+        },
+        "spdx": {
+          "bytes": 3973416,
+          "components": 150,
+          "path": "work/sboms/default/syft/rep1/W-fedora.spdx.json",
+          "sha256": "b674725bc1337fd87e8f86d95a0c70f167dc969ff2153ed16beb53f061e7ce64"
+        }
+      },
+      "rep": 1,
+      "seconds": 13.4,
+      "status": "ok",
+      "target": "W-fedora",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-golang.tar -o cyclonedx-json=/out/W-golang.json -o spdx-json=/out/W-golang.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-golang-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 4284278,
+          "components": 13885,
+          "path": "work/sboms/default/syft/rep1/W-golang.json",
+          "sha256": "82aca7e52cf8c5d64894c63dda77766e5de3789070c9774628497eea1b73dc6e"
+        },
+        "spdx": {
+          "bytes": 10865040,
+          "components": 230,
+          "path": "work/sboms/default/syft/rep1/W-golang.spdx.json",
+          "sha256": "6b995b1e71deab60727376c87003461f0954c5a575be9ee18b94faec2479349a"
+        }
+      },
+      "rep": 1,
+      "seconds": 20.6,
+      "status": "ok",
+      "target": "W-golang",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-haproxy.tar -o cyclonedx-json=/out/W-haproxy.json -o spdx-json=/out/W-haproxy.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-haproxy-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 923349,
+          "components": 2707,
+          "path": "work/sboms/default/syft/rep1/W-haproxy.json",
+          "sha256": "1aa6e18f0f2b7bdbf9aff3420241bd86acf8ff9d669f131b827c959185a9f772"
+        },
+        "spdx": {
+          "bytes": 2197812,
+          "components": 85,
+          "path": "work/sboms/default/syft/rep1/W-haproxy.spdx.json",
+          "sha256": "622365cafc8826de6d83293eb11c27578e7b31abcfb8aacd9644274de7dfad58"
+        }
+      },
+      "rep": 1,
+      "seconds": 6.5,
+      "status": "ok",
+      "target": "W-haproxy",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-hello-world.tar -o cyclonedx-json=/out/W-hello-world.json -o spdx-json=/out/W-hello-world.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-hello-world-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 507,
+          "components": 0,
+          "path": "work/sboms/default/syft/rep1/W-hello-world.json",
+          "sha256": "6e5c3ccff8e91824f9c781e3013f639821c1767554c332e70192848f844dab62"
+        },
+        "spdx": {
+          "bytes": 1895,
+          "components": 1,
+          "path": "work/sboms/default/syft/rep1/W-hello-world.spdx.json",
+          "sha256": "890868ec32e876e0c3c0c641cacec24eadc6b84adb4ea02ec2438037cc3dec2a"
+        }
+      },
+      "rep": 1,
+      "seconds": 2.3,
+      "status": "ok",
+      "target": "W-hello-world",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-httpd.tar -o cyclonedx-json=/out/W-httpd.json -o spdx-json=/out/W-httpd.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-httpd-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1020969,
+          "components": 2836,
+          "path": "work/sboms/default/syft/rep1/W-httpd.json",
+          "sha256": "57c66671a236da2e52e722bda4e0898fd9bacc843ba7234c1cae3bdab01d8c0f"
+        },
+        "spdx": {
+          "bytes": 2447164,
+          "components": 114,
+          "path": "work/sboms/default/syft/rep1/W-httpd.spdx.json",
+          "sha256": "ba051a27ac2d72558e1f2580d11d083be62080214e101ec41040f8f1a06996b9"
+        }
+      },
+      "rep": 1,
+      "seconds": 7.0,
+      "status": "ok",
+      "target": "W-httpd",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-influxdb.tar -o cyclonedx-json=/out/W-influxdb.json -o spdx-json=/out/W-influxdb.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-influxdb-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1564114,
+          "components": 3768,
+          "path": "work/sboms/default/syft/rep1/W-influxdb.json",
+          "sha256": "3b66980388cc4327787a658a6e63d64f7f8777ff94323cf834efffa627f6af85"
+        },
+        "spdx": {
+          "bytes": 3334311,
+          "components": 416,
+          "path": "work/sboms/default/syft/rep1/W-influxdb.spdx.json",
+          "sha256": "47bd6edcb10d6cacfb85a330cb16a199a63df88db97c4b01015fec4f6a17b757"
+        }
+      },
+      "rep": 1,
+      "seconds": 9.8,
+      "status": "ok",
+      "target": "W-influxdb",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-kong.tar -o cyclonedx-json=/out/W-kong.json -o spdx-json=/out/W-kong.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-kong-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 2351028,
+          "components": 7285,
+          "path": "work/sboms/default/syft/rep1/W-kong.json",
+          "sha256": "dd860478cf75ed88d63bfb5c5a6061a3a6b44a69e6a9a64f776429ffd1b01980"
+        },
+        "spdx": {
+          "bytes": 5783048,
+          "components": 168,
+          "path": "work/sboms/default/syft/rep1/W-kong.spdx.json",
+          "sha256": "31b492131b5a03a62607432359a5829ce9bf9fe1e1e5bdceded8f1c49046e8ec"
+        }
+      },
+      "rep": 1,
+      "seconds": 18.6,
+      "status": "ok",
+      "target": "W-kong",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-memcached.tar -o cyclonedx-json=/out/W-memcached.json -o spdx-json=/out/W-memcached.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-memcached-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 875749,
+          "components": 2539,
+          "path": "work/sboms/default/syft/rep1/W-memcached.json",
+          "sha256": "86fc458d79975bc8a2f81407126d725837b1f5eb70c40fff8006039d63143d22"
+        },
+        "spdx": {
+          "bytes": 2071227,
+          "components": 84,
+          "path": "work/sboms/default/syft/rep1/W-memcached.spdx.json",
+          "sha256": "9aa09f412a4ed1de6575ceb64005a2b1689d0e1dfb3c291657df69f8b39725db"
+        }
+      },
+      "rep": 1,
+      "seconds": 6.0,
+      "status": "ok",
+      "target": "W-memcached",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-nextcloud.tar -o cyclonedx-json=/out/W-nextcloud.json -o spdx-json=/out/W-nextcloud.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-nextcloud-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 3924422,
+          "components": 11365,
+          "path": "work/sboms/default/syft/rep1/W-nextcloud.json",
+          "sha256": "9d92a7e751b664a97255bec1a4bc326f741f6869394f59ddd5c183588fe2db87"
+        },
+        "spdx": {
+          "bytes": 9377945,
+          "components": 466,
+          "path": "work/sboms/default/syft/rep1/W-nextcloud.spdx.json",
+          "sha256": "1357b1835a88042078d741b6ae702ffa26860fecf3c04c06552dc4979ab744be"
+        }
+      },
+      "rep": 1,
+      "seconds": 50.5,
+      "status": "ok",
+      "target": "W-nextcloud",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-rabbitmq.tar -o cyclonedx-json=/out/W-rabbitmq.json -o spdx-json=/out/W-rabbitmq.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-rabbitmq-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1871451,
+          "components": 6052,
+          "path": "work/sboms/default/syft/rep1/W-rabbitmq.json",
+          "sha256": "a054064a51c84cc0176f436fd076a43d2fcceb734635d61034b4f300ceb8d1f4"
+        },
+        "spdx": {
+          "bytes": 4753811,
+          "components": 108,
+          "path": "work/sboms/default/syft/rep1/W-rabbitmq.spdx.json",
+          "sha256": "7f54bfd14077c84c0bdcb9656db8b6d3bf1af985ec1d45cd7b8ea4342ca7d222"
+        }
+      },
+      "rep": 1,
+      "seconds": 13.1,
+      "status": "ok",
+      "target": "W-rabbitmq",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-redis.tar -o cyclonedx-json=/out/W-redis.json -o spdx-json=/out/W-redis.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-redis-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 858166,
+          "components": 2517,
+          "path": "work/sboms/default/syft/rep1/W-redis.json",
+          "sha256": "8277b1a18e0885a051178560ab0b797fa525cecad9b12b86fc277e9e372a7dda"
+        },
+        "spdx": {
+          "bytes": 2044586,
+          "components": 80,
+          "path": "work/sboms/default/syft/rep1/W-redis.spdx.json",
+          "sha256": "97a685177990217fd947bee61ef70bdb6b7f97a50ab34af0bfb6ff4bf50f6e1f"
+        }
+      },
+      "rep": 1,
+      "seconds": 7.1,
+      "status": "ok",
+      "target": "W-redis",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-ruby.tar -o cyclonedx-json=/out/W-ruby.json -o spdx-json=/out/W-ruby.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-ruby-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 7112431,
+          "components": 21548,
+          "path": "work/sboms/default/syft/rep1/W-ruby.json",
+          "sha256": "4a6d08343a6bb459a7c67c32b85793c0552de297be0ebb64a831759ab5c15459"
+        },
+        "spdx": {
+          "bytes": 17439613,
+          "components": 543,
+          "path": "work/sboms/default/syft/rep1/W-ruby.spdx.json",
+          "sha256": "f41989637ec7203023338409179a3f987f8e8029435e21b418d5ac6c68742cbb"
+        }
+      },
+      "rep": 1,
+      "seconds": 34.3,
+      "status": "ok",
+      "target": "W-ruby",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-sonarqube.tar -o cyclonedx-json=/out/W-sonarqube.json -o spdx-json=/out/W-sonarqube.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-sonarqube-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 3537988,
+          "components": 5450,
+          "path": "work/sboms/default/syft/rep1/W-sonarqube.json",
+          "sha256": "8f2fb2aad95ffab56ebb8eb334e2c86b192d68cce547cf5daf2d99525ee6d902"
+        },
+        "spdx": {
+          "bytes": 6409451,
+          "components": 949,
+          "path": "work/sboms/default/syft/rep1/W-sonarqube.spdx.json",
+          "sha256": "5acc6e130269deafab2fae9e53a494cc14ab03e1dea21997a795fd27a4e8d21b"
+        }
+      },
+      "rep": 1,
+      "seconds": 74.0,
+      "status": "ok",
+      "target": "W-sonarqube",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-spiped.tar -o cyclonedx-json=/out/W-spiped.json -o spdx-json=/out/W-spiped.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-spiped-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1426675,
+          "components": 4594,
+          "path": "work/sboms/default/syft/rep1/W-spiped.json",
+          "sha256": "e8acaf714a7fbbeaf5df70af89d8748bf992b9b59b656eafd05a4a2cca371ec3"
+        },
+        "spdx": {
+          "bytes": 3569443,
+          "components": 86,
+          "path": "work/sboms/default/syft/rep1/W-spiped.spdx.json",
+          "sha256": "8bacb6b3660132b41e782c1ee50d3e6bb13242d4fd9aa22b808a8dc4b32cf6fb"
+        }
+      },
+      "rep": 1,
+      "seconds": 6.4,
+      "status": "ok",
+      "target": "W-spiped",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-telegraf.tar -o cyclonedx-json=/out/W-telegraf.json -o spdx-json=/out/W-telegraf.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-telegraf-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 3203953,
+          "components": 8745,
+          "path": "work/sboms/default/syft/rep1/W-telegraf.json",
+          "sha256": "873f0838928c06110553a0aeba956d8c91983aa091e5da5fbd642ea159fe3ffd"
+        },
+        "spdx": {
+          "bytes": 7556606,
+          "components": 701,
+          "path": "work/sboms/default/syft/rep1/W-telegraf.spdx.json",
+          "sha256": "7e5e6c1250ac6023b9ff10509f855acae9d6d12370d4b875b0fb1c8feb331c72"
+        }
+      },
+      "rep": 1,
+      "seconds": 22.5,
+      "status": "ok",
+      "target": "W-telegraf",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-traefik.tar -o cyclonedx-json=/out/W-traefik.json -o spdx-json=/out/W-traefik.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-traefik-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 690138,
+          "components": 1194,
+          "path": "work/sboms/default/syft/rep1/W-traefik.json",
+          "sha256": "5e907ced9ccaad634c3ae6a51a29c68d9d5e1311cabe46b3f9d51169a87a12cd"
+        },
+        "spdx": {
+          "bytes": 1237636,
+          "components": 388,
+          "path": "work/sboms/default/syft/rep1/W-traefik.spdx.json",
+          "sha256": "d820558260caa8aa88d49abd4d1dcaeb9112c194aff89493599b0747ea46bdae"
+        }
+      },
+      "rep": 1,
+      "seconds": 58.5,
+      "status": "ok",
+      "target": "W-traefik",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a docker-archive:/img/W-wordpress.tar -o cyclonedx-json=/out/W-wordpress.json -o spdx-json=/out/W-wordpress.spdx.json",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx",
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-syft-rep1-W-wordpress-cyclonedx+spdx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 3522781,
+          "components": 10720,
+          "path": "work/sboms/default/syft/rep1/W-wordpress.json",
+          "sha256": "1d645b18ba7cba86e017fd3cf11f898fe06217c17fe63ef1cb32ddf109367eca"
+        },
+        "spdx": {
+          "bytes": 8599694,
+          "components": 274,
+          "path": "work/sboms/default/syft/rep1/W-wordpress.spdx.json",
+          "sha256": "8badfb661fec64ab4cbefb5b89f9bac578a23ae256707568f9f7977bdc5e539a"
+        }
+      },
+      "rep": 1,
+      "seconds": 26.1,
+      "status": "ok",
+      "target": "W-wordpress",
+      "tool": "syft",
+      "tool_image": "anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-amazonlinux.json --input /img/W-amazonlinux.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-amazonlinux-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 230376,
+          "components": 107,
+          "path": "work/sboms/default/trivy/rep1/W-amazonlinux.json",
+          "sha256": "b71f9c0d00414844305d39e88f09252ecd13c382c091461afcbbad5df40aa81d"
+        }
+      },
+      "rep": 1,
+      "seconds": 9.0,
+      "status": "ok",
+      "target": "W-amazonlinux",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-amazonlinux.spdx.json --input /img/W-amazonlinux.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-amazonlinux-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 266270,
+          "components": 108,
+          "path": "work/sboms/default/trivy/rep1/W-amazonlinux.spdx.json",
+          "sha256": "1dc5a558e068aa2af5d0e0fa0b526510cc39d71fd29f9be815e4d11e0ef4bb9b"
+        }
+      },
+      "rep": 1,
+      "seconds": 4.7,
+      "status": "ok",
+      "target": "W-amazonlinux",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-docker.json --input /img/W-docker.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-docker-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 823176,
+          "components": 800,
+          "path": "work/sboms/default/trivy/rep1/W-docker.json",
+          "sha256": "2699decb05b19fd37f072ea8c1486461edf0d2fa007df3ae0b92242061c49e86"
+        }
+      },
+      "rep": 1,
+      "seconds": 41.1,
+      "status": "ok",
+      "target": "W-docker",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-docker.spdx.json --input /img/W-docker.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-docker-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 1475667,
+          "components": 801,
+          "path": "work/sboms/default/trivy/rep1/W-docker.spdx.json",
+          "sha256": "e7f2b0b1ae57520cea58108b302f91ebf9ae843edd4eeea39434691b498b41f5"
+        }
+      },
+      "rep": 1,
+      "seconds": 9.9,
+      "status": "ok",
+      "target": "W-docker",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-eclipse-mosquitto.json --input /img/W-eclipse-mosquitto.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-eclipse-mosquitto-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 61446,
+          "components": 36,
+          "path": "work/sboms/default/trivy/rep1/W-eclipse-mosquitto.json",
+          "sha256": "2328a6016189634ca9a1b7b35fcd0cf0a949f06a9d2dd8711a820b2c40d140af"
+        }
+      },
+      "rep": 1,
+      "seconds": 3.1,
+      "status": "ok",
+      "target": "W-eclipse-mosquitto",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-eclipse-mosquitto.spdx.json --input /img/W-eclipse-mosquitto.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-eclipse-mosquitto-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 82101,
+          "components": 37,
+          "path": "work/sboms/default/trivy/rep1/W-eclipse-mosquitto.spdx.json",
+          "sha256": "e74468d85d0fde84d7a102757c1821fe85f0270f09d271725ea126b8fee9ebf7"
+        }
+      },
+      "rep": 1,
+      "seconds": 1.9,
+      "status": "ok",
+      "target": "W-eclipse-mosquitto",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-fedora.json --input /img/W-fedora.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-fedora-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 286496,
+          "components": 150,
+          "path": "work/sboms/default/trivy/rep1/W-fedora.json",
+          "sha256": "defc4a4b1a4db6809d12784d0717c67ca410833333a1e6b9987943fdf4f277fd"
+        }
+      },
+      "rep": 1,
+      "seconds": 11.3,
+      "status": "ok",
+      "target": "W-fedora",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-fedora.spdx.json --input /img/W-fedora.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-fedora-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 379306,
+          "components": 151,
+          "path": "work/sboms/default/trivy/rep1/W-fedora.spdx.json",
+          "sha256": "c8041de2b7dc4b190993f4fea2632803a733e0a4c0ae3ba2f76b4ec06673ec28"
+        }
+      },
+      "rep": 1,
+      "seconds": 5.6,
+      "status": "ok",
+      "target": "W-fedora",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-golang.json --input /img/W-golang.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-golang-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 476175,
+          "components": 228,
+          "path": "work/sboms/default/trivy/rep1/W-golang.json",
+          "sha256": "263b9c54cce85a6397e99502dcb83b1bc8cc541a8087c51c90774aa1963199af"
+        }
+      },
+      "rep": 1,
+      "seconds": 66.3,
+      "status": "ok",
+      "target": "W-golang",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-golang.spdx.json --input /img/W-golang.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-golang-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 564109,
+          "components": 229,
+          "path": "work/sboms/default/trivy/rep1/W-golang.spdx.json",
+          "sha256": "49063ed6682e2f1314d9f6f6d389f0dd4ae10fade11445a8233c2dcf3101cd27"
+        }
+      },
+      "rep": 1,
+      "seconds": 22.4,
+      "status": "ok",
+      "target": "W-golang",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-haproxy.json --input /img/W-haproxy.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-haproxy-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 186741,
+          "components": 84,
+          "path": "work/sboms/default/trivy/rep1/W-haproxy.json",
+          "sha256": "fee43e6f8810341a420076cd0f84132d29df3ffde1e694a996e1bd555a463c3c"
+        }
+      },
+      "rep": 1,
+      "seconds": 11.7,
+      "status": "ok",
+      "target": "W-haproxy",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-haproxy.spdx.json --input /img/W-haproxy.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-haproxy-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 208572,
+          "components": 85,
+          "path": "work/sboms/default/trivy/rep1/W-haproxy.spdx.json",
+          "sha256": "94bb0af9a792cd3ee631aae2c437aa768519015845ec3feddcc31f5055200778"
+        }
+      },
+      "rep": 1,
+      "seconds": 4.7,
+      "status": "ok",
+      "target": "W-haproxy",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-hello-world.json --input /img/W-hello-world.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-hello-world-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1638,
+          "components": 0,
+          "path": "work/sboms/default/trivy/rep1/W-hello-world.json",
+          "sha256": "5c5243924f67dc81531441504b3d9e5e8184d4bfc579f4cbf542faaa0d14567f"
+        }
+      },
+      "rep": 1,
+      "seconds": 1.1,
+      "status": "ok",
+      "target": "W-hello-world",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-hello-world.spdx.json --input /img/W-hello-world.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-hello-world-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 2266,
+          "components": 1,
+          "path": "work/sboms/default/trivy/rep1/W-hello-world.spdx.json",
+          "sha256": "f24a267093044383ea5eeb9ab0ad6f5652f43d4a94ebaef5d812c8f18215daca"
+        }
+      },
+      "rep": 1,
+      "seconds": 0.9,
+      "status": "ok",
+      "target": "W-hello-world",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-httpd.json --input /img/W-httpd.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-httpd-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 253684,
+          "components": 113,
+          "path": "work/sboms/default/trivy/rep1/W-httpd.json",
+          "sha256": "9086db37dee7072b607f718774a431be6f1a4fa7218148c12368092e30181370"
+        }
+      },
+      "rep": 1,
+      "seconds": 13.9,
+      "status": "ok",
+      "target": "W-httpd",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-httpd.spdx.json --input /img/W-httpd.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-httpd-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 286160,
+          "components": 114,
+          "path": "work/sboms/default/trivy/rep1/W-httpd.spdx.json",
+          "sha256": "9c559753ee3bcbb608db9621c5aaf03c12b20a0b0c78d1742fa5e706fdbc1dde"
+        }
+      },
+      "rep": 1,
+      "seconds": 5.0,
+      "status": "ok",
+      "target": "W-httpd",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-influxdb.json --input /img/W-influxdb.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-influxdb-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 578615,
+          "components": 419,
+          "path": "work/sboms/default/trivy/rep1/W-influxdb.json",
+          "sha256": "2f34ea0a96a34532b4a9a6ae6dd381d2dde2d9a6b64c0b86c0987d09b029ec26"
+        }
+      },
+      "rep": 1,
+      "seconds": 42.7,
+      "status": "ok",
+      "target": "W-influxdb",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-influxdb.spdx.json --input /img/W-influxdb.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-influxdb-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 846907,
+          "components": 420,
+          "path": "work/sboms/default/trivy/rep1/W-influxdb.spdx.json",
+          "sha256": "66b2d5a43ab952e17ec0c3a2bd1f07b979ae9e0759322c33b10e60a60694dfc0"
+        }
+      },
+      "rep": 1,
+      "seconds": 12.3,
+      "status": "ok",
+      "target": "W-influxdb",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-kong.json --input /img/W-kong.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-kong-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 278857,
+          "components": 123,
+          "path": "work/sboms/default/trivy/rep1/W-kong.json",
+          "sha256": "54a11aac7425f2ed09edae707a3f70e6a0744bfa08a0657354a551af40dce716"
+        }
+      },
+      "rep": 1,
+      "seconds": 30.5,
+      "status": "ok",
+      "target": "W-kong",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-kong.spdx.json --input /img/W-kong.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-kong-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 311028,
+          "components": 124,
+          "path": "work/sboms/default/trivy/rep1/W-kong.spdx.json",
+          "sha256": "8a6c5520c5dacc959961110e4794be07683078098b31a3faac888c4ece11c578"
+        }
+      },
+      "rep": 1,
+      "seconds": 14.1,
+      "status": "ok",
+      "target": "W-kong",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-memcached.json --input /img/W-memcached.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-memcached-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 189778,
+          "components": 83,
+          "path": "work/sboms/default/trivy/rep1/W-memcached.json",
+          "sha256": "76bc5e8fd387149d37c9d43a77c88f937d9ea8b91bb24477eb6e66102b3019c5"
+        }
+      },
+      "rep": 1,
+      "seconds": 11.8,
+      "status": "ok",
+      "target": "W-memcached",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-memcached.spdx.json --input /img/W-memcached.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-memcached-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 210185,
+          "components": 84,
+          "path": "work/sboms/default/trivy/rep1/W-memcached.spdx.json",
+          "sha256": "e68b291d29fbd8e640c609ed0c83058ab2acf3225c1b453bbfb79328df5077aa"
+        }
+      },
+      "rep": 1,
+      "seconds": 4.2,
+      "status": "ok",
+      "target": "W-memcached",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-nextcloud.json --input /img/W-nextcloud.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-nextcloud-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 814201,
+          "components": 443,
+          "path": "work/sboms/default/trivy/rep1/W-nextcloud.json",
+          "sha256": "0c66a8065b27fc86931e22e6f921d18e57ccd9a4aa83537a610ed2adf0980115"
+        }
+      },
+      "rep": 1,
+      "seconds": 220.9,
+      "status": "ok",
+      "target": "W-nextcloud",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-nextcloud.spdx.json --input /img/W-nextcloud.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-nextcloud-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 1038627,
+          "components": 444,
+          "path": "work/sboms/default/trivy/rep1/W-nextcloud.spdx.json",
+          "sha256": "d556b53ee3e5f305feba8fe52be4e29428d9cb559a85bac3fc43717ee10219f0"
+        }
+      },
+      "rep": 1,
+      "seconds": 37.1,
+      "status": "ok",
+      "target": "W-nextcloud",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-rabbitmq.json --input /img/W-rabbitmq.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-rabbitmq-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 227371,
+          "components": 105,
+          "path": "work/sboms/default/trivy/rep1/W-rabbitmq.json",
+          "sha256": "213f204969bd23a0f0c1c85f8dbe07c4e4b0ae5349aefda8e518c1fcd4fcc3a5"
+        }
+      },
+      "rep": 1,
+      "seconds": 39.5,
+      "status": "ok",
+      "target": "W-rabbitmq",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-rabbitmq.spdx.json --input /img/W-rabbitmq.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-rabbitmq-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 257580,
+          "components": 106,
+          "path": "work/sboms/default/trivy/rep1/W-rabbitmq.spdx.json",
+          "sha256": "d1241d7e386be6bc22db411c2dad64ceffa2798ae7e74d36c354ceb5898b58e5"
+        }
+      },
+      "rep": 1,
+      "seconds": 13.5,
+      "status": "ok",
+      "target": "W-rabbitmq",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-redis.json --input /img/W-redis.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-redis-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 177456,
+          "components": 79,
+          "path": "work/sboms/default/trivy/rep1/W-redis.json",
+          "sha256": "804e13a7a3e24e7cc7784f831f654c75ec82d48e21e6da8411f61e1099912753"
+        }
+      },
+      "rep": 1,
+      "seconds": 21.0,
+      "status": "ok",
+      "target": "W-redis",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-redis.spdx.json --input /img/W-redis.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-redis-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 197319,
+          "components": 80,
+          "path": "work/sboms/default/trivy/rep1/W-redis.spdx.json",
+          "sha256": "77a5d1ad2ad5ff477c8b760a10f4423f2c5a733840f3ac4bff8916c133c076c5"
+        }
+      },
+      "rep": 1,
+      "seconds": 6.9,
+      "status": "ok",
+      "target": "W-redis",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-ruby.json --input /img/W-ruby.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-ruby-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 1145375,
+          "components": 540,
+          "path": "work/sboms/default/trivy/rep1/W-ruby.json",
+          "sha256": "cc7c5a8f5da118edb3b02184a0af1d59e41d5ee7fa4917b8e50b95fc40bcc20e"
+        }
+      },
+      "rep": 1,
+      "seconds": 101.4,
+      "status": "ok",
+      "target": "W-ruby",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-ruby.spdx.json --input /img/W-ruby.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-ruby-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 1355607,
+          "components": 541,
+          "path": "work/sboms/default/trivy/rep1/W-ruby.spdx.json",
+          "sha256": "e71a6ebd9a4b0b477ec1056c4757c4945d8d3b3eaee09b77036f01ba48ffee6b"
+        }
+      },
+      "rep": 1,
+      "seconds": 28.3,
+      "status": "ok",
+      "target": "W-ruby",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-sonarqube.json --input /img/W-sonarqube.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 1,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-sonarqube-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": null
+      },
+      "rep": 1,
+      "seconds": 314.5,
+      "status": "failed",
+      "target": "W-sonarqube",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-sonarqube.spdx.json --input /img/W-sonarqube.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 1,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-sonarqube-spdx.log",
+      "outputs": {
+        "spdx": null
+      },
+      "rep": 1,
+      "seconds": 303.4,
+      "status": "failed",
+      "target": "W-sonarqube",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-spiped.json --input /img/W-spiped.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-spiped-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 198124,
+          "components": 86,
+          "path": "work/sboms/default/trivy/rep1/W-spiped.json",
+          "sha256": "d0199f034b31b7ab0121ae3d56117efbf0328d94cbd0c34e3546615f736b8c31"
+        }
+      },
+      "rep": 1,
+      "seconds": 11.2,
+      "status": "ok",
+      "target": "W-spiped",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-spiped.spdx.json --input /img/W-spiped.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-spiped-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 218224,
+          "components": 87,
+          "path": "work/sboms/default/trivy/rep1/W-spiped.spdx.json",
+          "sha256": "ece3575796f18cf585abd658091dcb8fb571eb2d04f74b8f2f0a105c88c125eb"
+        }
+      },
+      "rep": 1,
+      "seconds": 3.3,
+      "status": "ok",
+      "target": "W-spiped",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-telegraf.json --input /img/W-telegraf.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-telegraf-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 901354,
+          "components": 702,
+          "path": "work/sboms/default/trivy/rep1/W-telegraf.json",
+          "sha256": "02fa043b80ad2b9318ed75713183c01e987fdaa01ac62672f6b2bfce066f5e07"
+        }
+      },
+      "rep": 1,
+      "seconds": 44.6,
+      "status": "ok",
+      "target": "W-telegraf",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-telegraf.spdx.json --input /img/W-telegraf.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-telegraf-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 1376150,
+          "components": 703,
+          "path": "work/sboms/default/trivy/rep1/W-telegraf.spdx.json",
+          "sha256": "95f3fd0502281e5c6bc5d30366b8841092f26a2d4abc902ac1969316a14bb1f2"
+        }
+      },
+      "rep": 1,
+      "seconds": 17.4,
+      "status": "ok",
+      "target": "W-telegraf",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-traefik.json --input /img/W-traefik.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-traefik-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 410073,
+          "components": 389,
+          "path": "work/sboms/default/trivy/rep1/W-traefik.json",
+          "sha256": "dca9a70d368611d1512912f619f71331115c974d40a84f26ea96796e0f2e6da6"
+        }
+      },
+      "rep": 1,
+      "seconds": 16.0,
+      "status": "ok",
+      "target": "W-traefik",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-traefik.spdx.json --input /img/W-traefik.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-traefik-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 712606,
+          "components": 390,
+          "path": "work/sboms/default/trivy/rep1/W-traefik.spdx.json",
+          "sha256": "83dca2876826bee66fedad2c575acb78cd768e2a6bd6f5228bdef20a29e0f656"
+        }
+      },
+      "rep": 1,
+      "seconds": 6.5,
+      "status": "ok",
+      "target": "W-traefik",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format cyclonedx --output /out/W-wordpress.json --input /img/W-wordpress.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "cyclonedx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-wordpress-cyclonedx.log",
+      "outputs": {
+        "cyclonedx": {
+          "bytes": 568696,
+          "components": 257,
+          "path": "work/sboms/default/trivy/rep1/W-wordpress.json",
+          "sha256": "c1474783b8a4c6142d868b92878a8977708d9aaf91b8ade3c6179af51a7bcbc3"
+        }
+      },
+      "rep": 1,
+      "seconds": 191.9,
+      "status": "ok",
+      "target": "W-wordpress",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    },
+    {
+      "command": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb image --cache-dir /cache --skip-java-db-update --skip-db-update --format spdx-json --output /out/W-wordpress.spdx.json --input /img/W-wordpress.tar",
+      "config": "default",
+      "env": [
+        "SYFT_CHECK_FOR_APP_UPDATE=false",
+        "CDXGEN_NO_PROGRESS=1"
+      ],
+      "exit_code": 0,
+      "formats": [
+        "spdx"
+      ],
+      "kind": "image",
+      "log": "work/logs/tools/default-trivy-rep1-W-wordpress-spdx.log",
+      "outputs": {
+        "spdx": {
+          "bytes": 663698,
+          "components": 258,
+          "path": "work/sboms/default/trivy/rep1/W-wordpress.spdx.json",
+          "sha256": "7ddd0eb0ec0919fa73f96097da72a2d54df39776fe0f23567ee77b282c9e159c"
+        }
+      },
+      "rep": 1,
+      "seconds": 24.2,
+      "status": "ok",
+      "target": "W-wordpress",
+      "tool": "trivy",
+      "tool_image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+    }
+  ],
+  "updated_utc": "2026-12-01T12:09:49+00:00"
+}

@@ -1,0 +1,5 @@
+test,n_components,statistic,p,detail,p_holm
+Cochran's Q (component found by tool),4434,3.3793103448275863,0.18458316238656208,syft=0.997; trivy=0.998; cdxgen=0.996,
+McNemar exact syft vs trivy,4434,,0.6636238098144531,"only syft=9, only trivy=12",0.6636238098144531
+McNemar exact syft vs cdxgen,4434,,0.44206833839416504,"only syft=16, only cdxgen=11",0.8841366767883301
+McNemar exact trivy vs cdxgen,4434,,0.021484375,"only trivy=9, only cdxgen=1",0.064453125

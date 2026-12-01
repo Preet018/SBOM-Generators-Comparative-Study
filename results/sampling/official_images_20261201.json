@@ -1,0 +1,1920 @@
+{
+ "retrieved_utc": "2026-12-01T09:22:47+00:00",
+ "source": "https://hub.docker.com/v2/repositories/library/?page_size=100&ordering=<order>",
+ "count": 181,
+ "images": [
+  {
+   "name": "nginx",
+   "pull_count": 13664063331,
+   "star_count": 21441,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-11-26T01:52:28.413351Z",
+   "status": "active",
+   "description": "Official build of Nginx."
+  },
+  {
+   "name": "memcached",
+   "pull_count": 13462139171,
+   "star_count": 2479,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-25T05:34:47.683874Z",
+   "status": "active",
+   "description": "Free & open source, high-performance, distributed memory object caching system."
+  },
+  {
+   "name": "busybox",
+   "pull_count": 13074924646,
+   "star_count": 3526,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-10-30T10:58:14.081369Z",
+   "status": "active",
+   "description": "Busybox base image."
+  },
+  {
+   "name": "postgres",
+   "pull_count": 12853401730,
+   "star_count": 15063,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-29T01:07:38.786446Z",
+   "status": "active",
+   "description": "The PostgreSQL object-relational database system provides reliability and data integrity."
+  },
+  {
+   "name": "alpine",
+   "pull_count": 12624913186,
+   "star_count": 11587,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-30T23:24:32.18862Z",
+   "status": "active",
+   "description": "A minimal Docker image based on Alpine Linux with a complete package index and only 5 MB in size!"
+  },
+  {
+   "name": "redis",
+   "pull_count": 11817262041,
+   "star_count": 13638,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-27T03:06:28.201513Z",
+   "status": "active",
+   "description": "Redis is the world\u2019s fastest data platform for caching, vector search, and NoSQL databases."
+  },
+  {
+   "name": "ubuntu",
+   "pull_count": 10220157781,
+   "star_count": 17884,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-23T22:04:53.714209Z",
+   "status": "active",
+   "description": "Ubuntu is a Debian-based Linux operating system based on free software."
+  },
+  {
+   "name": "python",
+   "pull_count": 9781868543,
+   "star_count": 10557,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-28T05:07:20.463048Z",
+   "status": "active",
+   "description": "Python is an interpreted, interactive, object-oriented, open-source programming language."
+  },
+  {
+   "name": "node",
+   "pull_count": 7567063243,
+   "star_count": 14216,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-12-01T02:44:21.425965Z",
+   "status": "active",
+   "description": "Node.js is a JavaScript-based platform for server-side and networking applications."
+  },
+  {
+   "name": "mysql",
+   "pull_count": 5312788412,
+   "star_count": 16203,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-24T02:03:56.5656Z",
+   "status": "active",
+   "description": "MySQL is a widely used, open-source relational database management system (RDBMS)."
+  },
+  {
+   "name": "mongo",
+   "pull_count": 4952276561,
+   "star_count": 10761,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-20T06:08:12.707203Z",
+   "status": "active",
+   "description": "MongoDB document databases provide high availability and easy scalability."
+  },
+  {
+   "name": "httpd",
+   "pull_count": 4764166814,
+   "star_count": 4933,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-11-25T04:52:45.955789Z",
+   "status": "active",
+   "description": "The Apache HTTP Server Project"
+  },
+  {
+   "name": "rabbitmq",
+   "pull_count": 3934695966,
+   "star_count": 5375,
+   "categories": [
+    "message-queues"
+   ],
+   "last_updated": "2026-11-30T11:54:07.576195Z",
+   "status": "active",
+   "description": "RabbitMQ is an open source multi-protocol messaging broker."
+  },
+  {
+   "name": "docker",
+   "pull_count": 3693846128,
+   "star_count": 2755,
+   "categories": [
+    "developer-tools"
+   ],
+   "last_updated": "2026-11-29T07:07:49.692583Z",
+   "status": "active",
+   "description": "Docker in Docker! (commonly known as \"dind\")"
+  },
+  {
+   "name": "traefik",
+   "pull_count": 3621299388,
+   "star_count": 3682,
+   "categories": [
+    "networking"
+   ],
+   "last_updated": "2026-11-24T11:10:36.481633Z",
+   "status": "active",
+   "description": "Traefik, The Cloud Native Edge Router"
+  },
+  {
+   "name": "hello-world",
+   "pull_count": 3402587486,
+   "star_count": 2603,
+   "categories": [],
+   "last_updated": "2026-11-16T21:41:23.344222Z",
+   "status": "active",
+   "description": "Hello World! (an example of minimal Dockerization)"
+  },
+  {
+   "name": "mariadb",
+   "pull_count": 3287291792,
+   "star_count": 6119,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-28T08:40:48.288676Z",
+   "status": "active",
+   "description": "MariaDB Server is a high performing open source relational database, forked from MySQL."
+  },
+  {
+   "name": "golang",
+   "pull_count": 2815797269,
+   "star_count": 5126,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-12-01T01:23:54.096678Z",
+   "status": "active",
+   "description": "Go (golang) is a general purpose, higher-level, imperative programming language."
+  },
+  {
+   "name": "openjdk",
+   "pull_count": 2618593799,
+   "star_count": 4128,
+   "categories": [],
+   "last_updated": "2026-11-30T23:25:42.755179Z",
+   "status": "active",
+   "description": "Pre-release / non-production builds of OpenJDK"
+  },
+  {
+   "name": "debian",
+   "pull_count": 1837087387,
+   "star_count": 5328,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-25T20:24:21.196594Z",
+   "status": "active",
+   "description": "Debian is a Linux distribution that's composed entirely of free and open-source software."
+  },
+  {
+   "name": "registry",
+   "pull_count": 1801472431,
+   "star_count": 4202,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-11T23:38:25.595356Z",
+   "status": "active",
+   "description": "Distribution implementation for storing and distributing of container images and artifacts"
+  },
+  {
+   "name": "ruby",
+   "pull_count": 1600463790,
+   "star_count": 2411,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-29T07:58:07.602301Z",
+   "status": "active",
+   "description": "Ruby is a dynamic, reflective, object-oriented, general-purpose, open-source programming language."
+  },
+  {
+   "name": "wordpress",
+   "pull_count": 1517360883,
+   "star_count": 5896,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-11-29T15:19:29.483892Z",
+   "status": "active",
+   "description": "The WordPress rich content management system can utilize plugins, widgets, and themes."
+  },
+  {
+   "name": "php",
+   "pull_count": 1421119063,
+   "star_count": 7892,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-12-01T07:02:11.306599Z",
+   "status": "active",
+   "description": "While designed for web development, the PHP scripting language also provides general-purpose use."
+  },
+  {
+   "name": "sonarqube",
+   "pull_count": 1232251718,
+   "star_count": 2567,
+   "categories": [
+    "integration-and-delivery"
+   ],
+   "last_updated": "2026-11-30T22:53:44.743789Z",
+   "status": "active",
+   "description": "Official images for SonarQube, code analysis tool for code quality and security"
+  },
+  {
+   "name": "centos",
+   "pull_count": 1187516546,
+   "star_count": 7780,
+   "categories": [],
+   "last_updated": "2022-12-09T19:13:54.287062Z",
+   "status": "active",
+   "description": "DEPRECATED; The official build of CentOS."
+  },
+  {
+   "name": "haproxy",
+   "pull_count": 1141722825,
+   "star_count": 2020,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-12-01T02:58:43.368596Z",
+   "status": "active",
+   "description": "HAProxy - The Reliable, High Performance TCP/HTTP Load Balancer"
+  },
+  {
+   "name": "influxdb",
+   "pull_count": 1123317938,
+   "star_count": 2016,
+   "categories": [
+    "data-science",
+    "databases-and-storage",
+    "internet-of-things"
+   ],
+   "last_updated": "2026-11-24T10:21:33.004003Z",
+   "status": "active",
+   "description": "InfluxDB is the open source time series database built for real-time analytic workloads."
+  },
+  {
+   "name": "consul",
+   "pull_count": 1059978410,
+   "star_count": 1461,
+   "categories": [],
+   "last_updated": "2024-03-16T08:17:23.033366Z",
+   "status": "active",
+   "description": "Consul is a datacenter runtime that provides service discovery, configuration, and orchestration."
+  },
+  {
+   "name": "nextcloud",
+   "pull_count": 1049567993,
+   "star_count": 4519,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-11-30T10:51:35.306014Z",
+   "status": "active",
+   "description": "Nextcloud manual docker image"
+  },
+  {
+   "name": "elasticsearch",
+   "pull_count": 992968929,
+   "star_count": 6602,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-26T02:25:34.186478Z",
+   "status": "active",
+   "description": "Elasticsearch is a powerful open source search and analytics engine that makes data easy to explore."
+  },
+  {
+   "name": "amazonlinux",
+   "pull_count": 992873681,
+   "star_count": 1490,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-23T22:30:35.630727Z",
+   "status": "active",
+   "description": "Amazon Linux provides a stable, secure, and high-performance execution environment for applications."
+  },
+  {
+   "name": "tomcat",
+   "pull_count": 835580003,
+   "star_count": 3770,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-12-01T04:37:23.921086Z",
+   "status": "active",
+   "description": "Apache Tomcat is an open source implementation of the Java Servlet and JavaServer Pages technologies"
+  },
+  {
+   "name": "maven",
+   "pull_count": 796075980,
+   "star_count": 1675,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-12-01T04:35:01.703036Z",
+   "status": "active",
+   "description": "Apache Maven is a software project management and comprehension tool."
+  },
+  {
+   "name": "caddy",
+   "pull_count": 787736109,
+   "star_count": 998,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-11-23T05:52:50.271173Z",
+   "status": "active",
+   "description": "Caddy 2 is a powerful, enterprise-ready, open source web server with automatic HTTPS written in Go."
+  },
+  {
+   "name": "eclipse-mosquitto",
+   "pull_count": 701199007,
+   "star_count": 1391,
+   "categories": [
+    "internet-of-things",
+    "message-queues"
+   ],
+   "last_updated": "2026-11-17T19:02:12.575554Z",
+   "status": "active",
+   "description": "Eclipse Mosquitto is an open source message broker which implements MQTT version 5, 3.1.1 and 3.1"
+  },
+  {
+   "name": "telegraf",
+   "pull_count": 650601970,
+   "star_count": 734,
+   "categories": [
+    "monitoring-and-observability"
+   ],
+   "last_updated": "2026-11-26T02:10:51.972949Z",
+   "status": "active",
+   "description": "Telegraf is an agent for collecting metrics and writing them to InfluxDB or other outputs."
+  },
+  {
+   "name": "bash",
+   "pull_count": 595271277,
+   "star_count": 763,
+   "categories": [
+    "developer-tools"
+   ],
+   "last_updated": "2026-11-25T02:02:51.558258Z",
+   "status": "active",
+   "description": "Bash is the GNU Project's Bourne Again SHell"
+  },
+  {
+   "name": "vault",
+   "pull_count": 556087530,
+   "star_count": 1183,
+   "categories": [
+    "security"
+   ],
+   "last_updated": "2024-03-16T09:21:40.587196Z",
+   "status": "active",
+   "description": "Vault is a tool for securely accessing secrets via a unified interface and tight access control."
+  },
+  {
+   "name": "adminer",
+   "pull_count": 413381718,
+   "star_count": 982,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-28T17:48:35.479142Z",
+   "status": "active",
+   "description": "Database management in a single PHP file."
+  },
+  {
+   "name": "eclipse-temurin",
+   "pull_count": 399626713,
+   "star_count": 823,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-30T23:16:20.763594Z",
+   "status": "active",
+   "description": "Official Images for OpenJDK binaries built by Eclipse Temurin."
+  },
+  {
+   "name": "ghost",
+   "pull_count": 383633200,
+   "star_count": 1811,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-11-24T23:46:36.74004Z",
+   "status": "active",
+   "description": "Publish by web and email newsletter, with member signups and subscription payments."
+  },
+  {
+   "name": "kong",
+   "pull_count": 365458027,
+   "star_count": 834,
+   "categories": [
+    "api-management"
+   ],
+   "last_updated": "2026-11-20T22:51:29.311912Z",
+   "status": "active",
+   "description": "The Cloud-Native API Gateway for APIs and Microservices"
+  },
+  {
+   "name": "zookeeper",
+   "pull_count": 362538677,
+   "star_count": 1493,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-12-01T01:59:50.379479Z",
+   "status": "active",
+   "description": "Apache ZooKeeper is an open-source server which enables highly reliable distributed coordination."
+  },
+  {
+   "name": "solr",
+   "pull_count": 359406930,
+   "star_count": 1010,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-12-01T03:58:19.559977Z",
+   "status": "active",
+   "description": "Solr is the blazing-fast, open source, multi-modal search platform built on Apache Lucene."
+  },
+  {
+   "name": "neo4j",
+   "pull_count": 334860983,
+   "star_count": 1391,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-30T22:44:32.289879Z",
+   "status": "active",
+   "description": "Neo4j is a highly scalable, robust native graph database."
+  },
+  {
+   "name": "gradle",
+   "pull_count": 310976331,
+   "star_count": 628,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-12-01T04:23:38.920231Z",
+   "status": "active",
+   "description": "Gradle is a fast, reliable, and flexible open-source build tool with an elegant, extensible DSL."
+  },
+  {
+   "name": "mongo-express",
+   "pull_count": 278850080,
+   "star_count": 1534,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2024-11-21T01:29:49.929897Z",
+   "status": "active",
+   "description": "DEPRECATED; Web-based MongoDB admin interface, written with Node.js and express"
+  },
+  {
+   "name": "cassandra",
+   "pull_count": 278761827,
+   "star_count": 1603,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-30T23:39:32.832139Z",
+   "status": "active",
+   "description": "Apache Cassandra is an open-source distributed storage system."
+  },
+  {
+   "name": "nats",
+   "pull_count": 269713064,
+   "star_count": 522,
+   "categories": [
+    "message-queues"
+   ],
+   "last_updated": "2026-11-16T22:57:42.946204Z",
+   "status": "active",
+   "description": "NATS is an open-source, high-performance, cloud native messaging system."
+  },
+  {
+   "name": "buildpack-deps",
+   "pull_count": 266177809,
+   "star_count": 689,
+   "categories": [
+    "developer-tools"
+   ],
+   "last_updated": "2026-12-01T00:20:28.838955Z",
+   "status": "active",
+   "description": "A collection of common build dependencies used for installing various modules, e.g., gems."
+  },
+  {
+   "name": "composer",
+   "pull_count": 258152080,
+   "star_count": 1129,
+   "categories": [
+    "developer-tools"
+   ],
+   "last_updated": "2026-11-27T03:13:41.194Z",
+   "status": "active",
+   "description": "Composer is a dependency manager written in and for PHP."
+  },
+  {
+   "name": "perl",
+   "pull_count": 256922289,
+   "star_count": 478,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-27T18:39:45.651264Z",
+   "status": "active",
+   "description": "Perl is a high-level, general-purpose, interpreted, dynamic programming language."
+  },
+  {
+   "name": "percona",
+   "pull_count": 243263290,
+   "star_count": 647,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-24T01:11:06.811725Z",
+   "status": "active",
+   "description": "Percona Server is a fork of the MySQL relational database management system created by Percona."
+  },
+  {
+   "name": "kibana",
+   "pull_count": 225438580,
+   "star_count": 2833,
+   "categories": [
+    "monitoring-and-observability"
+   ],
+   "last_updated": "2026-11-26T01:11:42.892968Z",
+   "status": "active",
+   "description": "Kibana gives shape to any kind of data \u2014 structured and unstructured \u2014 indexed in Elasticsearch."
+  },
+  {
+   "name": "drupal",
+   "pull_count": 212172789,
+   "star_count": 1088,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-12-01T04:01:32.695001Z",
+   "status": "active",
+   "description": "Drupal is an open source content management platform powering millions of websites and applications."
+  },
+  {
+   "name": "couchdb",
+   "pull_count": 209738567,
+   "star_count": 599,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-24T09:33:28.814733Z",
+   "status": "active",
+   "description": "CouchDB is a database that uses JSON for documents, an HTTP API, & JavaScript/declarative indexing."
+  },
+  {
+   "name": "logstash",
+   "pull_count": 203029454,
+   "star_count": 2274,
+   "categories": [
+    "monitoring-and-observability"
+   ],
+   "last_updated": "2026-11-26T02:53:35.346109Z",
+   "status": "active",
+   "description": "Logstash is a tool for managing events and logs."
+  },
+  {
+   "name": "rust",
+   "pull_count": 187260913,
+   "star_count": 1144,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-12-01T04:45:17.562627Z",
+   "status": "active",
+   "description": "Rust is a systems programming language focused on safety, speed, and concurrency."
+  },
+  {
+   "name": "amazoncorretto",
+   "pull_count": 165059566,
+   "star_count": 507,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-23T23:56:28.47921Z",
+   "status": "active",
+   "description": "Corretto is a no-cost, production-ready distribution of the Open Java Development Kit (OpenJDK)."
+  },
+  {
+   "name": "chronograf",
+   "pull_count": 158298161,
+   "star_count": 370,
+   "categories": [
+    "monitoring-and-observability"
+   ],
+   "last_updated": "2026-11-26T02:38:30.024437Z",
+   "status": "active",
+   "description": "Chronograf is a visualization tool for time series data in InfluxDB."
+  },
+  {
+   "name": "jenkins",
+   "pull_count": 149805946,
+   "star_count": 5697,
+   "categories": [],
+   "last_updated": "2018-07-17T16:47:45.266614Z",
+   "status": "active",
+   "description": "DEPRECATED; use \"jenkins/jenkins:lts\" instead"
+  },
+  {
+   "name": "java",
+   "pull_count": 143239714,
+   "star_count": 2003,
+   "categories": [],
+   "last_updated": "2017-03-23T17:58:27.550146Z",
+   "status": "active",
+   "description": "DEPRECATED; use \"openjdk\" (or other JDK implementations) instead"
+  },
+  {
+   "name": "matomo",
+   "pull_count": 141342891,
+   "star_count": 361,
+   "categories": [
+    "monitoring-and-observability"
+   ],
+   "last_updated": "2026-11-30T05:12:01.107762Z",
+   "status": "active",
+   "description": "Matomo is the leading open-source analytics platform that gives you more than powerful analytics."
+  },
+  {
+   "name": "fedora",
+   "pull_count": 140868409,
+   "star_count": 1269,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-02T21:05:53.937484Z",
+   "status": "active",
+   "description": "Official Docker builds of Fedora"
+  },
+  {
+   "name": "teamspeak",
+   "pull_count": 138122931,
+   "star_count": 611,
+   "categories": [],
+   "last_updated": "2026-11-10T01:49:13.994474Z",
+   "status": "active",
+   "description": "TeamSpeak is software for quality voice communication via the Internet."
+  },
+  {
+   "name": "sentry",
+   "pull_count": 124929552,
+   "star_count": 664,
+   "categories": [],
+   "last_updated": "2019-10-19T09:22:56.635131Z",
+   "status": "active",
+   "description": "DEPRECATED; https://develop.sentry.dev/self-hosted/"
+  },
+  {
+   "name": "nats-streaming",
+   "pull_count": 107649190,
+   "star_count": 167,
+   "categories": [],
+   "last_updated": "2024-06-12T19:29:11.456403Z",
+   "status": "active",
+   "description": "DEPRECATED; An open-source, high-performance, cloud native messaging streaming system."
+  },
+  {
+   "name": "adoptopenjdk",
+   "pull_count": 102830400,
+   "star_count": 378,
+   "categories": [],
+   "last_updated": "2021-10-06T18:00:36.296631Z",
+   "status": "active",
+   "description": "DEPRECATED; use https://hub.docker.com/_/eclipse-temurin/"
+  },
+  {
+   "name": "phpmyadmin",
+   "pull_count": 102646052,
+   "star_count": 1152,
+   "categories": [
+    "databases-and-storage",
+    "developer-tools"
+   ],
+   "last_updated": "2026-11-29T10:40:58.58445Z",
+   "status": "active",
+   "description": "phpMyAdmin - A web interface for MySQL and MariaDB."
+  },
+  {
+   "name": "flink",
+   "pull_count": 98414112,
+   "star_count": 468,
+   "categories": [
+    "data-science"
+   ],
+   "last_updated": "2026-11-30T21:04:11.427071Z",
+   "status": "active",
+   "description": "Apache Flink\u00ae is a powerful open-source distributed stream and batch processing framework."
+  },
+  {
+   "name": "couchbase",
+   "pull_count": 91050515,
+   "star_count": 930,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-20T07:31:21.951979Z",
+   "status": "active",
+   "description": "Couchbase Server is a NoSQL document database with a distributed architecture."
+  },
+  {
+   "name": "joomla",
+   "pull_count": 89060188,
+   "star_count": 478,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-12-01T03:46:46.762382Z",
+   "status": "active",
+   "description": "Joomla! is an open source content management system."
+  },
+  {
+   "name": "swarm",
+   "pull_count": 83381694,
+   "star_count": 1124,
+   "categories": [],
+   "last_updated": "2020-09-16T20:31:01.272132Z",
+   "status": "active",
+   "description": "DEPRECATED; use \"docker swarm init\" instead"
+  },
+  {
+   "name": "groovy",
+   "pull_count": 79403174,
+   "star_count": 159,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-30T22:32:40.538788Z",
+   "status": "active",
+   "description": "Apache Groovy is a multi-faceted language for the Java platform."
+  },
+  {
+   "name": "rethinkdb",
+   "pull_count": 77854246,
+   "star_count": 637,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-24T09:03:26.799392Z",
+   "status": "active",
+   "description": "RethinkDB is an open-source, document database that makes it easy to build and scale realtime apps."
+  },
+  {
+   "name": "rocket.chat",
+   "pull_count": 77368285,
+   "star_count": 853,
+   "categories": [],
+   "last_updated": "2026-12-01T03:42:28.135214Z",
+   "status": "active",
+   "description": "The Complete Open Source Chat Solution"
+  },
+  {
+   "name": "redmine",
+   "pull_count": 76050505,
+   "star_count": 1268,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-12-01T06:49:59.727411Z",
+   "status": "active",
+   "description": "Redmine is a flexible project management web application written using Ruby on Rails framework"
+  },
+  {
+   "name": "elixir",
+   "pull_count": 69529881,
+   "star_count": 582,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T23:50:46.310843Z",
+   "status": "active",
+   "description": "Elixir is a dynamic, functional language for building scalable and maintainable applications."
+  },
+  {
+   "name": "erlang",
+   "pull_count": 66358092,
+   "star_count": 379,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-25T00:48:12.680116Z",
+   "status": "active",
+   "description": "Erlang is a programming language used to build massively scalable systems with high availability."
+  },
+  {
+   "name": "kapacitor",
+   "pull_count": 60894351,
+   "star_count": 266,
+   "categories": [
+    "monitoring-and-observability"
+   ],
+   "last_updated": "2026-11-20T06:21:29.866402Z",
+   "status": "active",
+   "description": "Kapacitor is an open source framework for processing, monitoring, and alerting on time series data."
+  },
+  {
+   "name": "owncloud",
+   "pull_count": 58560731,
+   "star_count": 1391,
+   "categories": [],
+   "last_updated": "2018-12-31T20:49:57.8066Z",
+   "status": "active",
+   "description": "DEPRECATED; use \"owncloud/server\" instead"
+  },
+  {
+   "name": "odoo",
+   "pull_count": 58169174,
+   "star_count": 1524,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-11-25T00:12:58.640891Z",
+   "status": "active",
+   "description": "Odoo (formerly known as OpenERP) is a suite of open-source business apps."
+  },
+  {
+   "name": "jruby",
+   "pull_count": 52143808,
+   "star_count": 118,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-30T21:08:47.675102Z",
+   "status": "active",
+   "description": "JRuby (http://www.jruby.org) is an implementation of Ruby (http://www.ruby-lang.org) on the JVM."
+  },
+  {
+   "name": "mediawiki",
+   "pull_count": 50486247,
+   "star_count": 619,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-12-01T02:17:46.802689Z",
+   "status": "active",
+   "description": "MediaWiki is a free software open source wiki package written in PHP."
+  },
+  {
+   "name": "rockylinux",
+   "pull_count": 47818412,
+   "star_count": 331,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-19T01:16:20.4035Z",
+   "status": "active",
+   "description": "The official build of Rocky Linux."
+  },
+  {
+   "name": "oraclelinux",
+   "pull_count": 47521276,
+   "star_count": 1120,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-24T02:37:06.176832Z",
+   "status": "active",
+   "description": "Official Docker builds of Oracle Linux."
+  },
+  {
+   "name": "jetty",
+   "pull_count": 47065701,
+   "star_count": 411,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-11-30T22:17:30.751138Z",
+   "status": "active",
+   "description": "Jetty provides a Web server and javax.servlet container."
+  },
+  {
+   "name": "mono",
+   "pull_count": 43985726,
+   "star_count": 521,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2024-06-21T19:24:02.791615Z",
+   "status": "active",
+   "description": "DEPRECATED; Mono is an open source implementation of Microsoft's .NET Framework"
+  },
+  {
+   "name": "clojure",
+   "pull_count": 42794399,
+   "star_count": 364,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-12-01T02:38:47.689738Z",
+   "status": "active",
+   "description": "Clojure is a dialect of Lisp that runs on the JVM."
+  },
+  {
+   "name": "arangodb",
+   "pull_count": 42540348,
+   "star_count": 294,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-23T20:13:26.231283Z",
+   "status": "active",
+   "description": "ArangoDB - a scalable graph database system to drive value from connected data, faster."
+  },
+  {
+   "name": "pypy",
+   "pull_count": 41901713,
+   "star_count": 400,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T11:41:56.056622Z",
+   "status": "active",
+   "description": "PyPy is a fast, compliant alternative implementation of the Python language."
+  },
+  {
+   "name": "swift",
+   "pull_count": 40120234,
+   "star_count": 735,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T09:48:51.972667Z",
+   "status": "active",
+   "description": "Swift is a high-performance system programming language, to learn more about Swift visit swift.org."
+  },
+  {
+   "name": "archlinux",
+   "pull_count": 37460430,
+   "star_count": 669,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-30T21:48:27.240604Z",
+   "status": "active",
+   "description": "Arch Linux is a simple, lightweight Linux distribution aimed for flexibility."
+  },
+  {
+   "name": "ros",
+   "pull_count": 36652669,
+   "star_count": 727,
+   "categories": [
+    "languages-and-frameworks",
+    "machine-learning-and-ai",
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-20T06:18:40.099386Z",
+   "status": "active",
+   "description": "The Robot Operating System (ROS) is an open source project for building robot applications."
+  },
+  {
+   "name": "xwiki",
+   "pull_count": 35289081,
+   "star_count": 324,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-11-30T23:11:04.166968Z",
+   "status": "active",
+   "description": "XWiki: The Advanced Open Source Enterprise Wiki."
+  },
+  {
+   "name": "gcc",
+   "pull_count": 33521060,
+   "star_count": 901,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-25T05:19:00.073364Z",
+   "status": "active",
+   "description": "The GNU Compiler Collection is a compiling system that supports several languages."
+  },
+  {
+   "name": "hylang",
+   "pull_count": 28864566,
+   "star_count": 71,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-30T13:22:29.265727Z",
+   "status": "active",
+   "description": "Hy is a Lisp dialect that translates expressions into Python's abstract syntax tree."
+  },
+  {
+   "name": "znc",
+   "pull_count": 28612320,
+   "star_count": 121,
+   "categories": [],
+   "last_updated": "2026-11-05T23:35:36.445801Z",
+   "status": "active",
+   "description": "ZNC - An advanced IRC bouncer"
+  },
+  {
+   "name": "tomee",
+   "pull_count": 27353047,
+   "star_count": 120,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-12-01T00:15:28.890838Z",
+   "status": "active",
+   "description": "Apache TomEE is an all-Apache Java EE certified stack where Apache Tomcat is top dog."
+  },
+  {
+   "name": "websphere-liberty",
+   "pull_count": 25273804,
+   "star_count": 302,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-11-20T14:21:30.259905Z",
+   "status": "active",
+   "description": "WebSphere Liberty multi-architecture images based on Ubuntu"
+  },
+  {
+   "name": "haxe",
+   "pull_count": 25151449,
+   "star_count": 63,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T11:24:46.134567Z",
+   "status": "active",
+   "description": "Haxe is a modern, high level, static typed programming language with multiple compilation targets."
+  },
+  {
+   "name": "sapmachine",
+   "pull_count": 24849849,
+   "star_count": 56,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-20T08:14:18.065018Z",
+   "status": "active",
+   "description": "Official SapMachine Docker Image, SAP's build of OpenJDK."
+  },
+  {
+   "name": "yourls",
+   "pull_count": 24074950,
+   "star_count": 321,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-11-29T15:43:00.001948Z",
+   "status": "active",
+   "description": "YOURLS is a set of PHP scripts that will allow you to run Your Own URL Shortener."
+  },
+  {
+   "name": "django",
+   "pull_count": 23233773,
+   "star_count": 1231,
+   "categories": [],
+   "last_updated": "2017-01-06T17:59:53.097137Z",
+   "status": "active",
+   "description": "DEPRECATED; use \"python\" instead"
+  },
+  {
+   "name": "varnish",
+   "pull_count": 23152503,
+   "star_count": 184,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-11-24T08:19:39.047225Z",
+   "status": "active",
+   "description": "Varnish is an HTTP accelerator designed for content-heavy dynamic web sites as well as APIs."
+  },
+  {
+   "name": "crate",
+   "pull_count": 20577801,
+   "star_count": 230,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-30T22:38:52.988072Z",
+   "status": "active",
+   "description": "CrateDB is an open-source, distributed SQL database empowering you to turn data into business value."
+  },
+  {
+   "name": "piwik",
+   "pull_count": 20556052,
+   "star_count": 192,
+   "categories": [],
+   "last_updated": "2018-09-29T17:44:58.494866Z",
+   "status": "active",
+   "description": "DEPRECATED; use \"matomo\" instead"
+  },
+  {
+   "name": "aerospike",
+   "pull_count": 20501292,
+   "star_count": 148,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-24T19:25:27.777117Z",
+   "status": "active",
+   "description": "Aerospike \u2013 the reliable, high performance, distributed database optimized for flash and RAM."
+  },
+  {
+   "name": "almalinux",
+   "pull_count": 19845432,
+   "star_count": 213,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-18T11:33:24.39043Z",
+   "status": "active",
+   "description": "The official build of AlmaLinux OS."
+  },
+  {
+   "name": "photon",
+   "pull_count": 19235884,
+   "star_count": 203,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-11-23T19:30:18.740244Z",
+   "status": "active",
+   "description": "Photon OS is an open source minimal Linux container host."
+  },
+  {
+   "name": "julia",
+   "pull_count": 17476593,
+   "star_count": 342,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T10:03:53.257164Z",
+   "status": "active",
+   "description": "Julia is a high-level, high-performance dynamic programming language for technical computing."
+  },
+  {
+   "name": "iojs",
+   "pull_count": 17433576,
+   "star_count": 143,
+   "categories": [],
+   "last_updated": "2017-03-23T21:40:20.37399Z",
+   "status": "active",
+   "description": "DEPRECATED; use \"node\" instead"
+  },
+  {
+   "name": "orientdb",
+   "pull_count": 16636341,
+   "star_count": 188,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-30T20:40:45.060892Z",
+   "status": "active",
+   "description": "OrientDB a Multi-Model Open Source NoSQL DBMS that combines graphs and documents."
+  },
+  {
+   "name": "monica",
+   "pull_count": 14601531,
+   "star_count": 229,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-11-30T06:06:43.219371Z",
+   "status": "active",
+   "description": "Monica \u2013 the Personal Relationship Manager."
+  },
+  {
+   "name": "ibm-semeru-runtimes",
+   "pull_count": 14559254,
+   "star_count": 62,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-20T18:44:46.636259Z",
+   "status": "active",
+   "description": "IBM Semeru Runtimes Official Images for OpenJDK and Eclipse OpenJ9 binaries."
+  },
+  {
+   "name": "bonita",
+   "pull_count": 14432171,
+   "star_count": 192,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-20T19:11:36.607717Z",
+   "status": "active",
+   "description": "Bonita BPM, the open source business process automation platform from Ofelia"
+  },
+  {
+   "name": "open-liberty",
+   "pull_count": 14278313,
+   "star_count": 69,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-11-20T13:46:25.192569Z",
+   "status": "active",
+   "description": "Open Liberty multi-architecture images based on Ubuntu"
+  },
+  {
+   "name": "fluentd",
+   "pull_count": 13722039,
+   "star_count": 210,
+   "categories": [
+    "monitoring-and-observability"
+   ],
+   "last_updated": "2026-11-24T19:28:38.69167Z",
+   "status": "active",
+   "description": "Fluentd is an open source data collector for unified logging layer"
+  },
+  {
+   "name": "ibmjava",
+   "pull_count": 13485349,
+   "star_count": 135,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-20T07:01:53.754736Z",
+   "status": "active",
+   "description": "Official IBM\u00ae SDK, Java\u2122 Technology Edition Docker Image."
+  },
+  {
+   "name": "r-base",
+   "pull_count": 12338153,
+   "star_count": 560,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T14:13:16.715049Z",
+   "status": "active",
+   "description": "R is a system for statistical computation and graphics."
+  },
+  {
+   "name": "neurodebian",
+   "pull_count": 10232167,
+   "star_count": 115,
+   "categories": [
+    "data-science"
+   ],
+   "last_updated": "2026-11-24T09:09:34.899561Z",
+   "status": "active",
+   "description": "NeuroDebian provides neuroscience research software for Debian, Ubuntu, and other derivatives."
+  },
+  {
+   "name": "opensuse",
+   "pull_count": 9409893,
+   "star_count": 333,
+   "categories": [],
+   "last_updated": "2019-05-30T20:47:55.862703Z",
+   "status": "active",
+   "description": "DEPRECATED; for current images by the openSUSE Project see opensuse/leap and opensuse/tumbleweed."
+  },
+  {
+   "name": "storm",
+   "pull_count": 9386527,
+   "star_count": 203,
+   "categories": [
+    "data-science"
+   ],
+   "last_updated": "2026-11-20T18:43:40.647233Z",
+   "status": "active",
+   "description": "Apache Storm is a free and open source distributed realtime computation system."
+  },
+  {
+   "name": "rails",
+   "pull_count": 9032423,
+   "star_count": 904,
+   "categories": [],
+   "last_updated": "2017-01-06T19:07:44.686101Z",
+   "status": "active",
+   "description": "DEPRECATED; use \"ruby\" instead"
+  },
+  {
+   "name": "ubuntu-debootstrap",
+   "pull_count": 8990334,
+   "star_count": 52,
+   "categories": [],
+   "last_updated": "2016-04-04T21:20:04.94269Z",
+   "status": "active",
+   "description": "DEPRECATED; use \"ubuntu\" instead"
+  },
+  {
+   "name": "irssi",
+   "pull_count": 8962063,
+   "star_count": 181,
+   "categories": [],
+   "last_updated": "2026-11-25T03:59:46.242478Z",
+   "status": "active",
+   "description": "irssi - The IRC client of the future"
+  },
+  {
+   "name": "haskell",
+   "pull_count": 8766073,
+   "star_count": 493,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T07:49:39.298418Z",
+   "status": "active",
+   "description": "Haskell is an advanced purely-functional programming language."
+  },
+  {
+   "name": "clickhouse",
+   "pull_count": 8424888,
+   "star_count": 53,
+   "categories": [
+    "databases-and-storage"
+   ],
+   "last_updated": "2026-11-30T20:50:44.305196Z",
+   "status": "active",
+   "description": "ClickHouse is the fastest and most resource efficient OSS database for real-time apps and analytics."
+  },
+  {
+   "name": "plone",
+   "pull_count": 8412121,
+   "star_count": 102,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2024-09-27T14:04:20.031759Z",
+   "status": "active",
+   "description": "DEPRECATED. Plone is a free and open source content management system built on top of Zope."
+  },
+  {
+   "name": "backdrop",
+   "pull_count": 8111190,
+   "star_count": 119,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-11-24T11:26:40.860217Z",
+   "status": "active",
+   "description": "The comprehensive CMS for small to medium sized businesses and non-profits."
+  },
+  {
+   "name": "lightstreamer",
+   "pull_count": 7428008,
+   "star_count": 95,
+   "categories": [
+    "message-queues"
+   ],
+   "last_updated": "2026-11-30T23:10:31.650057Z",
+   "status": "active",
+   "description": "Lightstreamer is a real-time messaging server optimized for the Internet."
+  },
+  {
+   "name": "geonetwork",
+   "pull_count": 7170014,
+   "star_count": 91,
+   "categories": [
+    "data-science"
+   ],
+   "last_updated": "2026-12-01T02:13:01.475615Z",
+   "status": "active",
+   "description": "GeoNetwork is a FOSS catalog for spatially referenced resources."
+  },
+  {
+   "name": "cirros",
+   "pull_count": 6970015,
+   "star_count": 79,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2024-09-27T11:56:21.095965Z",
+   "status": "active",
+   "description": "CirrOS is a Tiny OS that specializes in running on a cloud."
+  },
+  {
+   "name": "clearlinux",
+   "pull_count": 6947486,
+   "star_count": 180,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2025-06-16T23:04:13.829185Z",
+   "status": "active",
+   "description": "DEPRECATED; Official docker build of Clear Linux OS for Intel Architecture"
+  },
+  {
+   "name": "notary",
+   "pull_count": 6768659,
+   "star_count": 72,
+   "categories": [
+    "security"
+   ],
+   "last_updated": "2024-04-18T21:54:25.429759Z",
+   "status": "active",
+   "description": "DEPRECATED; Notary server and signer cooperatively handle signing and distribution"
+  },
+  {
+   "name": "friendica",
+   "pull_count": 6518598,
+   "star_count": 124,
+   "categories": [],
+   "last_updated": "2026-11-29T22:28:34.92569Z",
+   "status": "active",
+   "description": "Welcome to the free social web."
+  },
+  {
+   "name": "postfixadmin",
+   "pull_count": 6358480,
+   "star_count": 215,
+   "categories": [
+    "developer-tools"
+   ],
+   "last_updated": "2026-11-30T13:10:38.89797Z",
+   "status": "active",
+   "description": "Postfix Admin - web based administration interface for Postfix mail servers."
+  },
+  {
+   "name": "convertigo",
+   "pull_count": 6235230,
+   "star_count": 60,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-30T21:59:21.889847Z",
+   "status": "active",
+   "description": "Enterprise-grade full-stack open-source AI-driven Low Code & No Code platform for web & mobile apps"
+  },
+  {
+   "name": "nuxeo",
+   "pull_count": 5585113,
+   "star_count": 95,
+   "categories": [],
+   "last_updated": "2021-08-18T15:43:00.931063Z",
+   "status": "active",
+   "description": "DEPRECATED; contact Nuxeo for support/updates"
+  },
+  {
+   "name": "emqx",
+   "pull_count": 5461248,
+   "star_count": 109,
+   "categories": [
+    "message-queues"
+   ],
+   "last_updated": "2026-11-24T07:27:29.439994Z",
+   "status": "active",
+   "description": "DEPRECATED; The most scalable open-source MQTT broker for IoT, IIoT, connected vehicles, and more."
+  },
+  {
+   "name": "dart",
+   "pull_count": 5096831,
+   "star_count": 170,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-27T04:53:45.45917Z",
+   "status": "active",
+   "description": "Dart is a client-optimized language for fast apps on any platform."
+  },
+  {
+   "name": "hello-seattle",
+   "pull_count": 5075239,
+   "star_count": 14,
+   "categories": [],
+   "last_updated": "2019-01-03T22:42:58.502186Z",
+   "status": "active",
+   "description": "Hello from DockerCon 2016 (Seattle)!"
+  },
+  {
+   "name": "php-zendserver",
+   "pull_count": 4798971,
+   "star_count": 213,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2023-06-02T01:58:11.064373Z",
+   "status": "active",
+   "description": "DEPRECATED; Zend Server - the integrated PHP application platform for mobile and web apps."
+  },
+  {
+   "name": "gazebo",
+   "pull_count": 4513521,
+   "star_count": 149,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2025-04-09T05:13:17.856817Z",
+   "status": "active",
+   "description": "Gazebo is an open source project for simulating robots, offering robust physics and rendering."
+  },
+  {
+   "name": "celery",
+   "pull_count": 3611949,
+   "star_count": 318,
+   "categories": [],
+   "last_updated": "2017-06-20T03:17:04.117669Z",
+   "status": "active",
+   "description": "DEPRECATED; use \"python\" instead"
+  },
+  {
+   "name": "spiped",
+   "pull_count": 3383286,
+   "star_count": 66,
+   "categories": [
+    "security"
+   ],
+   "last_updated": "2026-11-27T03:04:29.879778Z",
+   "status": "active",
+   "description": "Spiped is a utility for creating symmetrically encrypted and authenticated pipes between sockets."
+  },
+  {
+   "name": "swipl",
+   "pull_count": 3324199,
+   "star_count": 74,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T22:12:21.548019Z",
+   "status": "active",
+   "description": "SWI-Prolog offers a comprehensive free Prolog environment."
+  },
+  {
+   "name": "kaazing-gateway",
+   "pull_count": 3308143,
+   "star_count": 65,
+   "categories": [],
+   "last_updated": "2021-09-29T09:16:31.878431Z",
+   "status": "active",
+   "description": "DEPRECATED; lacking active maintainer"
+  },
+  {
+   "name": "thrift",
+   "pull_count": 3068442,
+   "star_count": 121,
+   "categories": [],
+   "last_updated": "2021-10-01T07:17:20.409086Z",
+   "status": "active",
+   "description": "DEPRECATED; lacking active maintainer"
+  },
+  {
+   "name": "fsharp",
+   "pull_count": 2950458,
+   "star_count": 87,
+   "categories": [],
+   "last_updated": "2021-07-22T09:22:27.838134Z",
+   "status": "active",
+   "description": "DEPRECATED; use https://hub.docker.com/_/microsoft-dotnet-sdk/"
+  },
+  {
+   "name": "eggdrop",
+   "pull_count": 2928484,
+   "star_count": 84,
+   "categories": [],
+   "last_updated": "2026-11-05T19:30:37.51139Z",
+   "status": "active",
+   "description": "The official Docker image of Eggdrop- IRC's oldest actively-developed bot!"
+  },
+  {
+   "name": "rapidoid",
+   "pull_count": 2710168,
+   "star_count": 27,
+   "categories": [],
+   "last_updated": "2021-09-29T10:51:38.518892Z",
+   "status": "active",
+   "description": "DEPRECATED; lacking active maintainer"
+  },
+  {
+   "name": "docker-dev",
+   "pull_count": 2641129,
+   "star_count": 107,
+   "categories": [],
+   "last_updated": "2016-03-29T23:38:26.378586Z",
+   "status": "active",
+   "description": "DEPRECATED; use https://github.com/moby/moby/blob/master/Dockerfile"
+  },
+  {
+   "name": "rakudo-star",
+   "pull_count": 2611307,
+   "star_count": 60,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T09:33:33.738344Z",
+   "status": "active",
+   "description": "Rakudo is a compiler for the Raku programming language."
+  },
+  {
+   "name": "silverpeas",
+   "pull_count": 2586060,
+   "star_count": 48,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-11-20T06:09:47.203984Z",
+   "status": "active",
+   "description": "Silverpeas is a turnkey and open-source Collaborative and Social-Networking Portal."
+  },
+  {
+   "name": "express-gateway",
+   "pull_count": 2538800,
+   "star_count": 77,
+   "categories": [],
+   "last_updated": "2022-11-30T02:59:10.814396Z",
+   "status": "active",
+   "description": "DEPRECATED; The Official Docker Image of Express Gateway, an API Gateway for APIs and Microservices"
+  },
+  {
+   "name": "spark",
+   "pull_count": 2333970,
+   "star_count": 123,
+   "categories": [
+    "data-science"
+   ],
+   "last_updated": "2026-11-30T22:17:04.902063Z",
+   "status": "active",
+   "description": "Apache Spark - A unified analytics engine for large-scale data processing"
+  },
+  {
+   "name": "known",
+   "pull_count": 1976734,
+   "star_count": 46,
+   "categories": [],
+   "last_updated": "2019-06-13T05:46:14.801719Z",
+   "status": "active",
+   "description": "DEPRECATED; lacking active maintainer"
+  },
+  {
+   "name": "ubuntu-upstart",
+   "pull_count": 1864525,
+   "star_count": 116,
+   "categories": [],
+   "last_updated": "2016-04-04T21:21:19.946273Z",
+   "status": "active",
+   "description": "DEPRECATED, as is Upstart (find other process supervisor!)"
+  },
+  {
+   "name": "mageia",
+   "pull_count": 1727177,
+   "star_count": 44,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-10-21T22:52:35.843426Z",
+   "status": "active",
+   "description": "Official Mageia base image"
+  },
+  {
+   "name": "liquibase",
+   "pull_count": 1591074,
+   "star_count": 13,
+   "categories": [
+    "developer-tools"
+   ],
+   "last_updated": "2026-11-30T20:39:22.798226Z",
+   "status": "active",
+   "description": "DEPRECATED; Liquibase is DevOps for your database."
+  },
+  {
+   "name": "hola-mundo",
+   "pull_count": 1479254,
+   "star_count": 11,
+   "categories": [],
+   "last_updated": "2019-01-04T16:43:25.400938Z",
+   "status": "active",
+   "description": "\u00a1Hola de DockerCon EU 2015 (Barcelona)!"
+  },
+  {
+   "name": "unit",
+   "pull_count": 1338210,
+   "star_count": 58,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2025-10-10T05:45:47.283813Z",
+   "status": "active",
+   "description": "DEPRECATED; Official build of NGINX Unit: Universal Web App Server"
+  },
+  {
+   "name": "glassfish",
+   "pull_count": 1303779,
+   "star_count": 160,
+   "categories": [],
+   "last_updated": "2016-09-24T03:45:58.969886Z",
+   "status": "active",
+   "description": "DEPRECATED; abandoned by the maintainer"
+  },
+  {
+   "name": "krakend",
+   "pull_count": 929020,
+   "star_count": 8,
+   "categories": [
+    "api-management"
+   ],
+   "last_updated": "2026-11-30T19:12:29.619034Z",
+   "status": "active",
+   "description": "KrakenD is a stateless, high-performance, enterprise-ready, open source API gateway written in Go."
+  },
+  {
+   "name": "crux",
+   "pull_count": 898401,
+   "star_count": 40,
+   "categories": [],
+   "last_updated": "2020-09-16T19:22:24.585172Z",
+   "status": "active",
+   "description": "DEPRECATED; lacking active maintainer"
+  },
+  {
+   "name": "alt",
+   "pull_count": 889018,
+   "star_count": 72,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2026-04-17T09:07:14.593244Z",
+   "status": "active",
+   "description": "The official build of ALT Linux."
+  },
+  {
+   "name": "clefos",
+   "pull_count": 867065,
+   "star_count": 23,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2022-01-21T19:00:21.64162Z",
+   "status": "active",
+   "description": "DEPRECATED; The official build of ClefOS."
+  },
+  {
+   "name": "jobber",
+   "pull_count": 731014,
+   "star_count": 47,
+   "categories": [],
+   "last_updated": "2024-03-16T09:07:28.534165Z",
+   "status": "active",
+   "description": "DEPRECATED; Jobber is an alternative to cron, with sophisticated status-reporting and error-handling"
+  },
+  {
+   "name": "euleros",
+   "pull_count": 728208,
+   "star_count": 34,
+   "categories": [],
+   "last_updated": "2020-09-16T19:44:28.581242Z",
+   "status": "active",
+   "description": "DEPRECATED; lacking active maintainer"
+  },
+  {
+   "name": "sourcemage",
+   "pull_count": 662168,
+   "star_count": 49,
+   "categories": [],
+   "last_updated": "2021-05-22T09:34:30.675427Z",
+   "status": "active",
+   "description": "DEPRECATED; lacking active maintainer"
+  },
+  {
+   "name": "sl",
+   "pull_count": 621122,
+   "star_count": 58,
+   "categories": [
+    "operating-systems"
+   ],
+   "last_updated": "2024-06-03T19:04:41.546702Z",
+   "status": "active",
+   "description": "DEPRECATED; Official containers for Scientific Linux(SL)"
+  },
+  {
+   "name": "satosa",
+   "pull_count": 613320,
+   "star_count": 16,
+   "categories": [
+    "api-management"
+   ],
+   "last_updated": "2026-11-24T09:13:33.809409Z",
+   "status": "active",
+   "description": "SATOSA translates between auth protocols such as SAML2, OpenID Connect, and OAuth2."
+  },
+  {
+   "name": "hitch",
+   "pull_count": 604563,
+   "star_count": 28,
+   "categories": [
+    "web-servers"
+   ],
+   "last_updated": "2026-11-24T08:46:24.195578Z",
+   "status": "active",
+   "description": "Hitch is a libev-based high performance SSL/TLS proxy by Varnish Software."
+  },
+  {
+   "name": "hipache",
+   "pull_count": 468706,
+   "star_count": 84,
+   "categories": [],
+   "last_updated": "2016-06-01T23:19:03.96624Z",
+   "status": "active",
+   "description": "DEPRECATED (upstream); use \"traefik\", \"nginx\", \"haproxy\", \"httpd\" instead"
+  },
+  {
+   "name": "azul-zulu",
+   "pull_count": 432858,
+   "star_count": 3,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T08:18:19.525952Z",
+   "status": "active",
+   "description": "Azul Zulu is a fully tested, compatibility verified, and trusted binary distribution of OpenJDK."
+  },
+  {
+   "name": "espocrm",
+   "pull_count": 274109,
+   "star_count": 2,
+   "categories": [
+    "content-management-system"
+   ],
+   "last_updated": "2026-12-01T00:08:13.788351Z",
+   "status": "active",
+   "description": "EspoCRM is a highly customizable open source CRM software."
+  },
+  {
+   "name": "scratch",
+   "pull_count": 268577,
+   "star_count": 1051,
+   "categories": [],
+   "last_updated": "2013-06-25T00:07:08Z",
+   "status": "active",
+   "description": "an explicitly empty image, especially for building images \"FROM scratch\""
+  },
+  {
+   "name": "api-firewall",
+   "pull_count": 185624,
+   "star_count": 59,
+   "categories": [
+    "api-management"
+   ],
+   "last_updated": "2026-11-05T19:44:22.326068Z",
+   "status": "active",
+   "description": "A light-weighted API Firewall to protect your API endpoints with API Schema validation."
+  },
+  {
+   "name": "nim",
+   "pull_count": 158420,
+   "star_count": 1,
+   "categories": [
+    "languages-and-frameworks"
+   ],
+   "last_updated": "2026-11-24T10:25:25.466132Z",
+   "status": "active",
+   "description": "Nim is a statically typed, imperative programming language focusing on efficiency and elegance."
+  }
+ ]
+}

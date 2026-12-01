@@ -1,0 +1,26 @@
+# In-the-wild image sample (P16_STUDY=sample). Drawn by scripts/sample_images.py from the snapshot of all
+# Docker Hub official images, pinned by scripts/pin_sample.py. Results go to results/sample/, never mixed
+# with the 45-target corpus in targets.yaml. Stage S3: these are ordinary container images.
+# Sample file: results/sampling/sample_20261201.json
+
+targets:
+  - {id: W-kong, subject: sample-kong, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "kong:latest@sha256:e9b87ddd0e6087792586e2cbba5ce91eadcbdd3d3673249aa4606f7207408c0d", sample_stratum: api-management}
+  - {id: W-wordpress, subject: sample-wordpress, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "wordpress:latest@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5", sample_stratum: content-management-system}
+  - {id: W-nextcloud, subject: sample-nextcloud, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "nextcloud:latest@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f", sample_stratum: content-management-system}
+  - {id: W-influxdb, subject: sample-influxdb, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "influxdb:latest@sha256:94e98bf5a07587c91bac4f6059aa2ddc172cd246bbd296852a30654192a38a03", sample_stratum: data-science}
+  - {id: W-memcached, subject: sample-memcached, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "memcached:latest@sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923", sample_stratum: databases-and-storage}
+  - {id: W-redis, subject: sample-redis, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "redis:latest@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed", sample_stratum: databases-and-storage}
+  - {id: W-docker, subject: sample-docker, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "docker:latest@sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679", sample_stratum: developer-tools}
+  - {id: W-sonarqube, subject: sample-sonarqube, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "sonarqube:latest@sha256:f5be5543cbce13bce24f394c7c2b226bc400d99d834d10cd9a714a32721318e2", sample_stratum: integration-and-delivery}
+  - {id: W-eclipse-mosquitto, subject: sample-eclipse-mosquitto, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "eclipse-mosquitto:latest@sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4", sample_stratum: internet-of-things}
+  - {id: W-golang, subject: sample-golang, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "golang:latest@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5", sample_stratum: languages-and-frameworks}
+  - {id: W-ruby, subject: sample-ruby, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "ruby:latest@sha256:809c24829068d905f8bddfeea730e76f6ca8b5f676df13369657c43f72875661", sample_stratum: languages-and-frameworks}
+  - {id: W-rabbitmq, subject: sample-rabbitmq, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "rabbitmq:latest@sha256:aa82e78ca0dfa59f4eeb9e8086ac7b5c8e0b31a7bb978d948c6d32756802fb27", sample_stratum: message-queues}
+  - {id: W-telegraf, subject: sample-telegraf, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "telegraf:latest@sha256:ed12bf60e0d634c48d403ed02ae8b67fb3f885cbd939c4d4ba7ea05c05a4741a", sample_stratum: monitoring-and-observability}
+  - {id: W-traefik, subject: sample-traefik, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "traefik:latest@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17", sample_stratum: networking}
+  - {id: W-amazonlinux, subject: sample-amazonlinux, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "amazonlinux:latest@sha256:edd3297df7d444ab9a7896b763d5305d4bab57d2fb3943e831c1713b97d32d9d", sample_stratum: operating-systems}
+  - {id: W-fedora, subject: sample-fedora, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "fedora:latest@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c", sample_stratum: operating-systems}
+  - {id: W-spiped, subject: sample-spiped, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "spiped:latest@sha256:e34a60f769d67d1d2ad70128a42df85216ea958ef8ea24fa97497923b8f180c2", sample_stratum: security}
+  - {id: W-hello-world, subject: sample-hello-world, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "hello-world:latest@sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa", sample_stratum: uncategorized}
+  - {id: W-httpd, subject: sample-httpd, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "httpd:latest@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959", sample_stratum: web-servers}
+  - {id: W-haproxy, subject: sample-haproxy, ecosystem: mixed, stage: S3, kind: image, how: pull, image: "haproxy:latest@sha256:287aa0697023f9314f96851c282f2890d5082f4d279a2e9f18a48ee70b26a8af", sample_stratum: web-servers}

@@ -157,7 +157,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", nargs="+")
     a = ap.parse_args()
-    targets = [t for t in load_catalog()["targets"] if t["id"].startswith("X-") and t["kind"] == "image"]
+    targets = [t for t in load_catalog()["targets"] if t["id"].startswith(("X-", "W-")) and t["kind"] == "image"]
     if a.only:
         targets = [t for t in targets if t["id"] in a.only]
     import json

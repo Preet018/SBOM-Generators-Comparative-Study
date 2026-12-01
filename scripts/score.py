@@ -29,10 +29,13 @@ from pathlib import Path
 
 from packaging.version import InvalidVersion, Version
 
-from common import RESULTS_DIR, ROOT, load_catalog, log, write_json
+from common import RESULTS_DIR, ROOT, STUDY, load_catalog, log, write_json
 from normalize import load_sbom
 
 GT_DIR = ROOT / "ground_truth"
+# Package types the GT extractor reads (cargo only from SBOMs embedded in Python wheels; generic/github for runtimes,
+# planted and unpackaged binaries). Used only in the sample study, see score_one.
+GT_ECOSYSTEMS = {"deb", "apk", "rpm", "maven", "npm", "pypi", "golang", "generic", "github", "unknown"}
 MATCH_DIR = RESULTS_DIR / "matches"
 STRICT = {"exact", "alias"}
 LENIENT = STRICT | {"alias-noversion", "version-mismatch", "namespace-diff", "eco-diff", "path-alias"}
@@ -135,6 +138,11 @@ def score_one(run: dict, fmt: str, out: dict, target: dict, gt: dict) -> tuple[l
     gt_hits: dict[int, set] = defaultdict(set)
     for ident, c in uniq.items():
         cls, gi = idx.match(c)
+        if STUDY == "sample" and cls == "unmatched" and c["eco"] not in GT_ECOSYSTEMS:
+            # The sampled images contain ecosystems our GT extractor does not read (Composer, RubyGems, Hex, LuaRocks,
+            # Rust binaries outside wheels...). Their components cannot be judged, so they leave the precision
+            # denominator and are counted separately instead of being scored as false positives.
+            cls = "not-evaluated"
         if gi is not None:
             gt_hits[gi].add(cls)
         tool_rows.append({"key": c["key"], "version": c["version"], "eco": c["eco"], "name": c["name"], "purl": c["purl"],
@@ -147,7 +155,8 @@ def score_one(run: dict, fmt: str, out: dict, target: dict, gt: dict) -> tuple[l
     for lyr in ["all", "os", "java", "npm", "python", "go", "native"]:
         in_l = (lambda e: True) if lyr == "all" else (lambda e, L=lyr: layer(e) == L)
         gt_primary = [i for i, c in enumerate(idx.comps) if c["tier"] == "primary" and in_l(c["eco"])]
-        tools_l = [r for r in tool_rows if in_l(r["eco"]) or (r["gt_index"] is not None and in_l(idx.comps[r["gt_index"]]["eco"]))]
+        tools_l = [r for r in tool_rows if r["class"] != "not-evaluated"
+                   and (in_l(r["eco"]) or (r["gt_index"] is not None and in_l(idx.comps[r["gt_index"]]["eco"])))]
         if not gt_primary and not tools_l:
             continue
         tp_tool_s = sum(1 for r in tools_l if r["class"] in STRICT)
@@ -161,7 +170,9 @@ def score_one(run: dict, fmt: str, out: dict, target: dict, gt: dict) -> tuple[l
                      "tp_tool_lenient": tp_tool_l, "fp_lenient": len(tools_l) - tp_tool_l,
                      "precision_strict": ps, "recall_strict": rs, "f1_strict": fs_,
                      "precision_lenient": pl, "recall_lenient": rl, "f1_lenient": fl,
-                     "duplicates": len(sbom["components"]) - len(uniq) if lyr == "all" else None})
+                     "duplicates": len(sbom["components"]) - len(uniq) if lyr == "all" else None,
+                     **({"not_evaluated": sum(r["class"] == "not-evaluated" for r in tool_rows) if lyr == "all" else None}
+                        if STUDY == "sample" else {})})
     for i, c in enumerate(idx.comps):
         if c["tier"] != "primary" or gt_hits.get(i, set()) & STRICT:
             continue

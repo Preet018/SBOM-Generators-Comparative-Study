@@ -1,0 +1,13 @@
+layer,scanner,sbom,ref_findings,found,extra,finding_recall
+application,grype,cdxgen,174,114,33,0.6551724137931034
+application,grype,syft,174,173,16,0.9942528735632183
+application,grype,trivy,146,86,5,0.589041095890411
+application,trivy,cdxgen,169,67,34,0.39644970414201186
+application,trivy,syft,169,168,14,0.9940828402366864
+application,trivy,trivy,141,81,6,0.574468085106383
+os,grype,cdxgen,9744,1256,4164,0.12889983579638753
+os,grype,syft,9744,9744,0,1.0
+os,grype,trivy,9251,1194,0,0.12906712787806723
+os,trivy,cdxgen,10510,0,0,0.0
+os,trivy,syft,10510,1173,2,0.11160799238820171
+os,trivy,trivy,10398,10398,0,1.0

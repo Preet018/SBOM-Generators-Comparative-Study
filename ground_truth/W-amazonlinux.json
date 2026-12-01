@@ -1,0 +1,3468 @@
+{
+  "components": [
+    {
+      "alt_names": [],
+      "eco": "pypi",
+      "evidence": "egg-info",
+      "hashes": {},
+      "instances": 1,
+      "key": "pypi::gpg",
+      "license": "LGPL2.1+ (the library), GPL2+ (tests and examples)",
+      "mechanism": "lang-pm",
+      "mechanisms": [
+        "lang-pm"
+      ],
+      "name": "gpg",
+      "namespace": null,
+      "paths": [
+        "usr/lib64/python3.9/site-packages/gpg-1.23.2-py3.9.egg-info/PKG-INFO"
+      ],
+      "purl": "pkg:pypi/gpg@1.23.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "primary",
+      "version": "1.23.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "pypi",
+      "evidence": "egg-info",
+      "hashes": {},
+      "instances": 1,
+      "key": "pypi::libcomps",
+      "license": "GPLv2+",
+      "mechanism": "lang-pm",
+      "mechanisms": [
+        "lang-pm"
+      ],
+      "name": "libcomps",
+      "namespace": null,
+      "paths": [
+        "usr/lib64/python3.9/site-packages/libcomps-0.1.20-py3.9.egg-info/PKG-INFO"
+      ],
+      "purl": "pkg:pypi/libcomps@0.1.20",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "primary",
+      "version": "0.1.20"
+    },
+    {
+      "alt_names": [],
+      "eco": "pypi",
+      "evidence": "egg-info",
+      "hashes": {},
+      "instances": 1,
+      "key": "pypi::rpm",
+      "license": "GNU General Public License v2",
+      "mechanism": "lang-pm",
+      "mechanisms": [
+        "lang-pm"
+      ],
+      "name": "rpm",
+      "namespace": null,
+      "paths": [
+        "usr/lib64/python3.9/site-packages/rpm-4.16.1.3-py3.9.egg-info"
+      ],
+      "purl": "pkg:pypi/rpm@4.16.1.3",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "primary",
+      "version": "4.16.1.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::alternatives",
+      "license": "GPLv2",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "alternatives",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/alternatives@1.15-2.amzn2023.0.2?arch=x86_64&upstream=chkconfig-1.15-2.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "chkconfig-1.15-2.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.15-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::amazon-linux-repo-cdn",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "amazon-linux-repo-cdn",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/amazon-linux-repo-cdn@2023.12.20261120-0.amzn2023?arch=noarch&upstream=system-release-2023.12.20261120-0.amzn2023.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "system-release-2023.12.20261120-0.amzn2023.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2023.12.20261120-0.amzn2023"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::audit-libs",
+      "license": "LGPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "audit-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/audit-libs@3.1.5-1.amzn2023.0.2?arch=x86_64&upstream=audit-3.1.5-1.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "audit-3.1.5-1.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.1.5-1.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::basesystem",
+      "license": "Public Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "basesystem",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/basesystem@11-11.amzn2023.0.2?arch=noarch&upstream=basesystem-11-11.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "basesystem-11-11.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "11-11.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::bash",
+      "license": "GPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "bash",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/bash@5.2.15-1.amzn2023.0.2?arch=x86_64&upstream=bash-5.2.15-1.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "bash-5.2.15-1.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.2.15-1.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::bzip2-libs",
+      "license": "BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "bzip2-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/bzip2-libs@1.0.8-6.amzn2023.0.2?arch=x86_64&upstream=bzip2-1.0.8-6.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "bzip2-1.0.8-6.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.0.8-6.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ca-certificates",
+      "license": "Public Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ca-certificates",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/ca-certificates@2025.2.76-1.0.amzn2023.0.5?arch=noarch&upstream=ca-certificates-2025.2.76-1.0.amzn2023.0.5.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "ca-certificates-2025.2.76-1.0.amzn2023.0.5.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2025.2.76-1.0.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::coreutils-single",
+      "license": "GPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "coreutils-single",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/coreutils-single@8.32-30.amzn2023.0.5?arch=x86_64&upstream=coreutils-8.32-30.amzn2023.0.5.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "coreutils-8.32-30.amzn2023.0.5.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "8.32-30.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::crypto-policies",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "crypto-policies",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/crypto-policies@20260224-1.gitea0f072.amzn2023.0.6?arch=noarch&upstream=crypto-policies-20260224-1.gitea0f072.amzn2023.0.6.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "crypto-policies-20260224-1.gitea0f072.amzn2023.0.6.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "20260224-1.gitea0f072.amzn2023.0.6"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::curl-minimal",
+      "license": "curl",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "curl-minimal",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/curl-minimal@8.21.0-5.amzn2023.0.5?arch=x86_64&upstream=curl-8.21.0-5.amzn2023.0.5.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "curl-8.21.0-5.amzn2023.0.5.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "8.21.0-5.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::dnf",
+      "license": "GPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "dnf",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/dnf@4.14.0-1.amzn2023.0.9?arch=noarch&upstream=dnf-4.14.0-1.amzn2023.0.9.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "dnf-4.14.0-1.amzn2023.0.9.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.14.0-1.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::dnf-data",
+      "license": "GPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "dnf-data",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/dnf-data@4.14.0-1.amzn2023.0.9?arch=noarch&upstream=dnf-4.14.0-1.amzn2023.0.9.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "dnf-4.14.0-1.amzn2023.0.9.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.14.0-1.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::elfutils-default-yama-scope",
+      "license": "GPLv2+ or LGPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "elfutils-default-yama-scope",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/elfutils-default-yama-scope@0.188-3.amzn2023.0.4?arch=noarch&upstream=elfutils-0.188-3.amzn2023.0.4.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "elfutils-0.188-3.amzn2023.0.4.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.188-3.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::elfutils-libelf",
+      "license": "GPLv2+ or LGPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "elfutils-libelf",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/elfutils-libelf@0.188-3.amzn2023.0.4?arch=x86_64&upstream=elfutils-0.188-3.amzn2023.0.4.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "elfutils-0.188-3.amzn2023.0.4.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.188-3.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::elfutils-libs",
+      "license": "GPLv2+ or LGPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "elfutils-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/elfutils-libs@0.188-3.amzn2023.0.4?arch=x86_64&upstream=elfutils-0.188-3.amzn2023.0.4.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "elfutils-0.188-3.amzn2023.0.4.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.188-3.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::expat",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "expat",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/expat@2.8.3-1.amzn2023.0.1?arch=x86_64&upstream=expat-2.8.3-1.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "expat-2.8.3-1.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.8.3-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::file-libs",
+      "license": "BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "file-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/file-libs@5.39-7.amzn2023.0.4?arch=x86_64&upstream=file-5.39-7.amzn2023.0.4.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "file-5.39-7.amzn2023.0.4.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.39-7.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::filesystem",
+      "license": "Public Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "filesystem",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/filesystem@3.14-5.amzn2023.0.3?arch=x86_64&upstream=filesystem-3.14-5.amzn2023.0.3.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "filesystem-3.14-5.amzn2023.0.3.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.14-5.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gawk",
+      "license": "GPLv3+ and GPLv2+ and LGPLv2+ and BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gawk",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/gawk@5.1.0-3.amzn2023.0.4?arch=x86_64&upstream=gawk-5.1.0-3.amzn2023.0.4.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gawk-5.1.0-3.amzn2023.0.4.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.1.0-3.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gdbm-libs",
+      "license": "GPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gdbm-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/gdbm-libs@1:1.19-2.amzn2023.0.2?arch=x86_64&epoch=1&upstream=gdbm-1.19-2.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "gdbm-1.19-2.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:1.19-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::glib2",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "glib2",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/glib2@2.82.2-771.amzn2023?arch=x86_64&upstream=glib2-2.82.2-771.amzn2023.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "glib2-2.82.2-771.amzn2023.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.82.2-771.amzn2023"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::glibc",
+      "license": "LGPLv2+ and LGPLv2+ with exceptions and GPLv2+ and GPLv2+ with exceptions and BSD and Inner-Net and ISC and Public Domain and GFDL",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "glibc",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/glibc@2.34-231.amzn2023.0.6?arch=x86_64&upstream=glibc-2.34-231.amzn2023.0.6.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "glibc-2.34-231.amzn2023.0.6.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.34-231.amzn2023.0.6"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::glibc-common",
+      "license": "LGPLv2+ and LGPLv2+ with exceptions and GPLv2+ and GPLv2+ with exceptions and BSD and Inner-Net and ISC and Public Domain and GFDL",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "glibc-common",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/glibc-common@2.34-231.amzn2023.0.6?arch=x86_64&upstream=glibc-2.34-231.amzn2023.0.6.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "glibc-2.34-231.amzn2023.0.6.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.34-231.amzn2023.0.6"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::glibc-minimal-langpack",
+      "license": "LGPLv2+ and LGPLv2+ with exceptions and GPLv2+ and GPLv2+ with exceptions and BSD and Inner-Net and ISC and Public Domain and GFDL",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "glibc-minimal-langpack",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/glibc-minimal-langpack@2.34-231.amzn2023.0.6?arch=x86_64&upstream=glibc-2.34-231.amzn2023.0.6.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "glibc-2.34-231.amzn2023.0.6.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.34-231.amzn2023.0.6"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gmp",
+      "license": "LGPLv3+ or GPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gmp",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/gmp@1:6.2.1-2.amzn2023.0.2?arch=x86_64&epoch=1&upstream=gmp-6.2.1-2.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "gmp-6.2.1-2.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:6.2.1-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gnupg2-minimal",
+      "license": "GPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gnupg2-minimal",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/gnupg2-minimal@2.3.7-1.amzn2023.0.9?arch=x86_64&upstream=gnupg2-2.3.7-1.amzn2023.0.9.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gnupg2-2.3.7-1.amzn2023.0.9.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.3.7-1.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gpgme",
+      "license": "LGPL-2.1-or-later AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gpgme",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/gpgme@1.23.2-182.amzn2023.0.1?arch=x86_64&upstream=gpgme-1.23.2-182.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gpgme-1.23.2-182.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.23.2-182.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::grep",
+      "license": "GPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "grep",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/grep@3.8-1.amzn2023.0.4?arch=x86_64&upstream=grep-3.8-1.amzn2023.0.4.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "grep-3.8-1.amzn2023.0.4.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.8-1.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::json-c",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "json-c",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/json-c@0.14-8.amzn2023.0.2?arch=x86_64&upstream=json-c-0.14-8.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "json-c-0.14-8.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.14-8.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::keyutils-libs",
+      "license": "GPLv2+ and LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "keyutils-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/keyutils-libs@1.6.3-1.amzn2023.0.2?arch=x86_64&upstream=keyutils-1.6.3-1.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "keyutils-1.6.3-1.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.6.3-1.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::krb5-libs",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "krb5-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/krb5-libs@1.21.3-8.amzn2023.0.2?arch=x86_64&upstream=krb5-1.21.3-8.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "krb5-1.21.3-8.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.21.3-8.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libacl",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libacl",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libacl@2.4.0-1.amzn2023.0.1?arch=x86_64&upstream=acl-2.4.0-1.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "acl-2.4.0-1.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.4.0-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libarchive",
+      "license": "BSD-2-Clause AND FSFULLR AND GPL-2.0-or-later WITH Libtool-exception AND BSD-3-Clause AND FSFUL",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libarchive",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libarchive@3.7.4-2.amzn2023.0.5?arch=x86_64&upstream=libarchive-3.7.4-2.amzn2023.0.5.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libarchive-3.7.4-2.amzn2023.0.5.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.7.4-2.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libassuan",
+      "license": "LGPLv2+ and GPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libassuan",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libassuan@2.5.5-1.amzn2023.0.2?arch=x86_64&upstream=libassuan-2.5.5-1.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libassuan-2.5.5-1.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.5.5-1.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libattr",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libattr",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libattr@2.5.1-3.amzn2023.0.2?arch=x86_64&upstream=attr-2.5.1-3.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "attr-2.5.1-3.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.5.1-3.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libblkid",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libblkid",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libblkid@2.37.4-1.amzn2023.0.7?arch=x86_64&upstream=util-linux-2.37.4-1.amzn2023.0.7.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "util-linux-2.37.4-1.amzn2023.0.7.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.37.4-1.amzn2023.0.7"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libcap",
+      "license": "BSD-3-Clause OR GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcap",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libcap@2.73-1.amzn2023.0.8?arch=x86_64&upstream=libcap-2.73-1.amzn2023.0.8.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libcap-2.73-1.amzn2023.0.8.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.73-1.amzn2023.0.8"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libcap-ng",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcap-ng",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libcap-ng@0.8.2-4.amzn2023.0.2?arch=x86_64&upstream=libcap-ng-0.8.2-4.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libcap-ng-0.8.2-4.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.8.2-4.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libcom_err",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcom_err",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libcom_err@1.46.5-2.amzn2023.0.2?arch=x86_64&upstream=e2fsprogs-1.46.5-2.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "e2fsprogs-1.46.5-2.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.46.5-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libcomps",
+      "license": "GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcomps",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libcomps@0.1.20-1.amzn2023?arch=x86_64&upstream=libcomps-0.1.20-1.amzn2023.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libcomps-0.1.20-1.amzn2023.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.1.20-1.amzn2023"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libcurl-minimal",
+      "license": "curl",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcurl-minimal",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libcurl-minimal@8.21.0-5.amzn2023.0.5?arch=x86_64&upstream=curl-8.21.0-5.amzn2023.0.5.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "curl-8.21.0-5.amzn2023.0.5.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "8.21.0-5.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libdnf",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libdnf",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libdnf@0.69.0-8.amzn2023.0.9?arch=x86_64&upstream=libdnf-0.69.0-8.amzn2023.0.9.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libdnf-0.69.0-8.amzn2023.0.9.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.69.0-8.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libffi",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libffi",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libffi@3.4.4-1.amzn2023.0.1?arch=x86_64&upstream=libffi-3.4.4-1.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libffi-3.4.4-1.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.4.4-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libgcc",
+      "license": "GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libgcc",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libgcc@14.2.1-7.amzn2023.0.3?arch=x86_64&upstream=gcc14-14.2.1-7.amzn2023.0.3.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gcc14-14.2.1-7.amzn2023.0.3.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "14.2.1-7.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libgcrypt",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libgcrypt",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libgcrypt@1.10.2-1.amzn2023.0.3?arch=x86_64&upstream=libgcrypt-1.10.2-1.amzn2023.0.3.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libgcrypt-1.10.2-1.amzn2023.0.3.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.10.2-1.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libgomp",
+      "license": "GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libgomp",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libgomp@14.2.1-7.amzn2023.0.3?arch=x86_64&upstream=gcc14-14.2.1-7.amzn2023.0.3.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gcc14-14.2.1-7.amzn2023.0.3.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "14.2.1-7.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libgpg-error",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libgpg-error",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libgpg-error@1.42-1.amzn2023.0.2?arch=x86_64&upstream=libgpg-error-1.42-1.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libgpg-error-1.42-1.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.42-1.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libidn2",
+      "license": "(GPLv2+ or LGPLv3+) and GPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libidn2",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libidn2@2.3.2-1.amzn2023.0.5?arch=x86_64&upstream=libidn2-2.3.2-1.amzn2023.0.5.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libidn2-2.3.2-1.amzn2023.0.5.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.3.2-1.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libmodulemd",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libmodulemd",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libmodulemd@2.13.0-2.amzn2023.0.2?arch=x86_64&upstream=libmodulemd-2.13.0-2.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libmodulemd-2.13.0-2.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.13.0-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libmount",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libmount",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libmount@2.37.4-1.amzn2023.0.7?arch=x86_64&upstream=util-linux-2.37.4-1.amzn2023.0.7.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "util-linux-2.37.4-1.amzn2023.0.7.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.37.4-1.amzn2023.0.7"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libnghttp2",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libnghttp2",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libnghttp2@1.59.0-3.amzn2023.0.2?arch=x86_64&upstream=nghttp2-1.59.0-3.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "nghttp2-1.59.0-3.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.59.0-3.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libpsl",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libpsl",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libpsl@0.21.5-1.amzn2023.0.1?arch=x86_64&upstream=libpsl-0.21.5-1.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libpsl-0.21.5-1.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.21.5-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::librepo",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "librepo",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/librepo@1.14.5-2.amzn2023.0.2?arch=x86_64&upstream=librepo-1.14.5-2.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "librepo-1.14.5-2.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.14.5-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libreport-filesystem",
+      "license": "GPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libreport-filesystem",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libreport-filesystem@2.15.2-2.amzn2023.0.2?arch=noarch&upstream=libreport-2.15.2-2.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "libreport-2.15.2-2.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.15.2-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libselinux",
+      "license": "Public Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libselinux",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libselinux@3.4-5.amzn2023.0.2?arch=x86_64&upstream=libselinux-3.4-5.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libselinux-3.4-5.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.4-5.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libsepol",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libsepol",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libsepol@3.4-3.amzn2023.0.3?arch=x86_64&upstream=libsepol-3.4-3.amzn2023.0.3.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libsepol-3.4-3.amzn2023.0.3.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.4-3.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libsigsegv",
+      "license": "GPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libsigsegv",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libsigsegv@2.13-2.amzn2023.0.2?arch=x86_64&upstream=libsigsegv-2.13-2.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libsigsegv-2.13-2.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.13-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libsmartcols",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libsmartcols",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libsmartcols@2.37.4-1.amzn2023.0.7?arch=x86_64&upstream=util-linux-2.37.4-1.amzn2023.0.7.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "util-linux-2.37.4-1.amzn2023.0.7.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.37.4-1.amzn2023.0.7"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libsolv",
+      "license": "BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libsolv",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libsolv@0.7.22-1.amzn2023.0.5?arch=x86_64&upstream=libsolv-0.7.22-1.amzn2023.0.5.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libsolv-0.7.22-1.amzn2023.0.5.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.7.22-1.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libstdc++",
+      "license": "GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libstdc++",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libstdc%2B%2B@14.2.1-7.amzn2023.0.3?arch=x86_64&upstream=gcc14-14.2.1-7.amzn2023.0.3.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gcc14-14.2.1-7.amzn2023.0.3.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "14.2.1-7.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libtasn1",
+      "license": "GPLv3+ and LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libtasn1",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libtasn1@4.19.0-1.amzn2023.0.6?arch=x86_64&upstream=libtasn1-4.19.0-1.amzn2023.0.6.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libtasn1-4.19.0-1.amzn2023.0.6.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.19.0-1.amzn2023.0.6"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libunistring",
+      "license": "GPLV2+ or LGPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libunistring",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libunistring@0.9.10-10.amzn2023.0.2?arch=x86_64&upstream=libunistring-0.9.10-10.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libunistring-0.9.10-10.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.9.10-10.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libuuid",
+      "license": "BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libuuid",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libuuid@2.37.4-1.amzn2023.0.7?arch=x86_64&upstream=util-linux-2.37.4-1.amzn2023.0.7.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "util-linux-2.37.4-1.amzn2023.0.7.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.37.4-1.amzn2023.0.7"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libverto",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libverto",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libverto@0.3.2-1.amzn2023.0.2?arch=x86_64&upstream=libverto-0.3.2-1.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libverto-0.3.2-1.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.3.2-1.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libxcrypt",
+      "license": "LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND BSD-2-Clause-FreeBSD AND 0BSD AND CC0-1.0 AND LicenseRef-Fedora-Public-Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libxcrypt",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libxcrypt@4.4.33-7.amzn2023?arch=x86_64&upstream=libxcrypt-4.4.33-7.amzn2023.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libxcrypt-4.4.33-7.amzn2023.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.4.33-7.amzn2023"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libxml2",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libxml2",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libxml2@2.10.4-1.amzn2023.0.22?arch=x86_64&upstream=libxml2-2.10.4-1.amzn2023.0.22.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libxml2-2.10.4-1.amzn2023.0.22.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.10.4-1.amzn2023.0.22"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libyaml",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libyaml",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libyaml@0.2.5-5.amzn2023.0.2?arch=x86_64&upstream=libyaml-0.2.5-5.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libyaml-0.2.5-5.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.2.5-5.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libzstd",
+      "license": "BSD and GPLv2",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libzstd",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/libzstd@1.5.5-1.amzn2023.0.1?arch=x86_64&upstream=zstd-1.5.5-1.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "zstd-1.5.5-1.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.5.5-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::lua-libs",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "lua-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/lua-libs@5.4.4-3.amzn2023.0.2?arch=x86_64&upstream=lua-5.4.4-3.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "lua-5.4.4-3.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.4.4-3.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::lz4-libs",
+      "license": "GPLv2+ and BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "lz4-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/lz4-libs@1.9.4-1.amzn2023.0.3?arch=x86_64&upstream=lz4-1.9.4-1.amzn2023.0.3.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "lz4-1.9.4-1.amzn2023.0.3.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.9.4-1.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::mpfr",
+      "license": "LGPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "mpfr",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/mpfr@4.1.0-7.amzn2023.0.2?arch=x86_64&upstream=mpfr-4.1.0-7.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "mpfr-4.1.0-7.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.1.0-7.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ncurses-base",
+      "license": "MIT-open-group",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ncurses-base",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/ncurses-base@6.6-1.amzn2023.0.1?arch=noarch&upstream=ncurses-6.6-1.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "ncurses-6.6-1.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.6-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ncurses-libs",
+      "license": "MIT-open-group",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ncurses-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/ncurses-libs@6.6-1.amzn2023.0.1?arch=x86_64&upstream=ncurses-6.6-1.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "ncurses-6.6-1.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.6-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::npth",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "npth",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/npth@1.6-6.amzn2023.0.2?arch=x86_64&upstream=npth-1.6-6.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "npth-1.6-6.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.6-6.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::openssl-fips-provider-latest",
+      "license": "ASL 2.0",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "openssl-fips-provider-latest",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/openssl-fips-provider-latest@1:3.5.8-1.amzn2023.0.4?arch=x86_64&epoch=1&upstream=openssl-3.5.8-1.amzn2023.0.4.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "openssl-3.5.8-1.amzn2023.0.4.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:3.5.8-1.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::openssl-libs",
+      "license": "ASL 2.0",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "openssl-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/openssl-libs@1:3.5.8-1.amzn2023.0.4?arch=x86_64&epoch=1&upstream=openssl-3.5.8-1.amzn2023.0.4.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "openssl-3.5.8-1.amzn2023.0.4.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:3.5.8-1.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::p11-kit",
+      "license": "BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "p11-kit",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/p11-kit@0.24.1-2.amzn2023.0.3?arch=x86_64&upstream=p11-kit-0.24.1-2.amzn2023.0.3.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "p11-kit-0.24.1-2.amzn2023.0.3.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.24.1-2.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::p11-kit-trust",
+      "license": "BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "p11-kit-trust",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/p11-kit-trust@0.24.1-2.amzn2023.0.3?arch=x86_64&upstream=p11-kit-0.24.1-2.amzn2023.0.3.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "p11-kit-0.24.1-2.amzn2023.0.3.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.24.1-2.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::pcre2",
+      "license": "BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "pcre2",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/pcre2@10.40-1.amzn2023.0.5?arch=x86_64&upstream=pcre2-10.40-1.amzn2023.0.5.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "pcre2-10.40-1.amzn2023.0.5.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "10.40-1.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::pcre2-syntax",
+      "license": "BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "pcre2-syntax",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/pcre2-syntax@10.40-1.amzn2023.0.5?arch=noarch&upstream=pcre2-10.40-1.amzn2023.0.5.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "pcre2-10.40-1.amzn2023.0.5.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "10.40-1.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::popt",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "popt",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/popt@1.18-6.amzn2023.0.2?arch=x86_64&upstream=popt-1.18-6.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "popt-1.18-6.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.18-6.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::publicsuffix-list-dafsa",
+      "license": "MPL-2.0",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "publicsuffix-list-dafsa",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/publicsuffix-list-dafsa@20260116-1.amzn2023.0.1?arch=noarch&upstream=publicsuffix-list-20260116-1.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "publicsuffix-list-20260116-1.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "20260116-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3",
+      "license": "Python",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "python3",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/python3@3.9.25-1.amzn2023.0.11?arch=x86_64&upstream=python3.9-3.9.25-1.amzn2023.0.11.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "python3.9-3.9.25-1.amzn2023.0.11.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.9.25-1.amzn2023.0.11"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3-dnf",
+      "license": "GPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "python3-dnf",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/python3-dnf@4.14.0-1.amzn2023.0.9?arch=noarch&upstream=dnf-4.14.0-1.amzn2023.0.9.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "dnf-4.14.0-1.amzn2023.0.9.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.14.0-1.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3-gpg",
+      "license": "LGPL-2.1-or-later AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "python3-gpg",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/python3-gpg@1.23.2-182.amzn2023.0.1?arch=x86_64&upstream=gpgme-1.23.2-182.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gpgme-1.23.2-182.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.23.2-182.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3-hawkey",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "python3-hawkey",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/python3-hawkey@0.69.0-8.amzn2023.0.9?arch=x86_64&upstream=libdnf-0.69.0-8.amzn2023.0.9.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libdnf-0.69.0-8.amzn2023.0.9.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.69.0-8.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3-libcomps",
+      "license": "GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "python3-libcomps",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/python3-libcomps@0.1.20-1.amzn2023?arch=x86_64&upstream=libcomps-0.1.20-1.amzn2023.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libcomps-0.1.20-1.amzn2023.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.1.20-1.amzn2023"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3-libdnf",
+      "license": "LGPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "python3-libdnf",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/python3-libdnf@0.69.0-8.amzn2023.0.9?arch=x86_64&upstream=libdnf-0.69.0-8.amzn2023.0.9.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libdnf-0.69.0-8.amzn2023.0.9.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.69.0-8.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3-libs",
+      "license": "Python",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "python3-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/python3-libs@3.9.25-1.amzn2023.0.11?arch=x86_64&upstream=python3.9-3.9.25-1.amzn2023.0.11.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "python3.9-3.9.25-1.amzn2023.0.11.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.9.25-1.amzn2023.0.11"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3-pip-wheel",
+      "license": "MIT and Python and ASL 2.0 and BSD and ISC and LGPLv2 and MPLv2.0 and (ASL 2.0 or BSD)",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "python3-pip-wheel",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/python3-pip-wheel@21.3.1-2.amzn2023.0.22?arch=noarch&upstream=python-pip-21.3.1-2.amzn2023.0.22.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "python-pip-21.3.1-2.amzn2023.0.22.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "21.3.1-2.amzn2023.0.22"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3-rpm",
+      "license": "GPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "python3-rpm",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/python3-rpm@4.16.1.3-29.amzn2023.0.10?arch=x86_64&upstream=rpm-4.16.1.3-29.amzn2023.0.10.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "rpm-4.16.1.3-29.amzn2023.0.10.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.16.1.3-29.amzn2023.0.10"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3-setuptools-wheel",
+      "license": "MIT and (BSD or ASL 2.0)",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "python3-setuptools-wheel",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/python3-setuptools-wheel@59.6.0-2.amzn2023.0.6?arch=noarch&upstream=python-setuptools-59.6.0-2.amzn2023.0.6.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "python-setuptools-59.6.0-2.amzn2023.0.6.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "59.6.0-2.amzn2023.0.6"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::readline",
+      "license": "GPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "readline",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/readline@8.1-2.amzn2023.0.2?arch=x86_64&upstream=readline-8.1-2.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "readline-8.1-2.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "8.1-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rpm",
+      "license": "GPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "rpm",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/rpm@4.16.1.3-29.amzn2023.0.10?arch=x86_64&upstream=rpm-4.16.1.3-29.amzn2023.0.10.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "rpm-4.16.1.3-29.amzn2023.0.10.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.16.1.3-29.amzn2023.0.10"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rpm-build-libs",
+      "license": "GPLv2+ and LGPLv2+ with exceptions",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "rpm-build-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/rpm-build-libs@4.16.1.3-29.amzn2023.0.10?arch=x86_64&upstream=rpm-4.16.1.3-29.amzn2023.0.10.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "rpm-4.16.1.3-29.amzn2023.0.10.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.16.1.3-29.amzn2023.0.10"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rpm-libs",
+      "license": "GPLv2+ and LGPLv2+ with exceptions",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "rpm-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/rpm-libs@4.16.1.3-29.amzn2023.0.10?arch=x86_64&upstream=rpm-4.16.1.3-29.amzn2023.0.10.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "rpm-4.16.1.3-29.amzn2023.0.10.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.16.1.3-29.amzn2023.0.10"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rpm-sign-libs",
+      "license": "GPLv2+ and LGPLv2+ with exceptions",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "rpm-sign-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/rpm-sign-libs@4.16.1.3-29.amzn2023.0.10?arch=x86_64&upstream=rpm-4.16.1.3-29.amzn2023.0.10.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "rpm-4.16.1.3-29.amzn2023.0.10.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.16.1.3-29.amzn2023.0.10"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::sed",
+      "license": "GPLv3+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "sed",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/sed@4.8-7.amzn2023.0.2?arch=x86_64&upstream=sed-4.8-7.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "sed-4.8-7.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.8-7.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::setup",
+      "license": "Public Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "setup",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/setup@2.13.7-3.amzn2023.0.2?arch=noarch&upstream=setup-2.13.7-3.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "setup-2.13.7-3.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.13.7-3.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::sqlite-libs",
+      "license": "Public Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "sqlite-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/sqlite-libs@3.40.0-1.amzn2023.0.9?arch=x86_64&upstream=sqlite-3.40.0-1.amzn2023.0.9.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "sqlite-3.40.0-1.amzn2023.0.9.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.40.0-1.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::system-release",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "system-release",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/system-release@2023.12.20261120-0.amzn2023?arch=noarch&upstream=system-release-2023.12.20261120-0.amzn2023.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "system-release-2023.12.20261120-0.amzn2023.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2023.12.20261120-0.amzn2023"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::tzdata",
+      "license": "LicenseRef-Fedora-Public-Domain AND (GPL-2.0-only WITH ClassPath-exception-2.0)",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "tzdata",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/tzdata@2026f-1.amzn2023.0.1?arch=noarch&upstream=tzdata-2026f-1.amzn2023.0.1.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "tzdata-2026f-1.amzn2023.0.1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2026f-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::xz-libs",
+      "license": "Public Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "xz-libs",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/xz-libs@5.2.5-9.amzn2023.0.2?arch=x86_64&upstream=xz-5.2.5-9.amzn2023.0.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "xz-5.2.5-9.amzn2023.0.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.2.5-9.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::yum",
+      "license": "GPLv2+",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "yum",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/yum@4.14.0-1.amzn2023.0.9?arch=noarch&upstream=dnf-4.14.0-1.amzn2023.0.9.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "dnf-4.14.0-1.amzn2023.0.9.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.14.0-1.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::zlib",
+      "license": "zlib and Boost",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "zlib",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/zlib@1.2.11-33.amzn2023.0.6?arch=x86_64&upstream=zlib-1.2.11-33.amzn2023.0.6.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "zlib-1.2.11-33.amzn2023.0.6.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.2.11-33.amzn2023.0.6"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::acl",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "acl",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/acl@2.4.0-1.amzn2023.0.1",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.4.0-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::attr",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "attr",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/attr@2.5.1-3.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.5.1-3.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::audit",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "audit",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/audit@3.1.5-1.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "3.1.5-1.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::bzip2",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "bzip2",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/bzip2@1.0.8-6.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.0.8-6.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::chkconfig",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "chkconfig",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/chkconfig@1.15-2.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.15-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::coreutils",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "coreutils",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/coreutils@8.32-30.amzn2023.0.5",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "8.32-30.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::curl",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "curl",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/curl@8.21.0-5.amzn2023.0.5",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "8.21.0-5.amzn2023.0.5"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::e2fsprogs",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "e2fsprogs",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/e2fsprogs@1.46.5-2.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.46.5-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::elfutils",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "elfutils",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/elfutils@0.188-3.amzn2023.0.4",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "0.188-3.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::file",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "file",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/file@5.39-7.amzn2023.0.4",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "5.39-7.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gcc14",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "gcc14",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/gcc14@14.2.1-7.amzn2023.0.3",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "14.2.1-7.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gdbm",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "gdbm",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/gdbm@1.19-2.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.19-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gnupg2",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "gnupg2",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/gnupg2@2.3.7-1.amzn2023.0.9",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.3.7-1.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gpg-pubkey",
+      "license": "pubkey",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gpg-pubkey",
+      "namespace": "amzn",
+      "paths": [
+        "var/lib/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/amzn/gpg-pubkey@d832c631-6515c85e",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "d832c631-6515c85e"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::keyutils",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "keyutils",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/keyutils@1.6.3-1.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.6.3-1.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::krb5",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "krb5",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/krb5@1.21.3-8.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.21.3-8.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libreport",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "libreport",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/libreport@2.15.2-2.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.15.2-2.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::lua",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "lua",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/lua@5.4.4-3.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "5.4.4-3.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::lz4",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "lz4",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/lz4@1.9.4-1.amzn2023.0.3",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.9.4-1.amzn2023.0.3"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ncurses",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "ncurses",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/ncurses@6.6-1.amzn2023.0.1",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "6.6-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::nghttp2",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "nghttp2",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/nghttp2@1.59.0-3.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.59.0-3.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::openssl",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "openssl",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/openssl@3.5.8-1.amzn2023.0.4",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "3.5.8-1.amzn2023.0.4"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::publicsuffix-list",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "publicsuffix-list",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/publicsuffix-list@20260116-1.amzn2023.0.1",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "20260116-1.amzn2023.0.1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python-pip",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "python-pip",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/python-pip@21.3.1-2.amzn2023.0.22",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "21.3.1-2.amzn2023.0.22"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python-setuptools",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "python-setuptools",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/python-setuptools@59.6.0-2.amzn2023.0.6",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "59.6.0-2.amzn2023.0.6"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::python3.9",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "python3.9",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/python3.9@3.9.25-1.amzn2023.0.11",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "3.9.25-1.amzn2023.0.11"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::sqlite",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "sqlite",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/sqlite@3.40.0-1.amzn2023.0.9",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "3.40.0-1.amzn2023.0.9"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::util-linux",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "util-linux",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/util-linux@2.37.4-1.amzn2023.0.7",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.37.4-1.amzn2023.0.7"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::xz",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "xz",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/xz@5.2.5-9.amzn2023.0.2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "5.2.5-9.amzn2023.0.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::zstd",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "zstd",
+      "namespace": "amzn",
+      "paths": [],
+      "purl": "pkg:rpm/amzn/zstd@1.5.5-1.amzn2023.0.1",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.5.5-1.amzn2023.0.1"
+    }
+  ],
+  "generated_utc": "2026-12-01T09:55:28+00:00",
+  "kind": "image",
+  "notes": [
+    "os-release: ID=amzn VERSION_ID=2023"
+  ],
+  "os": {
+    "id": "amzn",
+    "pretty_name": "Amazon Linux 2023.12.20261120",
+    "version_id": "2023"
+  },
+  "stage": "S3",
+  "stats": {
+    "by_eco": {
+      "pypi": 3,
+      "rpm": 135
+    },
+    "by_mechanism": {
+      "lang-pm": 3,
+      "os-pm": 106,
+      "source-package": 29
+    },
+    "by_tier": {
+      "primary": 108,
+      "secondary": 30
+    },
+    "total": 138
+  },
+  "subject": "sample-amazonlinux",
+  "target": "W-amazonlinux"
+}

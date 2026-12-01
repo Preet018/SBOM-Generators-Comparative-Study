@@ -1,0 +1,900 @@
+{
+  "by_sha1": {
+    "097406a297c852f4a41e688a176ec675f72e8329": {
+      "a": "jna-platform",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/net/java/dev/jna/jna-platform/5.12.1/jna-platform-5.12.1.jar.sha1",
+      "file": "jna-platform-5.12.1.jar",
+      "g": "net.java.dev.jna",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "5.12.1"
+    },
+    "2320b854dffe134687f7266bb22021b779e576d3": {
+      "a": "bcprov-jdk18on",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.85/bcprov-jdk18on-1.85.jar.sha1",
+      "file": "bcprov-jdk18on-1.85.jar",
+      "g": "org.bouncycastle",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "1.85"
+    },
+    "3395be35a5fd5533db1fe45aef965883904e226e": {
+      "a": "unboundid-ldapsdk",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/com/unboundid/unboundid-ldapsdk/7.0.3/unboundid-ldapsdk-7.0.3.jar.sha1",
+      "file": "unboundid-ldapsdk-7.0.3.jar",
+      "g": "com.unboundid",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "7.0.3"
+    },
+    "3461ea8e5fa3560a10532b40195e6a4593d746db": {
+      "a": "third-party-jackson-core",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/software/amazon/awssdk/third-party-jackson-core/2.31.78/third-party-jackson-core-2.31.78.jar.sha1",
+      "file": "third-party-jackson-core-2.31.78.jar",
+      "g": "software.amazon.awssdk",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "2.31.78"
+    },
+    "3864a1320d97d7b045f729a326e1e077661f31b7": {
+      "a": "reactive-streams",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar.sha1",
+      "file": "reactive-streams-1.0.4.jar",
+      "g": "org.reactivestreams",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "1.0.4"
+    },
+    "38cc5ce479603e36466feda2a9f1dfdb2210ef00": {
+      "a": "protobuf-java-util",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/com/google/protobuf/protobuf-java-util/3.25.5/protobuf-java-util-3.25.5.jar.sha1",
+      "file": "protobuf-java-util-3.25.5.jar",
+      "g": "com.google.protobuf",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "3.25.5"
+    },
+    "3c13fc5715231fadb16a9b74a44d9d59c460cfa8": {
+      "a": "opencensus-contrib-http-util",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/io/opencensus/opencensus-contrib-http-util/0.31.1/opencensus-contrib-http-util-0.31.1.jar.sha1",
+      "file": "opencensus-contrib-http-util-0.31.1.jar",
+      "g": "io.opencensus",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "0.31.1"
+    },
+    "4b4c09f49a6fa2fa122554453c2d71b5bf2077ef": {
+      "a": "reactor-core",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/io/projectreactor/reactor-core/3.7.19/reactor-core-3.7.19.jar.sha1",
+      "file": "reactor-core-3.7.19.jar",
+      "g": "io.projectreactor",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "3.7.19"
+    },
+    "5ae5c9ec39930ae9b5a61b32b93288818ec05ec1": {
+      "a": "protobuf-java",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/com/google/protobuf/protobuf-java/3.25.5/protobuf-java-3.25.5.jar.sha1",
+      "file": "protobuf-java-3.25.5.jar",
+      "g": "com.google.protobuf",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "3.25.5"
+    },
+    "66a60c7201c2b8b20ce495f0295b32bb0ccbbc57": {
+      "a": "opencensus-api",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/io/opencensus/opencensus-api/0.31.1/opencensus-api-0.31.1.jar.sha1",
+      "file": "opencensus-api-0.31.1.jar",
+      "g": "io.opencensus",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "0.31.1"
+    },
+    "73211657ca6ea0b6facc7a717be54b14a304ac93": {
+      "a": "reactive-streams-tck",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/org/reactivestreams/reactive-streams-tck/1.0.4/reactive-streams-tck-1.0.4.jar.sha1",
+      "file": "reactive-streams-tck-1.0.4.jar",
+      "g": "org.reactivestreams",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "1.0.4"
+    },
+    "8a9cfe2e67ef65b9c94906421b4f4bc6b550cb44": {
+      "a": "reactor-netty-http",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/io/projectreactor/netty/reactor-netty-http/1.2.18/reactor-netty-http-1.2.18.jar.sha1",
+      "file": "reactor-netty-http-1.2.18.jar",
+      "g": "io.projectreactor.netty",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "1.2.18"
+    },
+    "993ba74eafa574df15f4809f8082a12f67cad34b": {
+      "a": "h2",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/com/h2database/h2/2.5.252/h2-2.5.252.jar.sha1",
+      "file": "h2-2.5.252.jar",
+      "g": "com.h2database",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "2.5.252"
+    },
+    "a6e1bd21b412d6ffb3df23cd13d507bc2cc9e37d": {
+      "a": "postgresql",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/org/postgresql/postgresql/42.7.13/postgresql-42.7.13.jar.sha1",
+      "file": "postgresql-42.7.13.jar",
+      "g": "org.postgresql",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "42.7.13"
+    },
+    "ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236": {
+      "a": "asm",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar.sha1",
+      "file": "asm-9.10.1.jar",
+      "g": "org.ow2.asm",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "9.10.1"
+    },
+    "b1e93a735caea94f503e95e6fe79bf9cdc1e985d": {
+      "a": "jna",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/net/java/dev/jna/jna/5.12.1/jna-5.12.1.jar.sha1",
+      "file": "jna-5.12.1.jar",
+      "g": "net.java.dev.jna",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "5.12.1"
+    },
+    "b33d047adc6801a1cfc8ffe1634b23b306a670c1": {
+      "a": "bcpkix-jdk18on",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/org/bouncycastle/bcpkix-jdk18on/1.85/bcpkix-jdk18on-1.85.jar.sha1",
+      "file": "bcpkix-jdk18on-1.85.jar",
+      "g": "org.bouncycastle",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "1.85"
+    },
+    "c41082d6f61628919b675970563f5615e4427c9f": {
+      "a": "bcutil-jdk18on",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/org/bouncycastle/bcutil-jdk18on/1.85/bcutil-jdk18on-1.85.jar.sha1",
+      "file": "bcutil-jdk18on-1.85.jar",
+      "g": "org.bouncycastle",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "1.85"
+    },
+    "c4ee83d77005567852a72e08b945ebb023be1daa": {
+      "a": "opentelemetry-api",
+      "classifier": null,
+      "confirmed_by": "https://repo1.maven.org/maven2/io/opentelemetry/opentelemetry-api/1.62.0/opentelemetry-api-1.62.0.jar.sha1",
+      "file": "opentelemetry-api-1.62.0.jar",
+      "g": "io.opentelemetry",
+      "seen_in": "W-sonarqube",
+      "source": "pom.xml <dependency> inside the image",
+      "v": "1.62.0"
+    }
+  },
+  "unresolved": {
+    "W-sonarqube": [
+      {
+        "confirmed": [],
+        "path": "opt/java/openjdk/lib/jrt-fs.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "c3731659acbfa5d6f4e9c8c2e4e1219bb26facf8"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/bin/elasticsearch-sql-cli-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "b6071ac76afd57d907aee506a07ec97374034bca"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/cli-launcher/cli-launcher-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "68d5846d48521dc66dba149cac55121d824333e1"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "b4ddb7001b30ce2832231419983b5d87ade142d8"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-cli-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "9dee16d14f49ea065a1f27579a0a6006fa6d0558"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-core-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "3063dd1d2d6840ac219d8c4e6ade1b2766cba18c"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-entitlement-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "0667f4a39e9ae64c4bbc9d8f7c792dce348bde46"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-exponential-histogram-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "81f310e46930b2b9198a97c75348bd582ddc3eaf"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-geo-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "ab8adc81d8494e62e990387e05fcfa9fa796feb8"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-grok-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "2b6d7a5adbec544eae854dccadc7e204182b23a2"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-logging-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "c385e8ecbca18d774692162f3f6cad99fe473288"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-lz4-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "8df88770d8112662714a0f852b8b1e4452622cf3"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-native-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "53f67234a2808e197841b803851a61bc20f3edac"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-plugin-analysis-api-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "3089f2e3a9148a866e00a8209d962cf46428ba75"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-plugin-api-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "e82f32f15212217552288cb34fc2e12861f5a2e8"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-simdvec-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "8376791d85002ae1cf23bad6801c630fd56e3153"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-tdigest-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "58af5186f9634de0d9955efd02fd9368114ee755"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-user-agent-api-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "0e5b2e32df27a45fd44622aaf86bb8ca60235d8f"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/elasticsearch-x-content-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "2253db35493f150fa63ba4e482444e9151e04392"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/entitlement-agent/elasticsearch-entitlement-agent-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "4c100edd3044f10ad2d7f4a83948091a4b74557a"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/entitlement-bridge/elasticsearch-entitlement-bridge-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "15b8381805c9e57e9c93d76958e76b354446a40d"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/java-version-checker/java-version-checker-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "0b56afe594947569d1f5548b6a8b5145adc42753"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-analysis-common-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "61c4a7b27753662619e84261b42f404fda85886f"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-backward-codecs-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "9cb01ee8ba10cd935133a82bd72d16faf4f8dffe"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-core-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "7493bc763cd5e91f2a8f7722c2f90d8ce15c6319"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-facet-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "3783257107005397b48749b2de5cefc8bfc6e252"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-grouping-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "8d143b267e6575a08d5483a8b103384536fdd4c9"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-highlighter-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "a3cd37e7588506447382a9175da271fb37c55e67"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-join-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "56e08fe428fe88e51dd4c89ca62c6a72bf2f8f57"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-memory-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "6c6f1080466c5dff5b1d0eeeb3ead745591eb9d1"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-misc-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "e86d65b1a8b5bf8dc66f4e002fe75ddc886da62c"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-queries-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "43b2654a448504dc4ac382f6d9b6896e2e8b67b7"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-queryparser-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "6e3e758b60b1e2549a85139d9498b54565c38eeb"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-sandbox-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "15976efaae9213b1a61e3509da6f366e243b90c7"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/lucene-suggest-10.4.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "d86d535c415cf9c79016aaefa9957dab98766a68"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/ansi-console/elasticsearch-ansi-console-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "65a31aab60d02d77bf522be77470325bf5fff5a9"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/geoip-cli/elasticsearch-geoip-cli-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "5c3beb432200914786bb1c1967896259ef32ef7a"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/keystore-cli/keystore-cli-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "27f0ccbf0de23332a802f6896d539b0ab5431235"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/plugin-cli/asm-tree-9.10.1.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "e244332a17564c1d1572449399a842de35881be2"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/plugin-cli/elasticsearch-core-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "3063dd1d2d6840ac219d8c4e6ade1b2766cba18c"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/plugin-cli/elasticsearch-entitlement-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "0667f4a39e9ae64c4bbc9d8f7c792dce348bde46"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/plugin-cli/elasticsearch-plugin-api-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "e82f32f15212217552288cb34fc2e12861f5a2e8"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/plugin-cli/elasticsearch-plugin-cli-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "c1a8af964d20f3beb3a3643faa14bb96eac0e6f0"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/plugin-cli/elasticsearch-plugin-cli-bc-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "f7ab0550f64c2d2dad89abbbf745d392103189dc"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/plugin-cli/elasticsearch-plugin-scanner-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "7917f8488262b9694ade5a7b96456a794e35b01d"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/plugin-cli/elasticsearch-x-content-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "2253db35493f150fa63ba4e482444e9151e04392"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/security-cli/elasticsearch-security-cli-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "e89239400120efddd0f64c58c0598dadc510eeca"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/server-cli/elasticsearch-server-launcher-common-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "6cc99f1daa48136f99c3881b6424d707b2d038a1"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/server-cli/server-cli-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "5aa21d9c7dcaa355767ef3c1da656da05e58e983"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/server-launcher/elasticsearch-server-launcher-common-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "6cc99f1daa48136f99c3881b6424d707b2d038a1"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/server-launcher/server-launcher-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "583cbde35f46a433ac41a367ac16adb506efbfb0"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/lib/tools/windows-service-cli/windows-service-cli-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "5ead692766d6fc8d2ade41b1139e7fb5d8e7668c"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/aggregations/aggregations-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "643fe76f188202528cae6f80b5027af491e35e47"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/analysis-common/analysis-common-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "716ebc1b15ad44b20075a2f8fd416cc4ebad0b24"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/apm-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "903088fb27b3949e9076415dc9246601765c7ff0"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-api-incubator-1.60.1-alpha.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "381dd18d40d71b6d00043d8c0d9c865cfacbb0f4"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-common-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "e6468bd64a94429b68761f7c13e143c3fdfaafc7"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-context-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "365cee4d1f365e4d4a05654742b50aa436c2dd8e"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-exporter-common-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "2dafa6ae65cbf1aa321cd644d200f3ff8465284d"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-exporter-otlp-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "8e4cb9199ac868332a1213ca27408a18905ba369"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-exporter-otlp-common-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "6f269df0e3f065fbd2e590458e7b2107cde2a106"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-exporter-sender-jdk-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "71ebff2dd3bc4f39fa816b22f89b91dcdff69b28"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-instrumentation-api-2.26.1.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "623490ce8c8637bbae2d135a27c204dec009d9ce"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-instrumentation-api-incubator-2.26.1-alpha.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "82e7805931254e04ca220f8f856c608ee187a779"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-runtime-telemetry-2.26.1-alpha.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "ccf76eb9d2676568d793ab008a9e6348f321a2c3"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-sdk-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "06fa52c4641322b14b8bd515eb048bb9b1365d0c"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-sdk-common-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "b6742282daab8e13598b78a83ddfa54f10b5752b"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-sdk-extension-autoconfigure-spi-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "99bbc1bf4cae62c793e6eaa3f41436e29710b876"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-sdk-logs-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "f242422084100da0bd3a5f6f2bcf364aaf4d2c53"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-sdk-metrics-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "5838371075930a4a15f7f61240b4b64cb3e924d8"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-sdk-trace-1.62.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "7a337d2f887b151d27e734d1c221eb51b1c5b734"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/apm/opentelemetry-semconv-1.40.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "fca8594d7edb9ac5f7f9baa8d68f135354a7a243"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/counted-keyword/x-pack-counted-keyword-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "f4cb1e5d0493b32ccd8a78c371b3a87322609fbe"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/dot-prefix-validation/dot-prefix-validation-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "d5ce0e4e9ef17a7cb54ef092e8abd980654b4f10"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/health-shards-availability/health-shards-availability-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "4473228722b017b91530b0d7d8c559db1deb17ca"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/ingest-common/elasticsearch-dissect-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "1a87c900731f8c25ff1fe94a2e0dfe17653e1dc8"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/ingest-common/elasticsearch-web-utils-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "9e55048b55169addf13559e4c59e6a475d120317"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/ingest-common/ingest-common-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "66a7d4213e317fcfa63b34e3b03afd0cc29cf866"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/lang-painless/asm-analysis-9.10.1.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/lang-painless/asm-commons-9.10.1.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "4229e4c55fd8e01c23f9fe9884075cc628aacc50"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/lang-painless/asm-tree-9.10.1.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "e244332a17564c1d1572449399a842de35881be2"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/lang-painless/asm-util-9.10.1.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/lang-painless/lang-painless-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "71ac115741b0a0a6e1e52cae1a0db1f7f692889f"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/lang-painless/spi/elasticsearch-scripting-painless-spi-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "87dcc16a4fee040b9dc5ae826aa14e0d42721faa"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/old-lucene-versions/x-pack-old-lucene-versions-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "3547245be92d4a6c11042ca3024a7c743f34afd2"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/parent-join/parent-join-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "515bb65e3777b06176fa0dbb0fa6878eca075702"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/rank-vectors/rank-vectors-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "a9ef83e2a228f63a28bca7f475f31a3fc3d427d5"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/reindex/elasticsearch-rest-client-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "ce988c2a5493be7915f740039e95adcb63576040"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/reindex/elasticsearch-ssl-config-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "c7d2965a2416fa9b8d3c89a2ab2cb214717c2de9"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/reindex/reindex-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "a47618f9a79bad980c23925c7dd5b88eb831e3c7"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/rest-root/rest-root-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "9e3c1c3bb1deb051c89d7d62801eda9187b3a8f5"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/transport-netty4/elasticsearch-ssl-config-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "c7d2965a2416fa9b8d3c89a2ab2cb214717c2de9"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/transport-netty4/transport-netty4-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "138db52d005341d8fd68206bb49fdc40111f6bd5"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/user-agent/user-agent-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "b53533f0d1a1a8d55271d9d14545000571170698"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-core/elasticsearch-ssl-config-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "c7d2965a2416fa9b8d3c89a2ab2cb214717c2de9"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-core/x-pack-core-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "42d6a0c3a0419b20a191713157188dd6c73dabb1"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-core/x-pack-template-resources-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "3b69789bad0a13c6c900a6bff0bb65390838e8c1"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-esql-core/x-pack-esql-core-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "18c47c29fc9cd805248736f7076b7fc1b5d0c2b5"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-esql-core/x-pack-mapper-version-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "73d8c3df69f848a49d7532f5341da1ed0ffba167"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-geoip-enterprise-downloader/x-pack-geoip-enterprise-downloader-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "34990bdabd2ce360518ba3bb8d3da61114741149"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-inference/grpc-context-1.49.2.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "2e29b2b08c795dc7ef0e978925f582331b75aa15"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-inference/reactor-netty-core-1.2.18.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "a708b3f017a3a385a52f44b37500b520d8a19aa7"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-inference/x-pack-inference-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "f007b6e84d413c8eaff420b55962bb19f5495afb"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-migrate/x-pack-migrate-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "a6efdf22d3d4f6494ebb946183fdb25484909191"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-redact/x-pack-redact-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "46ac3f0b25fd84143c4abe78e90a581fc0c52a99"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-security/jcip-annotations-1.0.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "afba4942caaeaf46aab0b976afd57cc7c181467e"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-security/transport-netty4-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "138db52d005341d8fd68206bb49fdc40111f6bd5"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/elasticsearch/modules/x-pack-security/x-pack-security-9.4.7.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "815ab982dfdf4f8415350f30950ef7d280e2c013"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/lib/extensions/sonar-go-plugin-1.48.0.9254.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "211d6ce91bffed9a5325955d408ea7736083876d"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/lib/extensions/sonar-iac-plugin-2.26.0.24580.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "97aeccf5d37308b4aee59826655da2edcfee7a6e"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/lib/extensions/sonar-jacoco-plugin-1.7.0.5925.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "81c2626e6fe351b297589a9057e6c6a407981f3d"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/lib/extensions/sonar-kotlin-plugin-3.13.0.11095.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "66b745309b2bfb7d5ddf49e625e4e588e07a50c2"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/lib/extensions/sonar-php-plugin-4.2.0.27261.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "b85143f36a0780f9a930df93e647d10e81c69a09"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/lib/extensions/sonar-text-plugin-2.53.0.13730.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "9e37889db461715918ba10f421fc1ddd1e8045b2"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/lib/scanner/sonar-scanner-engine-community-13.16.0.6705.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "721b53183c1a2e05a97d30cff8d9652b69ba0ef2"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/lib/sonar-application-26.11.0.134175.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "ba1b5c759ae0ef18e04a711c68cbb37276229b1a"
+      },
+      {
+        "confirmed": [],
+        "path": "opt/sonarqube/lib/sonar-shutdowner-26.11.0.134175.jar",
+        "reason": "no candidate confirmed",
+        "sha1": "1c3f2f51c9a6c879710449c3547f2354c5f2531f"
+      }
+    ]
+  }
+}

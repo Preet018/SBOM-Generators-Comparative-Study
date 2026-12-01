@@ -43,7 +43,8 @@ def micro(g: pd.DataFrame) -> pd.Series:
 def cohort(tid: str) -> str:
     """Where a target comes from: our three projects, the OS baselines, the public Gradle subject, or the
     pre-screened popular public images (external validity)."""
-    return {"O": "os-baselines", "G": "gradle-subject", "X": "public-images"}.get(tid.split("-")[0], "own-projects")
+    return {"O": "os-baselines", "G": "gradle-subject", "X": "public-images",
+            "W": "sampled-images"}.get(tid.split("-")[0], "own-projects")
 
 
 def cohorts(m: pd.DataFrame) -> pd.DataFrame:
@@ -347,6 +348,8 @@ def best_vs_default(m_all: pd.DataFrame, ms_all: pd.DataFrame, gts: dict, target
 
 def determinism(inv: dict):
     d = pd.DataFrame(inv["determinism"])
+    if d.empty:          # no repeated runs (the image sample runs each tool once; determinism is shown on the corpus)
+        return d
     d.groupby(["config", "tool"]).agg(pairs=("target", "size"), identical=("identical", "sum")).to_csv(T / "determinism.csv")
     return d
 
@@ -372,9 +375,12 @@ def main() -> int:
     rq2(m)
     img_t = {k: v for k, v in targets.items() if v["stage"] in IMAGE_STAGES}
     src_t = {k: v for k, v in targets.items() if v["stage"] not in IMAGE_STAGES}
-    src = rq3(ms[ms.target.isin(src_t)], {k: gts[k] for k in src_t}, src_t, "_source_artifact")
     mech = rq3(ms[ms.target.isin(img_t)], {k: gts[k] for k in img_t}, img_t, "_images")
-    for label, df in (("images S3+P", mech), ("source/artifact S1+S2", src)):
+    parts = [("images S3+P", mech)]
+    if src_t:   # the image sample (P16_STUDY=sample) has no source trees or artifacts
+        src = rq3(ms[ms.target.isin(src_t)], {k: gts[k] for k in src_t}, src_t, "_source_artifact")
+        parts.append(("source/artifact S1+S2", src))
+    for label, df in parts:
         log(f"== RQ3 recall by mechanism ({label}) ==\n" + df.pivot_table(index="mechanism", columns="tool",
             values="recall_strict").reindex(columns=TOOLS).join(df.groupby("mechanism").gt_components.first())
             .round(2).to_string())

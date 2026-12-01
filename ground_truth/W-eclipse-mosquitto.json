@@ -1,0 +1,1109 @@
+{
+  "components": [
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::alpine-baselayout",
+      "license": "GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "alpine-baselayout",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/alpine-baselayout@3.7.2-r1?arch=x86_64&upstream=alpine-baselayout",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "alpine-baselayout"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.7.2-r1"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::alpine-baselayout-data",
+      "license": "GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "alpine-baselayout-data",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/alpine-baselayout-data@3.7.2-r1?arch=x86_64&upstream=alpine-baselayout",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "alpine-baselayout"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.7.2-r1"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::alpine-keys",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "alpine-keys",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/alpine-keys@2.6-r0?arch=x86_64&upstream=alpine-keys",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "alpine-keys"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.6-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::alpine-release",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "alpine-release",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/alpine-release@3.24.4-r0?arch=x86_64&upstream=alpine-base",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "alpine-base"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.24.4-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::apk-tools",
+      "license": "GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "apk-tools",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/apk-tools@3.0.9-r0?arch=x86_64&upstream=apk-tools",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "apk-tools"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.0.9-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::argon2-libs",
+      "license": "Apache-2.0 OR CC0-1.0",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "argon2-libs",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/argon2-libs@20190702-r5?arch=x86_64&upstream=argon2",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "argon2"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "20190702-r5"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::brotli-libs",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "brotli-libs",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/brotli-libs@1.2.1-r0?arch=x86_64&upstream=brotli",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "brotli"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.2.1-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::busybox",
+      "license": "GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "busybox",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&upstream=busybox",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "busybox"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.37.0-r31"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::busybox-binsh",
+      "license": "GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "busybox-binsh",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&upstream=busybox",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "busybox"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.37.0-r31"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::ca-certificates",
+      "license": "MPL-2.0 AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ca-certificates",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/ca-certificates@20261020-r0?arch=x86_64&upstream=ca-certificates",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "ca-certificates"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "20261020-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::ca-certificates-bundle",
+      "license": "MPL-2.0 AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ca-certificates-bundle",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/ca-certificates-bundle@20261020-r0?arch=x86_64&upstream=ca-certificates",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "ca-certificates"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "20261020-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::cjson",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "cjson",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/cjson@1.7.19-r1?arch=x86_64&upstream=cjson",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "cjson"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.7.19-r1"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::gmp",
+      "license": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gmp",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/gmp@6.3.0-r4?arch=x86_64&upstream=gmp",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gmp"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.3.0-r4"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::gnutls",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gnutls",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/gnutls@3.8.13-r0?arch=x86_64&upstream=gnutls",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gnutls"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.8.13-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::libapk",
+      "license": "GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libapk",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/libapk@3.0.9-r0?arch=x86_64&upstream=apk-tools",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "apk-tools"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.0.9-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::libcrypto3",
+      "license": "Apache-2.0",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcrypto3",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&upstream=openssl",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "openssl"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.5.9-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::libedit",
+      "license": "BSD-3-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libedit",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/libedit@20260508.3.1-r1?arch=x86_64&upstream=libedit",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libedit"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "20260508.3.1-r1"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::libffi",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libffi",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/libffi@3.5.2-r1?arch=x86_64&upstream=libffi",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libffi"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.5.2-r1"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::libidn2",
+      "license": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libidn2",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/libidn2@2.3.8-r0?arch=x86_64&upstream=libidn2",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libidn2"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.3.8-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::libmicrohttpd",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libmicrohttpd",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/libmicrohttpd@1.0.5-r0?arch=x86_64&upstream=libmicrohttpd",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libmicrohttpd"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.0.5-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::libncursesw",
+      "license": "X11",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libncursesw",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/libncursesw@6.6_p20260516-r0?arch=x86_64&upstream=ncurses",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "ncurses"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.6_p20260516-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::libssl3",
+      "license": "Apache-2.0",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libssl3",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&upstream=openssl",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "openssl"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.5.9-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::libtasn1",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libtasn1",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/libtasn1@4.21.0-r0?arch=x86_64&upstream=libtasn1",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libtasn1"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.21.0-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::libunistring",
+      "license": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libunistring",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/libunistring@1.4.2-r0?arch=x86_64&upstream=libunistring",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libunistring"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.4.2-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::musl",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "musl",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&upstream=musl",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "musl"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.2.6-r3"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::musl-utils",
+      "license": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "musl-utils",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/musl-utils@1.2.6-r3?arch=x86_64&upstream=musl",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "musl"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.2.6-r3"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::ncurses-terminfo-base",
+      "license": "X11",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ncurses-terminfo-base",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/ncurses-terminfo-base@6.6_p20260516-r0?arch=x86_64&upstream=ncurses",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "ncurses"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.6_p20260516-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::nettle",
+      "license": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "nettle",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/nettle@3.10.2-r0?arch=x86_64&upstream=nettle",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "nettle"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.10.2-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::p11-kit",
+      "license": "BSD-3-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "p11-kit",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/p11-kit@0.26.2-r0?arch=x86_64&upstream=p11-kit",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "p11-kit"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.26.2-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::scanelf",
+      "license": "GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "scanelf",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/scanelf@1.3.9-r1?arch=x86_64&upstream=pax-utils",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "pax-utils"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.3.9-r1"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::sqlite-libs",
+      "license": "blessing",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "sqlite-libs",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/sqlite-libs@3.53.4-r0?arch=x86_64&upstream=sqlite",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "sqlite"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.53.4-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::ssl_client",
+      "license": "GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ssl_client",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&upstream=busybox",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "busybox"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.37.0-r31"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::tzdata",
+      "license": "Public-Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "tzdata",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/tzdata@2026f-r0?arch=x86_64&upstream=tzdata",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "tzdata"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2026f-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::zlib",
+      "license": "Zlib",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "zlib",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/zlib@1.4-r0?arch=x86_64&upstream=zlib",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "zlib"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.4-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "apk-installed",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::zstd-libs",
+      "license": "BSD-3-Clause OR GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "zstd-libs",
+      "namespace": "alpine",
+      "paths": [
+        "lib/apk/db/installed"
+      ],
+      "purl": "pkg:apk/alpine/zstd-libs@1.5.7-r2?arch=x86_64&upstream=zstd",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "zstd"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.5.7-r2"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::alpine-base",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "alpine-base",
+      "namespace": "alpine",
+      "paths": [],
+      "purl": "pkg:apk/alpine/alpine-base@3.24.4-r0",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "3.24.4-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::argon2",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "argon2",
+      "namespace": "alpine",
+      "paths": [],
+      "purl": "pkg:apk/alpine/argon2@20190702-r5",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "20190702-r5"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::brotli",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "brotli",
+      "namespace": "alpine",
+      "paths": [],
+      "purl": "pkg:apk/alpine/brotli@1.2.1-r0",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.2.1-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::ncurses",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "ncurses",
+      "namespace": "alpine",
+      "paths": [],
+      "purl": "pkg:apk/alpine/ncurses@6.6_p20260516-r0",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "6.6_p20260516-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::openssl",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "openssl",
+      "namespace": "alpine",
+      "paths": [],
+      "purl": "pkg:apk/alpine/openssl@3.5.9-r0",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "3.5.9-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::pax-utils",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "pax-utils",
+      "namespace": "alpine",
+      "paths": [],
+      "purl": "pkg:apk/alpine/pax-utils@1.3.9-r1",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.3.9-r1"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::sqlite",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "sqlite",
+      "namespace": "alpine",
+      "paths": [],
+      "purl": "pkg:apk/alpine/sqlite@3.53.4-r0",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "3.53.4-r0"
+    },
+    {
+      "alt_names": [],
+      "eco": "apk",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "apk::zstd",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "zstd",
+      "namespace": "alpine",
+      "paths": [],
+      "purl": "pkg:apk/alpine/zstd@1.5.7-r2",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.5.7-r2"
+    }
+  ],
+  "generated_utc": "2026-12-01T09:55:17+00:00",
+  "kind": "image",
+  "notes": [
+    "os-release: ID=alpine VERSION_ID=3.24.4"
+  ],
+  "os": {
+    "id": "alpine",
+    "pretty_name": "Alpine Linux v3.24",
+    "version_id": "3.24.4"
+  },
+  "stage": "S3",
+  "stats": {
+    "by_eco": {
+      "apk": 43
+    },
+    "by_mechanism": {
+      "os-pm": 35,
+      "source-package": 8
+    },
+    "by_tier": {
+      "primary": 35,
+      "secondary": 8
+    },
+    "total": 43
+  },
+  "subject": "sample-eclipse-mosquitto",
+  "target": "W-eclipse-mosquitto"
+}

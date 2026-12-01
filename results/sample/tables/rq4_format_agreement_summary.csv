@@ -1,0 +1,4 @@
+tool,pairs,identical_ids,mean_jaccard,targets_with_extra_purlless,spec
+syft,20,1.0,1.0,0,SPDX-2.3
+trivy,19,1.0,1.0,0,SPDX-2.3
+cdxgen,20,0.25,0.9882926859900554,18,SPDX-3.0.1

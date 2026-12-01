@@ -1,0 +1,942 @@
+{
+  "checks": [
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (122 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-kong"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (255 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-wordpress"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (283 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-nextcloud"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (124 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-influxdb"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (82 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-memcached"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (78 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-redis"
+    },
+    {
+      "check": "apk packages (apk info -v): GT == oracle (53 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (145 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-sonarqube"
+    },
+    {
+      "check": "apk packages (apk info -v): GT == oracle (35 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-eclipse-mosquitto"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (207 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (455 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-ruby"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (92 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-rabbitmq"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (150 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-telegraf"
+    },
+    {
+      "check": "apk packages (apk info -v): GT == oracle (18 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-traefik"
+    },
+    {
+      "check": "rpm packages (rpm -qa): GT == oracle (106 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-amazonlinux"
+    },
+    {
+      "check": "rpm packages (rpm -qa): GT == oracle (149 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-fedora"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (85 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-spiped"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (112 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-httpd"
+    },
+    {
+      "check": "deb packages (dpkg-query): GT == oracle (83 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-haproxy"
+    },
+    {
+      "check": "pip-installed Python packages (pip list): GT == oracle (31 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "P-S3-pred"
+    },
+    {
+      "check": "pip-installed Python packages (pip list): GT == oracle (29 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "P-S3-drift"
+    },
+    {
+      "check": "pip-installed Python packages (pip list): GT == oracle (39 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "P-S3-front"
+    },
+    {
+      "check": "pip-installed Python packages (pip list): GT == oracle (21 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "P-S3-ml"
+    },
+    {
+      "check": "pip-installed Python packages (pip list): GT == oracle (31 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "P-P"
+    },
+    {
+      "check": "app node_modules (npm query '*'): GT == oracle (59 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "N-S3-node"
+    },
+    {
+      "check": "npm's own dependency tree is inside GT runtime-bundled",
+      "detail": "missing=[]",
+      "ok": true,
+      "target": "N-S3-node"
+    },
+    {
+      "check": "Python dists in /usr/lib/python3/dist-packages (image's python3): GT == oracle (1 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-nextcloud"
+    },
+    {
+      "check": "Python dists in /usr/lib/python3/dist-packages (image's python3): GT == oracle (1 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Python dists in /usr/lib/python3/dist-packages (image's python3): GT == oracle (2 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-ruby"
+    },
+    {
+      "check": "Python dists in /usr/lib64/python3.9/site-packages (image's python3): GT == oracle (3 items)",
+      "detail": "oracle-only=[] gt-only=[]",
+      "ok": true,
+      "target": "W-amazonlinux"
+    },
+    {
+      "check": "every resolved pom-less JAR identity is repository-confirmed (19)",
+      "detail": "",
+      "ok": true,
+      "target": "X-*"
+    },
+    {
+      "check": "WAR WEB-INF/lib == mvn dependency:list of jenkins-war minus banned commons-logging (78)",
+      "detail": "war-only=[] mvn-only=[]",
+      "ok": true,
+      "target": "X-jenkins"
+    },
+    {
+      "check": "every primary Maven record has a groupId",
+      "detail": "[]",
+      "ok": true,
+      "target": "X-jenkins"
+    },
+    {
+      "check": "identity-unresolved JARs are only the documented ones (1)",
+      "detail": "['jenkins-plugin-manager']",
+      "ok": true,
+      "target": "X-jenkins"
+    },
+    {
+      "check": "every primary Maven record has a groupId",
+      "detail": "[]",
+      "ok": true,
+      "target": "X-keycloak"
+    },
+    {
+      "check": "identity-unresolved JARs are only the documented ones (3)",
+      "detail": "['generated-bytecode', 'quarkus-run', 'transformed-bytecode']",
+      "ok": true,
+      "target": "X-keycloak"
+    },
+    {
+      "check": "Go deps of usr/local/bin/yq == go version -m (21 deps, go1.22.5)",
+      "detail": "ours-only=[] official-only=[] go=go1.22.5/go1.22.5",
+      "ok": true,
+      "target": "P-P"
+    },
+    {
+      "check": "Go deps of usr/local/bin/gosu == go version -m (2 deps, go1.24.6)",
+      "detail": "ours-only=[] official-only=[] go=go1.24.6/go1.24.6",
+      "ok": true,
+      "target": "M-S3"
+    },
+    {
+      "check": "Go deps of usr/bin/mongodump == go version -m (27 deps, go1.25.9)",
+      "detail": "ours-only=[] official-only=[] go=go1.25.9/go1.25.9",
+      "ok": true,
+      "target": "M-S3"
+    },
+    {
+      "check": "Go deps of usr/bin/pebble == go version -m (9 deps, go1.27.3)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.3/go1.27.3",
+      "ok": true,
+      "target": "J-S3-ubuntu"
+    },
+    {
+      "check": "Go deps of usr/local/bin/dasel == go version -m (33 deps, go1.25.8)",
+      "detail": "ours-only=[] official-only=[] go=go1.25.8/go1.25.8",
+      "ok": true,
+      "target": "W-influxdb"
+    },
+    {
+      "check": "Go deps of usr/local/bin/influx == go version -m (37 deps, go1.27.3)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.3/go1.27.3",
+      "ok": true,
+      "target": "W-influxdb"
+    },
+    {
+      "check": "Go deps of usr/local/bin/influxd == go version -m (215 deps, go1.26.11)",
+      "detail": "ours-only=[] official-only=[] go=go1.26.11/go1.26.11",
+      "ok": true,
+      "target": "W-influxdb"
+    },
+    {
+      "check": "Go deps of usr/local/bin/containerd-shim-runc-v2 == go version -m (30 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "Go deps of usr/local/bin/ctr == go version -m (67 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "Go deps of usr/local/bin/docker == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "Go deps of usr/local/bin/docker-proxy == go version -m (5 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "Go deps of usr/local/bin/dockerd == go version -m (278 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "Go deps of usr/local/bin/runc == go version -m (23 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "Go deps of usr/local/libexec/docker/cli-plugins/docker-buildx == go version -m (209 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "Go deps of usr/local/libexec/docker/cli-plugins/docker-compose == go version -m (111 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "Go deps of usr/local/go/bin/go == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Go deps of usr/local/go/bin/gofmt == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Go deps of usr/local/go/pkg/tool/linux_amd64/asm == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Go deps of usr/local/go/pkg/tool/linux_amd64/cgo == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Go deps of usr/local/go/pkg/tool/linux_amd64/compile == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Go deps of usr/local/go/pkg/tool/linux_amd64/cover == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Go deps of usr/local/go/pkg/tool/linux_amd64/fix == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Go deps of usr/local/go/pkg/tool/linux_amd64/link == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Go deps of usr/local/go/pkg/tool/linux_amd64/preprofile == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Go deps of usr/local/go/pkg/tool/linux_amd64/vet == go version -m (0 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "Go deps of usr/bin/pebble == go version -m (9 deps, go1.27.3)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.3/go1.27.3",
+      "ok": true,
+      "target": "W-rabbitmq"
+    },
+    {
+      "check": "Go deps of usr/sbin/gosu == go version -m (0 deps, go1.25.0)",
+      "detail": "ours-only=[] official-only=[] go=go1.25.0/go1.25.0",
+      "ok": true,
+      "target": "W-rabbitmq"
+    },
+    {
+      "check": "Go deps of usr/bin/telegraf == go version -m (548 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-telegraf"
+    },
+    {
+      "check": "Go deps of usr/local/bin/traefik == go version -m (366 deps, go1.27.4)",
+      "detail": "ours-only=[] official-only=[] go=go1.27.4/go1.27.4",
+      "ok": true,
+      "target": "W-traefik"
+    },
+    {
+      "check": "ELF DT_NEEDED parser == readelf ['libc.so.6']",
+      "detail": "ours=['libc.so.6']",
+      "ok": true,
+      "target": "C-S3-debian"
+    },
+    {
+      "check": "pebble not owned by any dpkg package (dpkg -S) and GT says manual-download",
+      "detail": "dpkg-query: no path found matching pattern /usr/bin/pebble\n-rwxr-xr-x 1 root root 10584224 Oct 21 13:46 /usr/bin/pebble",
+      "ok": true,
+      "target": "J-S3-ubuntu"
+    },
+    {
+      "check": "nested JARs == Maven runtime - 13 documented exclusions + jarmode-tools",
+      "detail": "missing=[] extra=[]",
+      "ok": true,
+      "target": "J-S2"
+    },
+    {
+      "check": "nested JARs == Maven runtime - 13 documented exclusions + jarmode-tools",
+      "detail": "missing=[] extra=[]",
+      "ok": true,
+      "target": "J-S3-ubuntu"
+    },
+    {
+      "check": "nested JARs == Maven runtime - 13 documented exclusions + jarmode-tools",
+      "detail": "missing=[] extra=[]",
+      "ok": true,
+      "target": "J-S3-alpine"
+    },
+    {
+      "check": "nested JARs == Maven runtime - 13 documented exclusions + jarmode-tools",
+      "detail": "missing=[] extra=[]",
+      "ok": true,
+      "target": "J-S3-distroless"
+    },
+    {
+      "check": "nested JARs == Maven runtime - 13 documented exclusions + jarmode-tools",
+      "detail": "missing=[] extra=[]",
+      "ok": true,
+      "target": "J-P"
+    },
+    {
+      "check": "Gradle: nested JARs == productionRuntimeClasspath - starters + jarmode-tools",
+      "detail": "missing=[] extra=[]",
+      "ok": true,
+      "target": "G-S2"
+    },
+    {
+      "check": "Gradle: app identity from MANIFEST + build.gradle",
+      "detail": "[{'alt_names': [], 'eco': 'maven', 'evidence': 'MANIFEST Implementation-Title/-Version + groupId from build.gradle', 'hashes': {'sha1': '8e9fadb25bbdd85e4c55fa6dcae52973dbb16e31', 'sha256': '5176b91010124c19aa0ca296fdb2f75f06ee03d26a4a3f2c44bb89988d1be944'}, 'instances': 1, 'key': 'maven:org.springframework.samples:spring-petclinic', 'license': None, 'mechanism': 'self', 'mechanisms': ['self'], 'name': 'spring-petclinic', 'namespace': 'org.springframework.samples', 'paths': ['app.jar'], 'purl': 'pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT', 'qualifiers': {}, 'scope': None, 'tier': 'secondary', 'version': '4.0.0-SNAPSHOT'}]",
+      "ok": true,
+      "target": "G-S2"
+    },
+    {
+      "check": "Gradle: nested JARs == productionRuntimeClasspath - starters + jarmode-tools",
+      "detail": "missing=[] extra=[]",
+      "ok": true,
+      "target": "G-S3-ubuntu"
+    },
+    {
+      "check": "Gradle: app identity from MANIFEST + build.gradle",
+      "detail": "[{'alt_names': [], 'eco': 'maven', 'evidence': 'MANIFEST Implementation-Title/-Version + groupId from build.gradle', 'hashes': {'sha1': '8e9fadb25bbdd85e4c55fa6dcae52973dbb16e31', 'sha256': '5176b91010124c19aa0ca296fdb2f75f06ee03d26a4a3f2c44bb89988d1be944'}, 'instances': 1, 'key': 'maven:org.springframework.samples:spring-petclinic', 'license': None, 'mechanism': 'self', 'mechanisms': ['self'], 'name': 'spring-petclinic', 'namespace': 'org.springframework.samples', 'paths': ['app/app.jar'], 'purl': 'pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT', 'qualifiers': {}, 'scope': None, 'tier': 'secondary', 'version': '4.0.0-SNAPSHOT'}]",
+      "ok": true,
+      "target": "G-S3-ubuntu"
+    },
+    {
+      "check": "Gradle: nested JARs == productionRuntimeClasspath - starters + jarmode-tools",
+      "detail": "missing=[] extra=[]",
+      "ok": true,
+      "target": "G-S3-alpine"
+    },
+    {
+      "check": "Gradle: app identity from MANIFEST + build.gradle",
+      "detail": "[{'alt_names': [], 'eco': 'maven', 'evidence': 'MANIFEST Implementation-Title/-Version + groupId from build.gradle', 'hashes': {'sha1': '8e9fadb25bbdd85e4c55fa6dcae52973dbb16e31', 'sha256': '5176b91010124c19aa0ca296fdb2f75f06ee03d26a4a3f2c44bb89988d1be944'}, 'instances': 1, 'key': 'maven:org.springframework.samples:spring-petclinic', 'license': None, 'mechanism': 'self', 'mechanisms': ['self'], 'name': 'spring-petclinic', 'namespace': 'org.springframework.samples', 'paths': ['app/app.jar'], 'purl': 'pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT', 'qualifiers': {}, 'scope': None, 'tier': 'secondary', 'version': '4.0.0-SNAPSHOT'}]",
+      "ok": true,
+      "target": "G-S3-alpine"
+    },
+    {
+      "check": "Gradle: nested JARs == productionRuntimeClasspath - starters + jarmode-tools",
+      "detail": "missing=[] extra=[]",
+      "ok": true,
+      "target": "G-S3-distroless"
+    },
+    {
+      "check": "Gradle: app identity from MANIFEST + build.gradle",
+      "detail": "[{'alt_names': [], 'eco': 'maven', 'evidence': 'MANIFEST Implementation-Title/-Version + groupId from build.gradle', 'hashes': {'sha1': '8e9fadb25bbdd85e4c55fa6dcae52973dbb16e31', 'sha256': '5176b91010124c19aa0ca296fdb2f75f06ee03d26a4a3f2c44bb89988d1be944'}, 'instances': 1, 'key': 'maven:org.springframework.samples:spring-petclinic', 'license': None, 'mechanism': 'self', 'mechanisms': ['self'], 'name': 'spring-petclinic', 'namespace': 'org.springframework.samples', 'paths': ['app/app.jar'], 'purl': 'pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT', 'qualifiers': {}, 'scope': None, 'tier': 'secondary', 'version': '4.0.0-SNAPSHOT'}]",
+      "ok": true,
+      "target": "G-S3-distroless"
+    },
+    {
+      "check": "Gradle source: devtools labelled dev scope, not runtime",
+      "detail": "['spring-boot-devtools']",
+      "ok": true,
+      "target": "G-S1"
+    },
+    {
+      "check": "Gradle source: runtime scope == productionRuntimeClasspath",
+      "detail": "",
+      "ok": true,
+      "target": "G-S1"
+    },
+    {
+      "check": "exploded lib/ == same set as the fat JAR",
+      "detail": "missing=[] extra=[]",
+      "ok": true,
+      "target": "J-S3-layered"
+    },
+    {
+      "check": "every application JAR has a groupId",
+      "detail": "[]",
+      "ok": true,
+      "target": "J-S2"
+    },
+    {
+      "check": "every application JAR has a groupId",
+      "detail": "[]",
+      "ok": true,
+      "target": "J-S3-ubuntu"
+    },
+    {
+      "check": "every application JAR has a groupId",
+      "detail": "[]",
+      "ok": true,
+      "target": "J-S3-layered"
+    },
+    {
+      "check": "every application JAR has a groupId",
+      "detail": "[]",
+      "ok": true,
+      "target": "G-S2"
+    },
+    {
+      "check": "every application JAR has a groupId",
+      "detail": "[]",
+      "ok": true,
+      "target": "G-S3-ubuntu"
+    },
+    {
+      "check": "every application JAR has a groupId",
+      "detail": "[]",
+      "ok": true,
+      "target": "G-S3-alpine"
+    },
+    {
+      "check": "every application JAR has a groupId",
+      "detail": "[]",
+      "ok": true,
+      "target": "G-S3-distroless"
+    },
+    {
+      "check": "source GT (requirements closure + Dockerfile installs) installed by the 4 images",
+      "detail": "not installed anywhere=[]",
+      "ok": true,
+      "target": "P-S1"
+    },
+    {
+      "check": "6 bundled packages, none of them dev-only",
+      "detail": "[]",
+      "ok": true,
+      "target": "N-S2"
+    },
+    {
+      "check": "6 bundled packages, none of them dev-only",
+      "detail": "[]",
+      "ok": true,
+      "target": "N-S3-nginx"
+    },
+    {
+      "check": "embedded wheel SBOMs: 101 cargo crates primary, 1 .so identified by auditwheel",
+      "detail": "(101, [('libgomp', ['pkg:rpm/almalinux/libgomp@8.5.0-28.el8_10.alma.1'])])",
+      "ok": true,
+      "target": "P-S3-pred"
+    },
+    {
+      "check": "embedded wheel SBOMs: 17 cargo crates primary, 1 .so identified by auditwheel",
+      "detail": "(17, [('libXau', ['pkg:rpm/almalinux/libXau@1.0.9-3.el8'])])",
+      "ok": true,
+      "target": "P-S3-front"
+    },
+    {
+      "check": "embedded wheel SBOMs: 101 cargo crates primary, 1 .so identified by auditwheel",
+      "detail": "(101, [('libgomp', ['pkg:rpm/almalinux/libgomp@8.5.0-28.el8_10.alma.1'])])",
+      "ok": true,
+      "target": "P-S3-distroless"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-kong"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-wordpress"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-nextcloud"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-influxdb"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-memcached"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-redis"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-sonarqube"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-eclipse-mosquitto"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-ruby"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-rabbitmq"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-telegraf"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-traefik"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-amazonlinux"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-fedora"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-spiped"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-hello-world"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-httpd"
+    },
+    {
+      "check": "source-package records are secondary only",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-haproxy"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-kong"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-kong"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-wordpress"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-wordpress"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-nextcloud"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-nextcloud"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-influxdb"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-influxdb"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-memcached"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-memcached"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-redis"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-redis"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-docker"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-sonarqube"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-sonarqube"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-eclipse-mosquitto"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-eclipse-mosquitto"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-golang"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-ruby"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-ruby"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-rabbitmq"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-rabbitmq"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-telegraf"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-telegraf"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-traefik"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-traefik"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-amazonlinux"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-amazonlinux"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-fedora"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-fedora"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-spiped"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-spiped"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-hello-world"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-hello-world"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-httpd"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-httpd"
+    },
+    {
+      "check": "GT identities unique (raw and normalised)",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-haproxy"
+    },
+    {
+      "check": "no primary component recorded both with and without a version",
+      "detail": "[]",
+      "ok": true,
+      "target": "W-haproxy"
+    }
+  ],
+  "failed": 0,
+  "total": 156
+}

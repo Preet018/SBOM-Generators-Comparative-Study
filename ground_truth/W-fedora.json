@@ -1,0 +1,4543 @@
+{
+  "components": [
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::alternatives",
+      "license": "GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "alternatives",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/alternatives@1.33-6.fc45?arch=x86_64&upstream=chkconfig-1.33-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "chkconfig-1.33-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.33-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::audit-libs",
+      "license": "LGPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "audit-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/audit-libs@4.2.1-2.fc45?arch=x86_64&upstream=audit-4.2.1-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "audit-4.2.1-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.2.1-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::authselect",
+      "license": "GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "authselect",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/authselect@1.8.0-1.fc45?arch=x86_64&upstream=authselect-1.8.0-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "authselect-1.8.0-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.8.0-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::authselect-libs",
+      "license": "GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "authselect-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/authselect-libs@1.8.0-1.fc45?arch=x86_64&upstream=authselect-1.8.0-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "authselect-1.8.0-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.8.0-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::bash",
+      "license": "GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "bash",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/bash@5.3.15-2.fc45?arch=x86_64&upstream=bash-5.3.15-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "bash-5.3.15-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.3.15-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::bzip2",
+      "license": "BSD-4-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "bzip2",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/bzip2@1.0.8-24.fc45?arch=x86_64&upstream=bzip2-1.0.8-24.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "bzip2-1.0.8-24.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.0.8-24.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::bzip2-libs",
+      "license": "BSD-4-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "bzip2-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/bzip2-libs@1.0.8-24.fc45?arch=x86_64&upstream=bzip2-1.0.8-24.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "bzip2-1.0.8-24.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.0.8-24.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ca-certificates",
+      "license": "MIT AND GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ca-certificates",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/ca-certificates@2026.2.92_v9.0.319-2.fc45?arch=noarch&upstream=ca-certificates-2026.2.92_v9.0.319-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "ca-certificates-2026.2.92_v9.0.319-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2026.2.92_v9.0.319-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::coreutils",
+      "license": "GPL-3.0-or-later AND GFDL-1.3-no-invariants-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "coreutils",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/coreutils@9.11-6.fc45?arch=x86_64&upstream=coreutils-9.11-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "coreutils-9.11-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "9.11-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::coreutils-common",
+      "license": "GPL-3.0-or-later AND GFDL-1.3-no-invariants-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "coreutils-common",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/coreutils-common@9.11-6.fc45?arch=x86_64&upstream=coreutils-9.11-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "coreutils-9.11-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "9.11-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::cracklib",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "cracklib",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/cracklib@2.10.3-2.fc45?arch=x86_64&upstream=cracklib-2.10.3-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "cracklib-2.10.3-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.10.3-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::crypto-policies",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "crypto-policies",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/crypto-policies@20260713-2.gitc42da77.fc45?arch=noarch&upstream=crypto-policies-20260713-2.gitc42da77.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "crypto-policies-20260713-2.gitc42da77.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "20260713-2.gitc42da77.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::curl",
+      "license": "curl",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "curl",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/curl@8.21.0-8.fc45?arch=x86_64&upstream=curl-8.21.0-8.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "curl-8.21.0-8.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "8.21.0-8.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::cyrus-sasl-lib",
+      "license": "BSD-Attribution-HPND-disclaimer",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "cyrus-sasl-lib",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/cyrus-sasl-lib@2.1.28-37.fc45?arch=x86_64&upstream=cyrus-sasl-2.1.28-37.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "cyrus-sasl-2.1.28-37.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.1.28-37.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::dnf5",
+      "license": "GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "dnf5",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/dnf5@5.4.6.0-3.fc45?arch=x86_64&upstream=dnf5-5.4.6.0-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "dnf5-5.4.6.0-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.4.6.0-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::dnf5-plugins",
+      "license": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "dnf5-plugins",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/dnf5-plugins@5.4.6.0-3.fc45?arch=x86_64&upstream=dnf5-5.4.6.0-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "dnf5-5.4.6.0-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.4.6.0-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::elfutils-libelf",
+      "license": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "elfutils-libelf",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/elfutils-libelf@0.196-1.fc45?arch=x86_64&upstream=elfutils-0.196-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "elfutils-0.196-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.196-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::elfutils-libs",
+      "license": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "elfutils-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/elfutils-libs@0.196-1.fc45?arch=x86_64&upstream=elfutils-0.196-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "elfutils-0.196-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.196-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::fedora-gpg-keys",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "fedora-gpg-keys",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/fedora-gpg-keys@45-1?arch=noarch&upstream=fedora-repos-45-1.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "fedora-repos-45-1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "45-1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::fedora-release-common",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "fedora-release-common",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/fedora-release-common@45-14?arch=noarch&upstream=fedora-release-45-14.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "fedora-release-45-14.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "45-14"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::fedora-release-container",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "fedora-release-container",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/fedora-release-container@45-14?arch=noarch&upstream=fedora-release-45-14.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "fedora-release-45-14.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "45-14"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::fedora-release-identity-container",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "fedora-release-identity-container",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/fedora-release-identity-container@45-14?arch=noarch&upstream=fedora-release-45-14.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "fedora-release-45-14.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "45-14"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::fedora-repos",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "fedora-repos",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/fedora-repos@45-1?arch=noarch&upstream=fedora-repos-45-1.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "fedora-repos-45-1.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "45-1"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::file-libs",
+      "license": "BSD-2-Clause-Darwin AND BSD-2-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "file-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/file-libs@5.48-3.fc45?arch=x86_64&upstream=file-5.48-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "file-5.48-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.48-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::filesystem",
+      "license": "LicenseRef-Fedora-Public-Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "filesystem",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/filesystem@3.18-59.fc45?arch=x86_64&upstream=filesystem-3.18-59.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "filesystem-3.18-59.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.18-59.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::findutils",
+      "license": "GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "findutils",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/findutils@1:4.11.0-2.fc45?arch=x86_64&epoch=1&upstream=findutils-4.11.0-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "findutils-4.11.0-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:4.11.0-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::fips-provider",
+      "license": "Apache-2.0 AND (Apache-2.0 OR MIT) AND BSD-3-Clause AND GPL-3.0-or-later AND ISC AND MIT AND (MIT-0 OR Apache-2.0) AND (Unlicense OR MIT) AND Zlib",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "fips-provider",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/fips-provider@1.5.3-2.fc45?arch=x86_64&upstream=fips-provider-1.5.3-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "fips-provider-1.5.3-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.5.3-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::fmt",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "fmt",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/fmt@12.1.0-3.fc45?arch=x86_64&upstream=fmt-12.1.0-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "fmt-12.1.0-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "12.1.0-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gawk",
+      "license": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gawk",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gawk@5.4.1-1.fc45?arch=x86_64&upstream=gawk-5.4.1-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gawk-5.4.1-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.4.1-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gdbm",
+      "license": "GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gdbm",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gdbm@1:1.23-12.fc45?arch=x86_64&epoch=1&upstream=gdbm-1.23-12.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "gdbm-1.23-12.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:1.23-12.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gdbm-libs",
+      "license": "GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gdbm-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gdbm-libs@1:1.23-12.fc45?arch=x86_64&epoch=1&upstream=gdbm-1.23-12.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "gdbm-1.23-12.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:1.23-12.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::glib2",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "glib2",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/glib2@2.90.1-1.fc45?arch=x86_64&upstream=glib2-2.90.1-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "glib2-2.90.1-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.90.1-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::glibc",
+      "license": "LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "glibc",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/glibc@2.44-2.fc45?arch=x86_64&upstream=glibc-2.44-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "glibc-2.44-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.44-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::glibc-common",
+      "license": "LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "glibc-common",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/glibc-common@2.44-2.fc45?arch=x86_64&upstream=glibc-2.44-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "glibc-2.44-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.44-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::glibc-minimal-langpack",
+      "license": "LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "glibc-minimal-langpack",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/glibc-minimal-langpack@2.44-2.fc45?arch=x86_64&upstream=glibc-2.44-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "glibc-2.44-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.44-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gmp",
+      "license": "(LGPL-3.0-or-later OR GPL-2.0-or-later OR (LGPL-3.0-or-later AND GPL-2.0-or-later)) AND GFDL-1.3-invariants-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gmp",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gmp@1:6.3.0-6.fc45?arch=x86_64&epoch=1&upstream=gmp-6.3.0-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "gmp-6.3.0-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:6.3.0-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gnulib-l10n",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gnulib-l10n",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gnulib-l10n@20241231-4.fc45?arch=noarch&upstream=gnulib-l10n-20241231-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "gnulib-l10n-20241231-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "20241231-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gnupg2",
+      "license": "CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gnupg2",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gnupg2@2.4.9-18.fc45?arch=x86_64&upstream=gnupg2-2.4.9-18.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gnupg2-2.4.9-18.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.4.9-18.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gnupg2-dirmngr",
+      "license": "CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gnupg2-dirmngr",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gnupg2-dirmngr@2.4.9-18.fc45?arch=x86_64&upstream=gnupg2-2.4.9-18.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gnupg2-2.4.9-18.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.4.9-18.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gnupg2-gpg-agent",
+      "license": "CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gnupg2-gpg-agent",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gnupg2-gpg-agent@2.4.9-18.fc45?arch=x86_64&upstream=gnupg2-2.4.9-18.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gnupg2-2.4.9-18.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.4.9-18.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gnupg2-gpgconf",
+      "license": "CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gnupg2-gpgconf",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gnupg2-gpgconf@2.4.9-18.fc45?arch=x86_64&upstream=gnupg2-2.4.9-18.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gnupg2-2.4.9-18.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.4.9-18.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gnupg2-keyboxd",
+      "license": "CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gnupg2-keyboxd",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gnupg2-keyboxd@2.4.9-18.fc45?arch=x86_64&upstream=gnupg2-2.4.9-18.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gnupg2-2.4.9-18.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.4.9-18.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gnupg2-verify",
+      "license": "CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gnupg2-verify",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gnupg2-verify@2.4.9-18.fc45?arch=x86_64&upstream=gnupg2-2.4.9-18.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gnupg2-2.4.9-18.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.4.9-18.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gnutls",
+      "license": "GPL-3.0-or-later AND LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gnutls",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gnutls@3.8.13-3.fc45?arch=x86_64&upstream=gnutls-3.8.13-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gnutls-3.8.13-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.8.13-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::grep",
+      "license": "GPL-3.0-or-later AND LGPL-3.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later AND LGPL-2.0-or-later AND GFDL-1.3-no-invariants-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "grep",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/grep@3.12-4.fc45?arch=x86_64&upstream=grep-3.12-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "grep-3.12-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.12-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gzip",
+      "license": "GPL-3.0-or-later AND GFDL-1.3-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gzip",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gzip@1.14-4.fc45?arch=x86_64&upstream=gzip-1.14-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gzip-1.14-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.14-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ima-evm-utils-libs",
+      "license": "LGPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ima-evm-utils-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/ima-evm-utils-libs@1.6.2-12.fc45?arch=x86_64&upstream=ima-evm-utils-1.6.2-12.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "ima-evm-utils-1.6.2-12.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.6.2-12.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::json-c",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "json-c",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/json-c@0.18-9.fc45?arch=x86_64&upstream=json-c-0.18-9.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "json-c-0.18-9.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.18-9.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::keyutils-libs",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "keyutils-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/keyutils-libs@1.6.3-8.fc45?arch=x86_64&upstream=keyutils-1.6.3-8.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "keyutils-1.6.3-8.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.6.3-8.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::krb5-libs",
+      "license": "Brian-Gladman-2-Clause AND BSD-2-Clause AND (BSD-2-Clause OR GPL-2.0-or-later) AND BSD-2-Clause-first-lines AND BSD-3-Clause AND BSD-4-Clause AND CMU-Mach-nodoc AND FSFULLRWD AND HPND AND HPND-export2-US AND HPND-export-US AND HPND-export-US-acknowledgement AND HPND-export-US-modify AND ISC AND MIT AND MIT-CMU AND OLDAP-2.8 AND OpenVision",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "krb5-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/krb5-libs@1.22.2-11.fc45?arch=x86_64&upstream=krb5-1.22.2-11.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "krb5-1.22.2-11.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.22.2-11.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libacl",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libacl",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libacl@2.4.0-2.fc45?arch=x86_64&upstream=acl-2.4.0-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "acl-2.4.0-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.4.0-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libarchive",
+      "license": "BSD-2-Clause AND FSFULLR AND GPL-2.0-or-later WITH Libtool-exception AND BSD-3-Clause AND FSFUL",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libarchive",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libarchive@3.8.9-2.fc45?arch=x86_64&upstream=libarchive-3.8.9-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libarchive-3.8.9-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.8.9-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libassuan",
+      "license": "GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libassuan",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libassuan@2.5.7-6.fc45?arch=x86_64&upstream=libassuan-2.5.7-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libassuan-2.5.7-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.5.7-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libattr",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libattr",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libattr@2.6.0-2.fc45?arch=x86_64&upstream=attr-2.6.0-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "attr-2.6.0-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.6.0-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libblkid",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libblkid",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libblkid@2.42.4-1.fc45?arch=x86_64&upstream=util-linux-2.42.4-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "util-linux-2.42.4-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.42.4-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libbrotli",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libbrotli",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libbrotli@1.2.1-1.fc45?arch=x86_64&upstream=brotli-1.2.1-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "brotli-1.2.1-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.2.1-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libcap",
+      "license": "BSD-3-Clause OR GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcap",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libcap@2.78-2.fc45?arch=x86_64&upstream=libcap-2.78-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libcap-2.78-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.78-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libcap-ng",
+      "license": "LGPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcap-ng",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libcap-ng@0.9.6-1.fc45?arch=x86_64&upstream=libcap-ng-0.9.6-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libcap-ng-0.9.6-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.9.6-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libcbor",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcbor",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libcbor@0.14.0-3.fc45?arch=x86_64&upstream=libcbor-0.14.0-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libcbor-0.14.0-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.14.0-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libcom_err",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcom_err",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libcom_err@1.47.4-2.fc45?arch=x86_64&upstream=e2fsprogs-1.47.4-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "e2fsprogs-1.47.4-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.47.4-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libcurl",
+      "license": "curl",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libcurl",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libcurl@8.21.0-8.fc45?arch=x86_64&upstream=curl-8.21.0-8.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "curl-8.21.0-8.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "8.21.0-8.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libdnf5",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libdnf5",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libdnf5@5.4.6.0-3.fc45?arch=x86_64&upstream=dnf5-5.4.6.0-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "dnf5-5.4.6.0-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.4.6.0-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libdnf5-cli",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libdnf5-cli",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libdnf5-cli@5.4.6.0-3.fc45?arch=x86_64&upstream=dnf5-5.4.6.0-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "dnf5-5.4.6.0-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.4.6.0-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libeconf",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libeconf",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libeconf@0.7.9-4.fc45?arch=x86_64&upstream=libeconf-0.7.9-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libeconf-0.7.9-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.7.9-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libevent",
+      "license": "BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libevent",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libevent@2.1.13-1.fc45?arch=x86_64&upstream=libevent-2.1.13-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libevent-2.1.13-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.1.13-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libffi",
+      "license": "MIT AND CC-PDDC AND (GPL-3.0-or-later WITH Texinfo-exception)",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libffi",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libffi@3.5.2-3.fc45?arch=x86_64&upstream=libffi-3.5.2-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libffi-3.5.2-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.5.2-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libfido2",
+      "license": "BSD-2-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libfido2",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libfido2@1.17.0-6.fc45?arch=x86_64&upstream=libfido2-1.17.0-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libfido2-1.17.0-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.17.0-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libfsverity",
+      "license": "LicenseRef-Callaway-BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libfsverity",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libfsverity@1.7-4.fc45?arch=x86_64&upstream=fsverity-utils-1.7-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "fsverity-utils-1.7-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.7-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libgcc",
+      "license": "GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libgcc",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libgcc@16.2.1-3.fc45?arch=x86_64&upstream=gcc-16.2.1-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gcc-16.2.1-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "16.2.1-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libgcrypt",
+      "license": "BSD-3-Clause AND (BSD-3-Clause OR GPL-2.0-only) AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND MIT-Modern-Variant",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libgcrypt",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libgcrypt@1.12.2-2.fc45?arch=x86_64&upstream=libgcrypt-1.12.2-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libgcrypt-1.12.2-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.12.2-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libgomp",
+      "license": "GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libgomp",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libgomp@16.2.1-3.fc45?arch=x86_64&upstream=gcc-16.2.1-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gcc-16.2.1-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "16.2.1-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libgpg-error",
+      "license": "LGPL-2.1-or-later AND (BSD-3-Clause OR LGPL-2.1-or-later) AND FSFULLR AND GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libgpg-error",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libgpg-error@1.61-2.fc45?arch=x86_64&upstream=libgpg-error-1.61-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libgpg-error-1.61-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.61-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libidn2",
+      "license": "(GPL-2.0-or-later OR LGPL-3.0-or-later) AND GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libidn2",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libidn2@2.3.8-4.fc45?arch=x86_64&upstream=libidn2-2.3.8-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libidn2-2.3.8-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.3.8-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libksba",
+      "license": "GPL-3.0-or-later AND LGPL-2.1-or-later AND (LGPL-3.0-or-later OR GPL-2.0-or-later)",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libksba",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libksba@1.8.0-3.fc45?arch=x86_64&upstream=libksba-1.8.0-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libksba-1.8.0-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.8.0-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libmodulemd",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libmodulemd",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libmodulemd@2.15.3-3.fc45?arch=x86_64&upstream=libmodulemd-2.15.3-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libmodulemd-2.15.3-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.15.3-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libmount",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libmount",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libmount@2.42.4-1.fc45?arch=x86_64&upstream=util-linux-2.42.4-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "util-linux-2.42.4-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.42.4-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libnghttp2",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libnghttp2",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libnghttp2@1.69.0-6.fc45?arch=x86_64&upstream=nghttp2-1.69.0-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "nghttp2-1.69.0-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.69.0-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libnghttp3",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libnghttp3",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libnghttp3@1.18.0-1.fc45?arch=x86_64&upstream=nghttp3-1.18.0-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "nghttp3-1.18.0-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.18.0-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libnsl2",
+      "license": "BSD-3-Clause AND LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libnsl2",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libnsl2@2.0.1-6.fc45?arch=x86_64&upstream=libnsl2-2.0.1-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libnsl2-2.0.1-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.0.1-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libpsl",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libpsl",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libpsl@0.23.1-1.fc45?arch=x86_64&upstream=libpsl-0.23.1-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libpsl-0.23.1-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.23.1-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libpwquality",
+      "license": "BSD-3-Clause OR GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libpwquality",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libpwquality@1.4.5-18.fc45?arch=x86_64&upstream=libpwquality-1.4.5-18.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libpwquality-1.4.5-18.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.4.5-18.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::librepo",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "librepo",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/librepo@1.21.2-2.fc45?arch=x86_64&upstream=librepo-1.21.2-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "librepo-1.21.2-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.21.2-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libselinux",
+      "license": "LicenseRef-Fedora-Public-Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libselinux",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libselinux@3.11-5.fc45?arch=x86_64&upstream=libselinux-3.11-5.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libselinux-3.11-5.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.11-5.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libsemanage",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libsemanage",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libsemanage@3.11-4.fc45?arch=x86_64&upstream=libsemanage-3.11-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libsemanage-3.11-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.11-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libsepol",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libsepol",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libsepol@3.11-2.fc45?arch=x86_64&upstream=libsepol-3.11-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libsepol-3.11-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.11-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libsmartcols",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libsmartcols",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libsmartcols@2.42.4-1.fc45?arch=x86_64&upstream=util-linux-2.42.4-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "util-linux-2.42.4-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.42.4-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libsolv",
+      "license": "BSD-3-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libsolv",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libsolv@0.7.41-1.fc45?arch=x86_64&upstream=libsolv-0.7.41-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libsolv-0.7.41-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.7.41-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libssh",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libssh",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libssh@0.12.2-1.fc45?arch=x86_64&upstream=libssh-0.12.2-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libssh-0.12.2-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.12.2-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libssh-config",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libssh-config",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libssh-config@0.12.2-1.fc45?arch=noarch&upstream=libssh-0.12.2-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "libssh-0.12.2-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.12.2-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libstdc++",
+      "license": "GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libstdc++",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libstdc%2B%2B@16.2.1-3.fc45?arch=x86_64&upstream=gcc-16.2.1-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "gcc-16.2.1-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "16.2.1-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libtasn1",
+      "license": "GPL-3.0-or-later AND LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libtasn1",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libtasn1@4.21.0-2.fc45?arch=x86_64&upstream=libtasn1-4.21.0-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libtasn1-4.21.0-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.21.0-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libtirpc",
+      "license": "SISSL AND BSD-3-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libtirpc",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libtirpc@1.3.8-0.fc45?arch=x86_64&upstream=libtirpc-1.3.8-0.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libtirpc-1.3.8-0.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.3.8-0.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libtool-ltdl",
+      "license": "LGPL-2.0-or-later WITH Libtool-exception",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libtool-ltdl",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libtool-ltdl@2.5.4-11.fc45?arch=x86_64&upstream=libtool-2.5.4-11.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libtool-2.5.4-11.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.5.4-11.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libunistring",
+      "license": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libunistring",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libunistring@1.1-12.fc45?arch=x86_64&upstream=libunistring-1.1-12.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libunistring-1.1-12.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.1-12.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libusb1",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libusb1",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libusb1@1.0.30-2.fc45?arch=x86_64&upstream=libusb1-1.0.30-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libusb1-1.0.30-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.0.30-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libuuid",
+      "license": "BSD-3-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libuuid",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libuuid@2.42.4-1.fc45?arch=x86_64&upstream=util-linux-2.42.4-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "util-linux-2.42.4-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.42.4-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libverto",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libverto",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libverto@0.3.2-13.fc45?arch=x86_64&upstream=libverto-0.3.2-13.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libverto-0.3.2-13.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.3.2-13.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libxcrypt",
+      "license": "LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND BSD-2-Clause-FreeBSD AND 0BSD AND CC0-1.0 AND LicenseRef-Fedora-Public-Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libxcrypt",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libxcrypt@4.5.2-4.fc45?arch=x86_64&upstream=libxcrypt-4.5.2-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libxcrypt-4.5.2-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.5.2-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libxml2",
+      "license": "MIT AND ISC-Veillard AND W3C",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libxml2",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libxml2@2.15.4-1.fc45?arch=x86_64&upstream=libxml2-2.15.4-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libxml2-2.15.4-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.15.4-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libyaml",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libyaml",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libyaml@0.2.5-19.fc45?arch=x86_64&upstream=libyaml-0.2.5-19.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "libyaml-0.2.5-19.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.2.5-19.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libzstd",
+      "license": "BSD-3-Clause OR GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "libzstd",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/libzstd@1.5.7-6.fc45?arch=x86_64&upstream=zstd-1.5.7-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "zstd-1.5.7-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.5.7-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::lua-libs",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "lua-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/lua-libs@5.5.1-2.fc45?arch=x86_64&upstream=lua-5.5.1-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "lua-5.5.1-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "5.5.1-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::lz4-libs",
+      "license": "GPL-2.0-or-later AND BSD-2-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "lz4-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/lz4-libs@1.10.0-5.fc45?arch=x86_64&upstream=lz4-1.10.0-5.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "lz4-1.10.0-5.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.10.0-5.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::mpfr",
+      "license": "LGPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "mpfr",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/mpfr@4.2.2-4.fc45?arch=x86_64&upstream=mpfr-4.2.2-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "mpfr-4.2.2-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.2.2-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ncurses-base",
+      "license": "MIT-open-group",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ncurses-base",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/ncurses-base@6.6-3.fc45?arch=noarch&upstream=ncurses-6.6-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "ncurses-6.6-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.6-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ncurses-libs",
+      "license": "MIT-open-group",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ncurses-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/ncurses-libs@6.6-3.fc45?arch=x86_64&upstream=ncurses-6.6-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "ncurses-6.6-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.6-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::nettle",
+      "license": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "nettle",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/nettle@4.0-5.fc45?arch=x86_64&upstream=nettle-4.0-5.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "nettle-4.0-5.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.0-5.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ngtcp2",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ngtcp2",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/ngtcp2@1.22.1-3.fc45?arch=x86_64&upstream=ngtcp2-1.22.1-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "ngtcp2-1.22.1-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.22.1-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ngtcp2-crypto-ossl",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "ngtcp2-crypto-ossl",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/ngtcp2-crypto-ossl@1.22.1-3.fc45?arch=x86_64&upstream=ngtcp2-1.22.1-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "ngtcp2-1.22.1-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.22.1-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::npth",
+      "license": "LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "npth",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/npth@1.8-5.fc45?arch=x86_64&upstream=npth-1.8-5.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "npth-1.8-5.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.8-5.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::openldap",
+      "license": "OLDAP-2.8",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "openldap",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/openldap@2.6.15-1.fc45?arch=x86_64&upstream=openldap-2.6.15-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "openldap-2.6.15-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.6.15-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::openssl-libs",
+      "license": "Apache-2.0",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "openssl-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/openssl-libs@1:4.0.3-1.fc45?arch=x86_64&epoch=1&upstream=openssl-4.0.3-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "openssl-4.0.3-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:4.0.3-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::p11-kit",
+      "license": "BSD-3-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "p11-kit",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/p11-kit@0.26.5-1.fc45?arch=x86_64&upstream=p11-kit-0.26.5-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "p11-kit-0.26.5-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.26.5-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::p11-kit-trust",
+      "license": "BSD-3-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "p11-kit-trust",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/p11-kit-trust@0.26.5-1.fc45?arch=x86_64&upstream=p11-kit-0.26.5-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "p11-kit-0.26.5-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "0.26.5-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::pam",
+      "license": "BSD-3-Clause AND GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "pam",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/pam@1.7.2-4.fc45?arch=x86_64&upstream=pam-1.7.2-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "pam-1.7.2-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.7.2-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::pam-libs",
+      "license": "BSD-3-Clause AND GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "pam-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/pam-libs@1.7.2-4.fc45?arch=x86_64&upstream=pam-1.7.2-4.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "pam-1.7.2-4.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.7.2-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::pcre2",
+      "license": "BSD-3-Clause AND FSFULLR AND X11 AND GPL-2.0-or-later AND FSFAP AND FSFUL AND GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "pcre2",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/pcre2@10.47-1.fc45.2?arch=x86_64&upstream=pcre2-10.47-1.fc45.2.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "pcre2-10.47-1.fc45.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "10.47-1.fc45.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::pcre2-syntax",
+      "license": "BSD-3-Clause AND FSFULLR AND X11 AND GPL-2.0-or-later AND FSFAP AND FSFUL AND GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "pcre2-syntax",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/pcre2-syntax@10.47-1.fc45.2?arch=noarch&upstream=pcre2-10.47-1.fc45.2.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "pcre2-10.47-1.fc45.2.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "10.47-1.fc45.2"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::popt",
+      "license": "MIT AND LicenseRef-Fedora-Public-Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "popt",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/popt@1.19-11.fc45?arch=x86_64&upstream=popt-1.19-11.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "popt-1.19-11.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.19-11.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::publicsuffix-list-dafsa",
+      "license": "MPL-2.0",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "publicsuffix-list-dafsa",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/publicsuffix-list-dafsa@20260624-2.fc45?arch=noarch&upstream=publicsuffix-list-20260624-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "publicsuffix-list-20260624-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "20260624-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::readline",
+      "license": "GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-1.3-no-invariants-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "readline",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/readline@8.3-6.fc45?arch=x86_64&upstream=readline-8.3-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "readline-8.3-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "8.3-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::redhat-systemd-presets",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "redhat-systemd-presets",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/redhat-systemd-presets@102-3.fc45?arch=noarch&upstream=redhat-systemd-presets-102-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "redhat-systemd-presets-102-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "102-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::redhat-systemd-presets-common",
+      "license": "MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "redhat-systemd-presets-common",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/redhat-systemd-presets-common@102-3.fc45?arch=noarch&upstream=redhat-systemd-presets-102-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "redhat-systemd-presets-102-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "102-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rootfiles",
+      "license": "LicenseRef-Not-Copyrightable",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "rootfiles",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/rootfiles@9.0-8.fc45?arch=noarch&upstream=rootfiles-9.0-8.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "rootfiles-9.0-8.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "9.0-8.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rpm",
+      "license": "GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "rpm",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/rpm@6.1.0-1.fc45?arch=x86_64&upstream=rpm-6.1.0-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "rpm-6.1.0-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.1.0-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rpm-build-libs",
+      "license": "GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "rpm-build-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/rpm-build-libs@6.1.0-1.fc45?arch=x86_64&upstream=rpm-6.1.0-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "rpm-6.1.0-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.1.0-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rpm-libs",
+      "license": "GPL-2.0-or-later OR LGPL-2.1-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "rpm-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/rpm-libs@6.1.0-1.fc45?arch=x86_64&upstream=rpm-6.1.0-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "rpm-6.1.0-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.1.0-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rpm-sequoia",
+      "license": "LGPL-2.0-or-later AND Apache-2.0 AND BSD-3-Clause AND BSL-1.0 AND MIT AND Unicode-3.0 AND Unicode-DFS-2016 AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "rpm-sequoia",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/rpm-sequoia@1.10.3-1.fc45?arch=x86_64&upstream=rust-rpm-sequoia-1.10.3-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "rust-rpm-sequoia-1.10.3-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.10.3-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rpm-sign-libs",
+      "license": "GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "rpm-sign-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/rpm-sign-libs@6.1.0-1.fc45?arch=x86_64&upstream=rpm-6.1.0-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "rpm-6.1.0-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "6.1.0-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::sdbus-cpp",
+      "license": "LGPL-2.1-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "sdbus-cpp",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/sdbus-cpp@2.3.1-3.fc45?arch=x86_64&upstream=sdbus-cpp-2.3.1-3.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "sdbus-cpp-2.3.1-3.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.3.1-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::sed",
+      "license": "GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "sed",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/sed@4.10-2.fc45?arch=x86_64&upstream=sed-4.10-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "sed-4.10-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.10-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::setup",
+      "license": "LicenseRef-Fedora-Public-Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "setup",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/setup@2.15.1-2.fc45?arch=noarch&upstream=setup-2.15.1-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "setup-2.15.1-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.15.1-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::shadow-utils",
+      "license": "BSD-3-Clause AND GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "shadow-utils",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/shadow-utils@2:4.20.0-2.fc45?arch=x86_64&epoch=2&upstream=shadow-utils-4.20.0-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "2",
+        "upstream": "shadow-utils-4.20.0-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2:4.20.0-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::sqlite-libs",
+      "license": "blessing",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "sqlite-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/sqlite-libs@3.53.4-1.fc45?arch=x86_64&upstream=sqlite-3.53.4-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "sqlite-3.53.4-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "3.53.4-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::sudo",
+      "license": "ISC",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "sudo",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/sudo@1.9.17-18.p2.fc45?arch=x86_64&upstream=sudo-1.9.17-18.p2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "sudo-1.9.17-18.p2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.9.17-18.p2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::systemd-libs",
+      "license": "LGPL-2.1-or-later AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "systemd-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/systemd-libs@262.1-1.fc45?arch=x86_64&upstream=systemd-262.1-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "systemd-262.1-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "262.1-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::systemd-standalone-sysusers",
+      "license": "LGPL-2.1-or-later AND MIT AND GPL-2.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "systemd-standalone-sysusers",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/systemd-standalone-sysusers@262.1-1.fc45?arch=x86_64&upstream=systemd-262.1-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "systemd-262.1-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "262.1-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::tar",
+      "license": "GPL-3.0-or-later",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "tar",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/tar@2:1.35-10.fc45?arch=x86_64&epoch=2&upstream=tar-1.35-10.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "2",
+        "upstream": "tar-1.35-10.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2:1.35-10.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::tpm2-tss",
+      "license": "BSD-2-Clause",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "tpm2-tss",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/tpm2-tss@4.2.0-1.fc45?arch=x86_64&upstream=tpm2-tss-4.2.0-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "tpm2-tss-4.2.0-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "4.2.0-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::tzdata",
+      "license": "LicenseRef-Fedora-Public-Domain AND (GPL-2.0-only WITH ClassPath-exception-2.0)",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "tzdata",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/tzdata@2026e-1.fc45?arch=noarch&upstream=tzdata-2026e-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "upstream": "tzdata-2026e-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2026e-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::util-linux-core",
+      "license": "GPL-2.0-only AND GPL-2.0-or-later AND BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND LicenseRef-Fedora-Public-Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "util-linux-core",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/util-linux-core@2.42.4-1.fc45?arch=x86_64&upstream=util-linux-2.42.4-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "util-linux-2.42.4-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.42.4-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::vim-data",
+      "license": "Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0 AND Apache-2.0 WITH Swift-exception",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "vim-data",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/vim-data@2:9.2.1202-1.fc45?arch=noarch&epoch=2&upstream=vim-9.2.1202-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "noarch",
+        "epoch": "2",
+        "upstream": "vim-9.2.1202-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2:9.2.1202-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::vim-minimal",
+      "license": "Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0 AND Apache-2.0 WITH Swift-exception",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "vim-minimal",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/vim-minimal@2:9.2.1202-1.fc45?arch=x86_64&epoch=2&upstream=vim-9.2.1202-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "2",
+        "upstream": "vim-9.2.1202-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2:9.2.1202-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::xz",
+      "license": "0BSD AND GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "xz",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/xz@1:5.8.3-2.fc45?arch=x86_64&epoch=1&upstream=xz-5.8.3-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "xz-5.8.3-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:5.8.3-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::xz-libs",
+      "license": "0BSD",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "xz-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/xz-libs@1:5.8.3-2.fc45?arch=x86_64&epoch=1&upstream=xz-5.8.3-2.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "epoch": "1",
+        "upstream": "xz-5.8.3-2.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1:5.8.3-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::zchunk-libs",
+      "license": "BSD-2-Clause AND MIT",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "zchunk-libs",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/zchunk-libs@1.5.5-1.fc45?arch=x86_64&upstream=zchunk-1.5.5-1.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "zchunk-1.5.5-1.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.5.5-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::zlib-ng-compat",
+      "license": "Zlib",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "zlib-ng-compat",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/zlib-ng-compat@2.3.3-6.fc45?arch=x86_64&upstream=zlib-ng-2.3.3-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "zlib-ng-2.3.3-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "2.3.3-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::zstd",
+      "license": "BSD-3-Clause OR GPL-2.0-only",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "zstd",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/zstd@1.5.7-6.fc45?arch=x86_64&upstream=zstd-1.5.7-6.fc45.src.rpm",
+      "qualifiers": {
+        "arch": "x86_64",
+        "upstream": "zstd-1.5.7-6.fc45.src.rpm"
+      },
+      "scope": null,
+      "tier": "primary",
+      "version": "1.5.7-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::acl",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "acl",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/acl@2.4.0-2.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.4.0-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::attr",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "attr",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/attr@2.6.0-2.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.6.0-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::audit",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "audit",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/audit@4.2.1-2.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "4.2.1-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::brotli",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "brotli",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/brotli@1.2.1-1.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.2.1-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::chkconfig",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "chkconfig",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/chkconfig@1.33-6.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.33-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::cyrus-sasl",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "cyrus-sasl",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/cyrus-sasl@2.1.28-37.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.1.28-37.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::e2fsprogs",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "e2fsprogs",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/e2fsprogs@1.47.4-2.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.47.4-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::elfutils",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "elfutils",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/elfutils@0.196-1.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "0.196-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::fedora-release",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "fedora-release",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/fedora-release@45-14",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "45-14"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::file",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "file",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/file@5.48-3.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "5.48-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::fsverity-utils",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "fsverity-utils",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/fsverity-utils@1.7-4.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.7-4.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gcc",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "gcc",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/gcc@16.2.1-3.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "16.2.1-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "rpmdb",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::gpg-pubkey",
+      "license": "pubkey",
+      "mechanism": "os-pm",
+      "mechanisms": [
+        "os-pm"
+      ],
+      "name": "gpg-pubkey",
+      "namespace": "fedora",
+      "paths": [
+        "usr/lib/sysimage/rpm/rpmdb.sqlite"
+      ],
+      "purl": "pkg:rpm/fedora/gpg-pubkey@4f50a6114cd5c6976a7f1179655a4b02f577861e-6888bc98",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "4f50a6114cd5c6976a7f1179655a4b02f577861e-6888bc98"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ima-evm-utils",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "ima-evm-utils",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/ima-evm-utils@1.6.2-12.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.6.2-12.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::keyutils",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "keyutils",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/keyutils@1.6.3-8.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.6.3-8.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::krb5",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "krb5",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/krb5@1.22.2-11.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.22.2-11.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::libtool",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "libtool",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/libtool@2.5.4-11.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.5.4-11.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::lua",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "lua",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/lua@5.5.1-2.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "5.5.1-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::lz4",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "lz4",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/lz4@1.10.0-5.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.10.0-5.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::ncurses",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "ncurses",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/ncurses@6.6-3.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "6.6-3.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::nghttp2",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "nghttp2",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/nghttp2@1.69.0-6.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.69.0-6.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::nghttp3",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "nghttp3",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/nghttp3@1.18.0-1.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.18.0-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::openssl",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "openssl",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/openssl@4.0.3-1.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "4.0.3-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::publicsuffix-list",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "publicsuffix-list",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/publicsuffix-list@20260624-2.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "20260624-2.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::rust-rpm-sequoia",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "rust-rpm-sequoia",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/rust-rpm-sequoia@1.10.3-1.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.10.3-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::sqlite",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "sqlite",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/sqlite@3.53.4-1.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "3.53.4-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::systemd",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "systemd",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/systemd@262.1-1.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "262.1-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::util-linux",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "util-linux",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/util-linux@2.42.4-1.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.42.4-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::vim",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "vim",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/vim@9.2.1202-1.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "9.2.1202-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::zchunk",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "zchunk",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/zchunk@1.5.5-1.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "1.5.5-1.fc45"
+    },
+    {
+      "alt_names": [],
+      "eco": "rpm",
+      "evidence": "package database source field",
+      "hashes": {},
+      "instances": 1,
+      "key": "rpm::zlib-ng",
+      "license": null,
+      "mechanism": "source-package",
+      "mechanisms": [
+        "source-package"
+      ],
+      "name": "zlib-ng",
+      "namespace": "fedora",
+      "paths": [],
+      "purl": "pkg:rpm/fedora/zlib-ng@2.3.3-6.fc45",
+      "qualifiers": {},
+      "scope": null,
+      "tier": "secondary",
+      "version": "2.3.3-6.fc45"
+    }
+  ],
+  "generated_utc": "2026-12-01T09:55:30+00:00",
+  "kind": "image",
+  "notes": [
+    "os-release: ID=fedora VERSION_ID=45"
+  ],
+  "os": {
+    "id": "fedora",
+    "pretty_name": "Fedora Linux 45 (Container Image)",
+    "version_id": "45"
+  },
+  "stage": "S3",
+  "stats": {
+    "by_eco": {
+      "rpm": 179
+    },
+    "by_mechanism": {
+      "os-pm": 149,
+      "source-package": 30
+    },
+    "by_tier": {
+      "primary": 148,
+      "secondary": 31
+    },
+    "total": 179
+  },
+  "subject": "sample-fedora",
+  "target": "W-fedora"
+}

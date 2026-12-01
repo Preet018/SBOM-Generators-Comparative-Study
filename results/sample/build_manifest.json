@@ -1,0 +1,551 @@
+{
+  "base_images": {
+    "amazonlinux:latest@sha256:edd3297df7d444ab9a7896b763d5305d4bab57d2fb3943e831c1713b97d32d9d": [
+      "amazonlinux@sha256:edd3297df7d444ab9a7896b763d5305d4bab57d2fb3943e831c1713b97d32d9d",
+      "p16/w-amazonlinux@sha256:edd3297df7d444ab9a7896b763d5305d4bab57d2fb3943e831c1713b97d32d9d"
+    ],
+    "docker:latest@sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679": [
+      "docker@sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679",
+      "p16/w-docker@sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679"
+    ],
+    "eclipse-mosquitto:latest@sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4": [
+      "eclipse-mosquitto@sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4",
+      "p16/w-eclipse-mosquitto@sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4"
+    ],
+    "fedora:latest@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c": [
+      "fedora@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c",
+      "p16/w-fedora@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c"
+    ],
+    "golang:latest@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5": [
+      "golang@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5",
+      "p16/w-golang@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5"
+    ],
+    "haproxy:latest@sha256:287aa0697023f9314f96851c282f2890d5082f4d279a2e9f18a48ee70b26a8af": [
+      "haproxy@sha256:287aa0697023f9314f96851c282f2890d5082f4d279a2e9f18a48ee70b26a8af",
+      "p16/w-haproxy@sha256:287aa0697023f9314f96851c282f2890d5082f4d279a2e9f18a48ee70b26a8af"
+    ],
+    "hello-world:latest@sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa": [
+      "hello-world@sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa",
+      "p16/w-hello-world@sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa"
+    ],
+    "httpd:latest@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959": [
+      "httpd@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959",
+      "p16/w-httpd@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959"
+    ],
+    "influxdb:latest@sha256:94e98bf5a07587c91bac4f6059aa2ddc172cd246bbd296852a30654192a38a03": [
+      "influxdb@sha256:94e98bf5a07587c91bac4f6059aa2ddc172cd246bbd296852a30654192a38a03",
+      "p16/w-influxdb@sha256:94e98bf5a07587c91bac4f6059aa2ddc172cd246bbd296852a30654192a38a03"
+    ],
+    "kong:latest@sha256:e9b87ddd0e6087792586e2cbba5ce91eadcbdd3d3673249aa4606f7207408c0d": [
+      "kong@sha256:e9b87ddd0e6087792586e2cbba5ce91eadcbdd3d3673249aa4606f7207408c0d",
+      "p16/w-kong@sha256:e9b87ddd0e6087792586e2cbba5ce91eadcbdd3d3673249aa4606f7207408c0d"
+    ],
+    "memcached:latest@sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923": [
+      "memcached@sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923",
+      "p16/w-memcached@sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923"
+    ],
+    "nextcloud:latest@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f": [
+      "nextcloud@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f",
+      "p16/w-nextcloud@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f"
+    ],
+    "rabbitmq:latest@sha256:aa82e78ca0dfa59f4eeb9e8086ac7b5c8e0b31a7bb978d948c6d32756802fb27": [
+      "rabbitmq@sha256:aa82e78ca0dfa59f4eeb9e8086ac7b5c8e0b31a7bb978d948c6d32756802fb27",
+      "p16/w-rabbitmq@sha256:aa82e78ca0dfa59f4eeb9e8086ac7b5c8e0b31a7bb978d948c6d32756802fb27"
+    ],
+    "redis:latest@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed": [
+      "redis@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed",
+      "p16/w-redis@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed"
+    ],
+    "ruby:latest@sha256:809c24829068d905f8bddfeea730e76f6ca8b5f676df13369657c43f72875661": [
+      "ruby@sha256:809c24829068d905f8bddfeea730e76f6ca8b5f676df13369657c43f72875661",
+      "p16/w-ruby@sha256:809c24829068d905f8bddfeea730e76f6ca8b5f676df13369657c43f72875661"
+    ],
+    "sonarqube:latest@sha256:f5be5543cbce13bce24f394c7c2b226bc400d99d834d10cd9a714a32721318e2": [
+      "sonarqube@sha256:f5be5543cbce13bce24f394c7c2b226bc400d99d834d10cd9a714a32721318e2",
+      "p16/w-sonarqube@sha256:f5be5543cbce13bce24f394c7c2b226bc400d99d834d10cd9a714a32721318e2"
+    ],
+    "spiped:latest@sha256:e34a60f769d67d1d2ad70128a42df85216ea958ef8ea24fa97497923b8f180c2": [
+      "spiped@sha256:e34a60f769d67d1d2ad70128a42df85216ea958ef8ea24fa97497923b8f180c2",
+      "p16/w-spiped@sha256:e34a60f769d67d1d2ad70128a42df85216ea958ef8ea24fa97497923b8f180c2"
+    ],
+    "telegraf:latest@sha256:ed12bf60e0d634c48d403ed02ae8b67fb3f885cbd939c4d4ba7ea05c05a4741a": [
+      "telegraf@sha256:ed12bf60e0d634c48d403ed02ae8b67fb3f885cbd939c4d4ba7ea05c05a4741a",
+      "p16/w-telegraf@sha256:ed12bf60e0d634c48d403ed02ae8b67fb3f885cbd939c4d4ba7ea05c05a4741a"
+    ],
+    "traefik:latest@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17": [
+      "traefik@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17",
+      "p16/w-traefik@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17"
+    ],
+    "wordpress:latest@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5": [
+      "wordpress@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5",
+      "p16/w-wordpress@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5"
+    ]
+  },
+  "environment": {
+    "docker_server": "29.1.3",
+    "platform": "linux/amd64",
+    "updated_utc": "2026-12-01T09:54:46+00:00"
+  },
+  "targets": {
+    "W-amazonlinux": {
+      "architecture": "amd64",
+      "build_seconds": 13.8,
+      "how": "pull",
+      "id": "W-amazonlinux",
+      "image": "amazonlinux:latest@sha256:edd3297df7d444ab9a7896b763d5305d4bab57d2fb3943e831c1713b97d32d9d",
+      "image_id": "sha256:edd3297df7d444ab9a7896b763d5305d4bab57d2fb3943e831c1713b97d32d9d",
+      "image_tar": "work/images/W-amazonlinux.tar",
+      "image_tar_sha256": "e5611b1d3cea71a865633190f7d158b0116b8c736293bbeaccdd5ec1eed6fb37",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "amazonlinux@sha256:edd3297df7d444ab9a7896b763d5305d4bab57d2fb3943e831c1713b97d32d9d",
+        "p16/w-amazonlinux@sha256:edd3297df7d444ab9a7896b763d5305d4bab57d2fb3943e831c1713b97d32d9d"
+      ],
+      "rootfs_tar": "work/rootfs/W-amazonlinux.tar",
+      "rootfs_tar_sha256": "47ff16fb6fdb14fb864dfac5a6a884293eea34457f5986addc595c99d6c281bd",
+      "scan_input": "work/images/W-amazonlinux.tar",
+      "size_bytes": 54569156,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-amazonlinux"
+    },
+    "W-docker": {
+      "architecture": "amd64",
+      "build_seconds": 15.4,
+      "how": "pull",
+      "id": "W-docker",
+      "image": "docker:latest@sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679",
+      "image_id": "sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679",
+      "image_tar": "work/images/W-docker.tar",
+      "image_tar_sha256": "1eb483bc7040693116a8c5e6b1d385814323c477c563f79485cbaf62f2c2586d",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "docker@sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679",
+        "p16/w-docker@sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679"
+      ],
+      "rootfs_tar": "work/rootfs/W-docker.tar",
+      "rootfs_tar_sha256": "08f1d97e58332b27abb33c03e3251241fa3780f0918ff01c57ecf82e8c34dc1b",
+      "scan_input": "work/images/W-docker.tar",
+      "size_bytes": 117727024,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-docker"
+    },
+    "W-eclipse-mosquitto": {
+      "architecture": "amd64",
+      "build_seconds": 6.6,
+      "how": "pull",
+      "id": "W-eclipse-mosquitto",
+      "image": "eclipse-mosquitto:latest@sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4",
+      "image_id": "sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4",
+      "image_tar": "work/images/W-eclipse-mosquitto.tar",
+      "image_tar_sha256": "4ba22c57866ab1f3ab3dcdc762049c911ef3478e13efb3fb9b16180e1b455e3f",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "eclipse-mosquitto@sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4",
+        "p16/w-eclipse-mosquitto@sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4"
+      ],
+      "rootfs_tar": "work/rootfs/W-eclipse-mosquitto.tar",
+      "rootfs_tar_sha256": "c2e3e9be0e070660b8064400ae6a5abb0af3eca7d955b2e085a01186826ba2b4",
+      "scan_input": "work/images/W-eclipse-mosquitto.tar",
+      "size_bytes": 13208565,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-eclipse-mosquitto"
+    },
+    "W-fedora": {
+      "architecture": "amd64",
+      "build_seconds": 14.8,
+      "how": "pull",
+      "id": "W-fedora",
+      "image": "fedora:latest@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c",
+      "image_id": "sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c",
+      "image_tar": "work/images/W-fedora.tar",
+      "image_tar_sha256": "f88585406f223f19b918e099181b38b788d90a80df0c28e45abbc7aa6952639b",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "fedora@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c",
+        "p16/w-fedora@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c"
+      ],
+      "rootfs_tar": "work/rootfs/W-fedora.tar",
+      "rootfs_tar_sha256": "4b3e20f200feb304778daf96c68822e8be1c640c014dcaa433a84325b4866c90",
+      "scan_input": "work/images/W-fedora.tar",
+      "size_bytes": 71953267,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-fedora"
+    },
+    "W-golang": {
+      "architecture": "amd64",
+      "build_seconds": 51.8,
+      "how": "pull",
+      "id": "W-golang",
+      "image": "golang:latest@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5",
+      "image_id": "sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5",
+      "image_tar": "work/images/W-golang.tar",
+      "image_tar_sha256": "35619708c18cded8868c3a8316ea2fe4256c04c0d64bb125eca0e2669811622c",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "golang@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5",
+        "p16/w-golang@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5"
+      ],
+      "rootfs_tar": "work/rootfs/W-golang.tar",
+      "rootfs_tar_sha256": "7704059d9010d5695666ecdb043aa66426f4d2a17e350ec63906d9c4acd9a9b5",
+      "scan_input": "work/images/W-golang.tar",
+      "size_bytes": 316644062,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-golang"
+    },
+    "W-haproxy": {
+      "architecture": "amd64",
+      "build_seconds": 9.9,
+      "how": "pull",
+      "id": "W-haproxy",
+      "image": "haproxy:latest@sha256:287aa0697023f9314f96851c282f2890d5082f4d279a2e9f18a48ee70b26a8af",
+      "image_id": "sha256:287aa0697023f9314f96851c282f2890d5082f4d279a2e9f18a48ee70b26a8af",
+      "image_tar": "work/images/W-haproxy.tar",
+      "image_tar_sha256": "6b3e04ec4158c353d1803c5333ab1962b2964475594c0c562917baa4a504755c",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "haproxy@sha256:287aa0697023f9314f96851c282f2890d5082f4d279a2e9f18a48ee70b26a8af",
+        "p16/w-haproxy@sha256:287aa0697023f9314f96851c282f2890d5082f4d279a2e9f18a48ee70b26a8af"
+      ],
+      "rootfs_tar": "work/rootfs/W-haproxy.tar",
+      "rootfs_tar_sha256": "70c6e6031a0654c56a8f3a12efe62c5d446aa6f7633d8df3ca45be6fbd485efe",
+      "scan_input": "work/images/W-haproxy.tar",
+      "size_bytes": 47277125,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-haproxy"
+    },
+    "W-hello-world": {
+      "architecture": "amd64",
+      "build_seconds": 4.4,
+      "how": "pull",
+      "id": "W-hello-world",
+      "image": "hello-world:latest@sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa",
+      "image_id": "sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa",
+      "image_tar": "work/images/W-hello-world.tar",
+      "image_tar_sha256": "9a4830226d31e6e44ba528abe65a75ee0be1264a03fefb870ac72b284c6f2b29",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "hello-world@sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa",
+        "p16/w-hello-world@sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa"
+      ],
+      "rootfs_tar": "work/rootfs/W-hello-world.tar",
+      "rootfs_tar_sha256": "c51891147a08bc55e70a6d0732482f475e1366019b910f98311d0b4484dd965a",
+      "scan_input": "work/images/W-hello-world.tar",
+      "size_bytes": 15077,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-hello-world"
+    },
+    "W-httpd": {
+      "architecture": "amd64",
+      "build_seconds": 10.4,
+      "how": "pull",
+      "id": "W-httpd",
+      "image": "httpd:latest@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959",
+      "image_id": "sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959",
+      "image_tar": "work/images/W-httpd.tar",
+      "image_tar_sha256": "320179192270339ae10dfd05892042461ce929726e8d1ce92dc8e10da0998c75",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "httpd@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959",
+        "p16/w-httpd@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959"
+      ],
+      "rootfs_tar": "work/rootfs/W-httpd.tar",
+      "rootfs_tar_sha256": "af46a19d3934b01a4f8dedb94e0afce9f9a07b04752fda0828abe4f1a14a3b92",
+      "scan_input": "work/images/W-httpd.tar",
+      "size_bytes": 45328379,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-httpd"
+    },
+    "W-influxdb": {
+      "architecture": "amd64",
+      "build_seconds": 16.0,
+      "how": "pull",
+      "id": "W-influxdb",
+      "image": "influxdb:latest@sha256:94e98bf5a07587c91bac4f6059aa2ddc172cd246bbd296852a30654192a38a03",
+      "image_id": "sha256:94e98bf5a07587c91bac4f6059aa2ddc172cd246bbd296852a30654192a38a03",
+      "image_tar": "work/images/W-influxdb.tar",
+      "image_tar_sha256": "2d07df5096fe8c2a77e1cda4e512c42cab765faec3c78536214fd1b8eecaa09c",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "influxdb@sha256:94e98bf5a07587c91bac4f6059aa2ddc172cd246bbd296852a30654192a38a03",
+        "p16/w-influxdb@sha256:94e98bf5a07587c91bac4f6059aa2ddc172cd246bbd296852a30654192a38a03"
+      ],
+      "rootfs_tar": "work/rootfs/W-influxdb.tar",
+      "rootfs_tar_sha256": "44835423ca2887bcd80fbe9f783e0d0abcff4c521012ff6db236dc1acf6e5754",
+      "scan_input": "work/images/W-influxdb.tar",
+      "size_bytes": 112661137,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-influxdb"
+    },
+    "W-kong": {
+      "architecture": "amd64",
+      "build_seconds": 20.9,
+      "how": "pull",
+      "id": "W-kong",
+      "image": "kong:latest@sha256:e9b87ddd0e6087792586e2cbba5ce91eadcbdd3d3673249aa4606f7207408c0d",
+      "image_id": "sha256:e9b87ddd0e6087792586e2cbba5ce91eadcbdd3d3673249aa4606f7207408c0d",
+      "image_tar": "work/images/W-kong.tar",
+      "image_tar_sha256": "96bc98265e138c24fcc8329f14f4b2cd3274d89999c0a56771fd78bcb8aad148",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "kong@sha256:e9b87ddd0e6087792586e2cbba5ce91eadcbdd3d3673249aa4606f7207408c0d",
+        "p16/w-kong@sha256:e9b87ddd0e6087792586e2cbba5ce91eadcbdd3d3673249aa4606f7207408c0d"
+      ],
+      "rootfs_tar": "work/rootfs/W-kong.tar",
+      "rootfs_tar_sha256": "8dba194ce4f82b2e8fa5fc9c4e21ffdc16ef7834922bcd985a032dd3e2f1c0f2",
+      "scan_input": "work/images/W-kong.tar",
+      "size_bytes": 120529958,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-kong"
+    },
+    "W-memcached": {
+      "architecture": "amd64",
+      "build_seconds": 8.9,
+      "how": "pull",
+      "id": "W-memcached",
+      "image": "memcached:latest@sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923",
+      "image_id": "sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923",
+      "image_tar": "work/images/W-memcached.tar",
+      "image_tar_sha256": "be1f153a28a2799e263d5a0998c9af808c506ae58b365475e1f2195c8b0ac02a",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "memcached@sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923",
+        "p16/w-memcached@sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923"
+      ],
+      "rootfs_tar": "work/rootfs/W-memcached.tar",
+      "rootfs_tar_sha256": "a1ccce94439c29ef5a9e3cb718da8d6ca51f950fe002e97900936cbf91e27839",
+      "scan_input": "work/images/W-memcached.tar",
+      "size_bytes": 32283877,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-memcached"
+    },
+    "W-nextcloud": {
+      "architecture": "amd64",
+      "build_seconds": 72.7,
+      "how": "pull",
+      "id": "W-nextcloud",
+      "image": "nextcloud:latest@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f",
+      "image_id": "sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f",
+      "image_tar": "work/images/W-nextcloud.tar",
+      "image_tar_sha256": "01219a6befc75ae989d17c997a10ad4b105c902ad5061ff045fe931078ceb613",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "nextcloud@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f",
+        "p16/w-nextcloud@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f"
+      ],
+      "rootfs_tar": "work/rootfs/W-nextcloud.tar",
+      "rootfs_tar_sha256": "30cc7e1813dc5d710c9ab60ebba63babe41d3648421eb6f96f5f9d7d1045178d",
+      "scan_input": "work/images/W-nextcloud.tar",
+      "size_bytes": 516613100,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-nextcloud"
+    },
+    "W-rabbitmq": {
+      "architecture": "amd64",
+      "build_seconds": 20.7,
+      "how": "pull",
+      "id": "W-rabbitmq",
+      "image": "rabbitmq:latest@sha256:aa82e78ca0dfa59f4eeb9e8086ac7b5c8e0b31a7bb978d948c6d32756802fb27",
+      "image_id": "sha256:aa82e78ca0dfa59f4eeb9e8086ac7b5c8e0b31a7bb978d948c6d32756802fb27",
+      "image_tar": "work/images/W-rabbitmq.tar",
+      "image_tar_sha256": "c57788994c9b7391b74e763f6df2be9ca35e262f22896c0e8aba15eb06db797e",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "rabbitmq@sha256:aa82e78ca0dfa59f4eeb9e8086ac7b5c8e0b31a7bb978d948c6d32756802fb27",
+        "p16/w-rabbitmq@sha256:aa82e78ca0dfa59f4eeb9e8086ac7b5c8e0b31a7bb978d948c6d32756802fb27"
+      ],
+      "rootfs_tar": "work/rootfs/W-rabbitmq.tar",
+      "rootfs_tar_sha256": "7f52bece40a168e47fc14ef7774561a5119ffd4dbc6db978aeff98a04d2251af",
+      "scan_input": "work/images/W-rabbitmq.tar",
+      "size_bytes": 131237040,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-rabbitmq"
+    },
+    "W-redis": {
+      "architecture": "amd64",
+      "build_seconds": 10.3,
+      "how": "pull",
+      "id": "W-redis",
+      "image": "redis:latest@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed",
+      "image_id": "sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed",
+      "image_tar": "work/images/W-redis.tar",
+      "image_tar_sha256": "429023ddb2064d6fe94e22837293ae104eaf083d378c3533bee0579854eb8f1a",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "redis@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed",
+        "p16/w-redis@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed"
+      ],
+      "rootfs_tar": "work/rootfs/W-redis.tar",
+      "rootfs_tar_sha256": "97f04714a1b4519469e002a49355d5cd3a99fc1e91f70e6eb18846a96e448ef0",
+      "scan_input": "work/images/W-redis.tar",
+      "size_bytes": 58894953,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-redis"
+    },
+    "W-ruby": {
+      "architecture": "amd64",
+      "build_seconds": 58.4,
+      "how": "pull",
+      "id": "W-ruby",
+      "image": "ruby:latest@sha256:809c24829068d905f8bddfeea730e76f6ca8b5f676df13369657c43f72875661",
+      "image_id": "sha256:809c24829068d905f8bddfeea730e76f6ca8b5f676df13369657c43f72875661",
+      "image_tar": "work/images/W-ruby.tar",
+      "image_tar_sha256": "f64159013f731a998c1437619756f4394520cc118b31e747e8d1f5aefc66c581",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "ruby@sha256:809c24829068d905f8bddfeea730e76f6ca8b5f676df13369657c43f72875661",
+        "p16/w-ruby@sha256:809c24829068d905f8bddfeea730e76f6ca8b5f676df13369657c43f72875661"
+      ],
+      "rootfs_tar": "work/rootfs/W-ruby.tar",
+      "rootfs_tar_sha256": "5ab1d7ff13bfe2ef50eb31cf1fe3917ee50904d6c4f13451834299b5a6caf981",
+      "scan_input": "work/images/W-ruby.tar",
+      "size_bytes": 430134337,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-ruby"
+    },
+    "W-sonarqube": {
+      "architecture": "amd64",
+      "build_seconds": 65.7,
+      "how": "pull",
+      "id": "W-sonarqube",
+      "image": "sonarqube:latest@sha256:f5be5543cbce13bce24f394c7c2b226bc400d99d834d10cd9a714a32721318e2",
+      "image_id": "sha256:f5be5543cbce13bce24f394c7c2b226bc400d99d834d10cd9a714a32721318e2",
+      "image_tar": "work/images/W-sonarqube.tar",
+      "image_tar_sha256": "e04cbb5a81e8c39ac42aaae54a904ae4fb1a58fbe71286a45b13ff08e73d95fd",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "sonarqube@sha256:f5be5543cbce13bce24f394c7c2b226bc400d99d834d10cd9a714a32721318e2",
+        "p16/w-sonarqube@sha256:f5be5543cbce13bce24f394c7c2b226bc400d99d834d10cd9a714a32721318e2"
+      ],
+      "rootfs_tar": "work/rootfs/W-sonarqube.tar",
+      "rootfs_tar_sha256": "91b7ec4efce8d25db63fdcb693585f39fac072edc0d6dda0edf38c624053db7b",
+      "scan_input": "work/images/W-sonarqube.tar",
+      "size_bytes": 1063853888,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-sonarqube"
+    },
+    "W-spiped": {
+      "architecture": "amd64",
+      "build_seconds": 11.5,
+      "how": "pull",
+      "id": "W-spiped",
+      "image": "spiped:latest@sha256:e34a60f769d67d1d2ad70128a42df85216ea958ef8ea24fa97497923b8f180c2",
+      "image_id": "sha256:e34a60f769d67d1d2ad70128a42df85216ea958ef8ea24fa97497923b8f180c2",
+      "image_tar": "work/images/W-spiped.tar",
+      "image_tar_sha256": "99ef0f0bd6377f01e9159b4f56233ebaf3f95943eed3ee4fbe70b0c30411486e",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "spiped@sha256:e34a60f769d67d1d2ad70128a42df85216ea958ef8ea24fa97497923b8f180c2",
+        "p16/w-spiped@sha256:e34a60f769d67d1d2ad70128a42df85216ea958ef8ea24fa97497923b8f180c2"
+      ],
+      "rootfs_tar": "work/rootfs/W-spiped.tar",
+      "rootfs_tar_sha256": "39c205f5d3df92827fcb0e86b46d4fa5b717831d9235c98e77c3ad2bec2ab1f0",
+      "scan_input": "work/images/W-spiped.tar",
+      "size_bytes": 36907237,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-spiped"
+    },
+    "W-telegraf": {
+      "architecture": "amd64",
+      "build_seconds": 28.9,
+      "how": "pull",
+      "id": "W-telegraf",
+      "image": "telegraf:latest@sha256:ed12bf60e0d634c48d403ed02ae8b67fb3f885cbd939c4d4ba7ea05c05a4741a",
+      "image_id": "sha256:ed12bf60e0d634c48d403ed02ae8b67fb3f885cbd939c4d4ba7ea05c05a4741a",
+      "image_tar": "work/images/W-telegraf.tar",
+      "image_tar_sha256": "74aae148baa355c791048c18acc9d541a286287bd084c017921587305ebbf65c",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "telegraf@sha256:ed12bf60e0d634c48d403ed02ae8b67fb3f885cbd939c4d4ba7ea05c05a4741a",
+        "p16/w-telegraf@sha256:ed12bf60e0d634c48d403ed02ae8b67fb3f885cbd939c4d4ba7ea05c05a4741a"
+      ],
+      "rootfs_tar": "work/rootfs/W-telegraf.tar",
+      "rootfs_tar_sha256": "99b54a39ce8d09749770b652d2f86127a4b7d6ae87731ece9bd5bf2a3ec66470",
+      "scan_input": "work/images/W-telegraf.tar",
+      "size_bytes": 182817076,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-telegraf"
+    },
+    "W-traefik": {
+      "architecture": "amd64",
+      "build_seconds": 10.7,
+      "how": "pull",
+      "id": "W-traefik",
+      "image": "traefik:latest@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17",
+      "image_id": "sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17",
+      "image_tar": "work/images/W-traefik.tar",
+      "image_tar_sha256": "af321932d4fed25fd4a1e7afd226bbe92191cbe1c26190a93d263b3b9823c1ef",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "traefik@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17",
+        "p16/w-traefik@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17"
+      ],
+      "rootfs_tar": "work/rootfs/W-traefik.tar",
+      "rootfs_tar_sha256": "e2e26a9349c5b52485db7974abdd5511a5eca0e5ef55e53f4bf7570dfd2ac751",
+      "scan_input": "work/images/W-traefik.tar",
+      "size_bytes": 64244042,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-traefik"
+    },
+    "W-wordpress": {
+      "architecture": "amd64",
+      "build_seconds": 40.2,
+      "how": "pull",
+      "id": "W-wordpress",
+      "image": "wordpress:latest@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5",
+      "image_id": "sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5",
+      "image_tar": "work/images/W-wordpress.tar",
+      "image_tar_sha256": "fc88d59c4a495fa74e08ddf9b6d39dd99a3a7b86786670c799ea2cc5a89c0858",
+      "kind": "image",
+      "os": "linux",
+      "repo_digests": [
+        "wordpress@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5",
+        "p16/w-wordpress@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5"
+      ],
+      "rootfs_tar": "work/rootfs/W-wordpress.tar",
+      "rootfs_tar_sha256": "79e3189aa1e2b1ec445e33cda3635bba796d012fbb5cf9112c6ae9c2dcffb64d",
+      "scan_input": "work/images/W-wordpress.tar",
+      "size_bytes": 275404142,
+      "stage": "S3",
+      "status": "ok",
+      "subject": "sample-wordpress"
+    }
+  }
+}

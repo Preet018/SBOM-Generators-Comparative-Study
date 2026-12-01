@@ -1,0 +1,2623 @@
+{
+  "determinism": [],
+  "sboms": [
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 2,
+        "data": 3,
+        "file": 3670
+      },
+      "duplicates": 3,
+      "ecos": {
+        "pypi": 3,
+        "rpm": 138
+      },
+      "format": "cyclonedx",
+      "packages": 141,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-amazonlinux",
+      "tool": "cdxgen",
+      "unique_identities": 138,
+      "with_purl": 141,
+      "with_version": 141
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 102,
+        "document-subject": 1,
+        "software_File": 3670
+      },
+      "duplicates": 3,
+      "ecos": {
+        "generic": 3,
+        "pypi": 3,
+        "rpm": 138,
+        "unknown": 2
+      },
+      "format": "spdx",
+      "packages": 146,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-amazonlinux",
+      "tool": "cdxgen",
+      "unique_identities": 143,
+      "with_purl": 144,
+      "with_version": 146
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 121,
+        "file": 528
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 65,
+        "golang": 420,
+        "unknown": 1
+      },
+      "format": "cyclonedx",
+      "packages": 486,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-docker",
+      "tool": "cdxgen",
+      "unique_identities": 486,
+      "with_purl": 485,
+      "with_version": 486
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 48,
+        "document-subject": 1,
+        "software_File": 528
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 65,
+        "golang": 420,
+        "unknown": 122
+      },
+      "format": "spdx",
+      "packages": 607,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-docker",
+      "tool": "cdxgen",
+      "unique_identities": 607,
+      "with_purl": 485,
+      "with_version": 607
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 121,
+        "file": 273
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 43,
+        "npm": 1
+      },
+      "format": "cyclonedx",
+      "packages": 44,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-eclipse-mosquitto",
+      "tool": "cdxgen",
+      "unique_identities": 44,
+      "with_purl": 44,
+      "with_version": 44
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 30,
+        "document-subject": 1,
+        "software_File": 273
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 43,
+        "npm": 1,
+        "unknown": 121
+      },
+      "format": "spdx",
+      "packages": 165,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-eclipse-mosquitto",
+      "tool": "cdxgen",
+      "unique_identities": 165,
+      "with_purl": 44,
+      "with_version": 165
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 2737
+      },
+      "duplicates": 4,
+      "ecos": {
+        "rpm": 183
+      },
+      "format": "cyclonedx",
+      "packages": 183,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-fedora",
+      "tool": "cdxgen",
+      "unique_identities": 179,
+      "with_purl": 183,
+      "with_version": 183
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 141,
+        "document-subject": 1,
+        "software_File": 2737
+      },
+      "duplicates": 4,
+      "ecos": {
+        "rpm": 183
+      },
+      "format": "spdx",
+      "packages": 183,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-fedora",
+      "tool": "cdxgen",
+      "unique_identities": 179,
+      "with_purl": 183,
+      "with_version": 183
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 168,
+        "data": 2,
+        "file": 9232
+      },
+      "duplicates": 10,
+      "ecos": {
+        "deb": 290,
+        "golang": 62,
+        "npm": 1,
+        "unknown": 4
+      },
+      "format": "cyclonedx",
+      "packages": 357,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-golang",
+      "tool": "cdxgen",
+      "unique_identities": 347,
+      "with_purl": 353,
+      "with_version": 333
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 176,
+        "document-subject": 1,
+        "software_File": 9232
+      },
+      "duplicates": 10,
+      "ecos": {
+        "deb": 290,
+        "generic": 2,
+        "golang": 42,
+        "npm": 1,
+        "unknown": 170
+      },
+      "format": "spdx",
+      "packages": 505,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-golang",
+      "tool": "cdxgen",
+      "unique_identities": 495,
+      "with_purl": 335,
+      "with_version": 503
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 168,
+        "data": 2,
+        "file": 1733
+      },
+      "duplicates": 5,
+      "ecos": {
+        "deb": 122
+      },
+      "format": "cyclonedx",
+      "packages": 122,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-haproxy",
+      "tool": "cdxgen",
+      "unique_identities": 117,
+      "with_purl": 122,
+      "with_version": 122
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 62,
+        "document-subject": 1,
+        "software_File": 1733
+      },
+      "duplicates": 5,
+      "ecos": {
+        "deb": 122,
+        "generic": 2,
+        "unknown": 168
+      },
+      "format": "spdx",
+      "packages": 292,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-haproxy",
+      "tool": "cdxgen",
+      "unique_identities": 287,
+      "with_purl": 124,
+      "with_version": 292
+    },
+    {
+      "config": "default",
+      "dropped": {},
+      "duplicates": 0,
+      "ecos": {},
+      "format": "cyclonedx",
+      "packages": 0,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-hello-world",
+      "tool": "cdxgen",
+      "unique_identities": 0,
+      "with_purl": 0,
+      "with_version": 0
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {},
+      "format": "spdx",
+      "packages": 0,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-hello-world",
+      "tool": "cdxgen",
+      "unique_identities": 0,
+      "with_purl": 0,
+      "with_version": 0
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 168,
+        "data": 2,
+        "file": 1781
+      },
+      "duplicates": 6,
+      "ecos": {
+        "deb": 173
+      },
+      "format": "cyclonedx",
+      "packages": 173,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-httpd",
+      "tool": "cdxgen",
+      "unique_identities": 167,
+      "with_purl": 173,
+      "with_version": 173
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 89,
+        "document-subject": 1,
+        "software_File": 1781
+      },
+      "duplicates": 6,
+      "ecos": {
+        "deb": 173,
+        "generic": 2,
+        "unknown": 168
+      },
+      "format": "spdx",
+      "packages": 343,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-httpd",
+      "tool": "cdxgen",
+      "unique_identities": 337,
+      "with_purl": 175,
+      "with_version": 343
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 168,
+        "data": 2,
+        "file": 1741
+      },
+      "duplicates": 6,
+      "ecos": {
+        "deb": 183,
+        "golang": 277,
+        "unknown": 3
+      },
+      "format": "cyclonedx",
+      "packages": 463,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-influxdb",
+      "tool": "cdxgen",
+      "unique_identities": 457,
+      "with_purl": 460,
+      "with_version": 463
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 105,
+        "document-subject": 1,
+        "software_File": 1741
+      },
+      "duplicates": 6,
+      "ecos": {
+        "deb": 183,
+        "generic": 2,
+        "golang": 277,
+        "unknown": 171
+      },
+      "format": "spdx",
+      "packages": 633,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-influxdb",
+      "tool": "cdxgen",
+      "unique_identities": 627,
+      "with_purl": 462,
+      "with_version": 633
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 127,
+        "data": 2,
+        "file": 3559
+      },
+      "duplicates": 6,
+      "ecos": {
+        "deb": 179
+      },
+      "format": "cyclonedx",
+      "packages": 179,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-kong",
+      "tool": "cdxgen",
+      "unique_identities": 173,
+      "with_purl": 179,
+      "with_version": 179
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 99,
+        "document-subject": 1,
+        "software_File": 3559
+      },
+      "duplicates": 6,
+      "ecos": {
+        "deb": 179,
+        "generic": 2,
+        "unknown": 127
+      },
+      "format": "spdx",
+      "packages": 308,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-kong",
+      "tool": "cdxgen",
+      "unique_identities": 302,
+      "with_purl": 181,
+      "with_version": 308
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 20,
+        "data": 2,
+        "file": 1581
+      },
+      "duplicates": 5,
+      "ecos": {
+        "deb": 122
+      },
+      "format": "cyclonedx",
+      "packages": 122,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-memcached",
+      "tool": "cdxgen",
+      "unique_identities": 117,
+      "with_purl": 122,
+      "with_version": 122
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 61,
+        "document-subject": 1,
+        "software_File": 1581
+      },
+      "duplicates": 5,
+      "ecos": {
+        "deb": 122,
+        "generic": 2,
+        "unknown": 20
+      },
+      "format": "spdx",
+      "packages": 144,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-memcached",
+      "tool": "cdxgen",
+      "unique_identities": 139,
+      "with_purl": 124,
+      "with_version": 144
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 168,
+        "data": 2,
+        "file": 8870
+      },
+      "duplicates": 15,
+      "ecos": {
+        "composer": 255,
+        "deb": 407,
+        "npm": 16
+      },
+      "format": "cyclonedx",
+      "packages": 678,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-nextcloud",
+      "tool": "cdxgen",
+      "unique_identities": 663,
+      "with_purl": 678,
+      "with_version": 664
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 346,
+        "document-subject": 1,
+        "software_File": 8870
+      },
+      "duplicates": 15,
+      "ecos": {
+        "composer": 241,
+        "deb": 407,
+        "generic": 2,
+        "npm": 16,
+        "unknown": 168
+      },
+      "format": "spdx",
+      "packages": 834,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-nextcloud",
+      "tool": "cdxgen",
+      "unique_identities": 819,
+      "with_purl": 666,
+      "with_version": 833
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 127,
+        "data": 2,
+        "file": 4806
+      },
+      "duplicates": 5,
+      "ecos": {
+        "deb": 130,
+        "golang": 10,
+        "npm": 1,
+        "unknown": 1
+      },
+      "format": "cyclonedx",
+      "packages": 142,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-rabbitmq",
+      "tool": "cdxgen",
+      "unique_identities": 137,
+      "with_purl": 141,
+      "with_version": 142
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 68,
+        "document-subject": 1,
+        "software_File": 4806
+      },
+      "duplicates": 5,
+      "ecos": {
+        "deb": 130,
+        "generic": 2,
+        "golang": 10,
+        "npm": 1,
+        "unknown": 128
+      },
+      "format": "spdx",
+      "packages": 271,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-rabbitmq",
+      "tool": "cdxgen",
+      "unique_identities": 266,
+      "with_purl": 143,
+      "with_version": 271
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 20,
+        "data": 2,
+        "file": 1573
+      },
+      "duplicates": 5,
+      "ecos": {
+        "deb": 116
+      },
+      "format": "cyclonedx",
+      "packages": 116,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-redis",
+      "tool": "cdxgen",
+      "unique_identities": 111,
+      "with_purl": 116,
+      "with_version": 116
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 57,
+        "document-subject": 1,
+        "software_File": 1573
+      },
+      "duplicates": 5,
+      "ecos": {
+        "deb": 116,
+        "generic": 2,
+        "unknown": 20
+      },
+      "format": "spdx",
+      "packages": 138,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-redis",
+      "tool": "cdxgen",
+      "unique_identities": 133,
+      "with_purl": 118,
+      "with_version": 138
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 168,
+        "data": 2,
+        "file": 13284
+      },
+      "duplicates": 20,
+      "ecos": {
+        "deb": 609,
+        "gem": 86,
+        "generic": 4
+      },
+      "format": "cyclonedx",
+      "packages": 699,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-ruby",
+      "tool": "cdxgen",
+      "unique_identities": 679,
+      "with_purl": 699,
+      "with_version": 694
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 406,
+        "document-subject": 1,
+        "software_File": 13284
+      },
+      "duplicates": 20,
+      "ecos": {
+        "deb": 609,
+        "gem": 86,
+        "generic": 6,
+        "unknown": 168
+      },
+      "format": "spdx",
+      "packages": 869,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-ruby",
+      "tool": "cdxgen",
+      "unique_identities": 849,
+      "with_purl": 701,
+      "with_version": 864
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 127,
+        "data": 2,
+        "file": 2179
+      },
+      "duplicates": 6,
+      "ecos": {
+        "deb": 205,
+        "maven": 264
+      },
+      "format": "cyclonedx",
+      "packages": 469,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-sonarqube",
+      "tool": "cdxgen",
+      "unique_identities": 463,
+      "with_purl": 469,
+      "with_version": 469
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 121,
+        "document-subject": 1,
+        "software_File": 2179
+      },
+      "duplicates": 6,
+      "ecos": {
+        "deb": 205,
+        "generic": 2,
+        "maven": 264,
+        "unknown": 127
+      },
+      "format": "spdx",
+      "packages": 598,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-sonarqube",
+      "tool": "cdxgen",
+      "unique_identities": 592,
+      "with_purl": 471,
+      "with_version": 598
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 20,
+        "data": 2,
+        "file": 3536
+      },
+      "duplicates": 5,
+      "ecos": {
+        "deb": 126
+      },
+      "format": "cyclonedx",
+      "packages": 126,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-spiped",
+      "tool": "cdxgen",
+      "unique_identities": 121,
+      "with_purl": 126,
+      "with_version": 126
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 63,
+        "document-subject": 1,
+        "software_File": 3536
+      },
+      "duplicates": 5,
+      "ecos": {
+        "deb": 126,
+        "generic": 2,
+        "unknown": 20
+      },
+      "format": "spdx",
+      "packages": 148,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-spiped",
+      "tool": "cdxgen",
+      "unique_identities": 143,
+      "with_purl": 128,
+      "with_version": 148
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 168,
+        "data": 2,
+        "file": 4254
+      },
+      "duplicates": 10,
+      "ecos": {
+        "deb": 221,
+        "golang": 549,
+        "unknown": 1
+      },
+      "format": "cyclonedx",
+      "packages": 771,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-telegraf",
+      "tool": "cdxgen",
+      "unique_identities": 761,
+      "with_purl": 770,
+      "with_version": 771
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 125,
+        "document-subject": 1,
+        "software_File": 4254
+      },
+      "duplicates": 10,
+      "ecos": {
+        "deb": 221,
+        "generic": 2,
+        "golang": 549,
+        "unknown": 169
+      },
+      "format": "spdx",
+      "packages": 941,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-telegraf",
+      "tool": "cdxgen",
+      "unique_identities": 931,
+      "with_purl": 772,
+      "with_version": 941
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 121,
+        "file": 198
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 21,
+        "golang": 367,
+        "unknown": 1
+      },
+      "format": "cyclonedx",
+      "packages": 389,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-traefik",
+      "tool": "cdxgen",
+      "unique_identities": 389,
+      "with_purl": 388,
+      "with_version": 389
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 14,
+        "document-subject": 1,
+        "software_File": 198
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 21,
+        "golang": 367,
+        "unknown": 122
+      },
+      "format": "spdx",
+      "packages": 510,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-traefik",
+      "tool": "cdxgen",
+      "unique_identities": 510,
+      "with_purl": 388,
+      "with_version": 510
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "cryptographic-asset": 168,
+        "data": 2,
+        "file": 8533
+      },
+      "duplicates": 12,
+      "ecos": {
+        "deb": 375,
+        "npm": 1
+      },
+      "format": "cyclonedx",
+      "packages": 376,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-wordpress",
+      "tool": "cdxgen",
+      "unique_identities": 364,
+      "with_purl": 376,
+      "with_version": 376
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "Relationship": 221,
+        "document-subject": 1,
+        "software_File": 8533
+      },
+      "duplicates": 12,
+      "ecos": {
+        "deb": 375,
+        "generic": 2,
+        "npm": 1,
+        "unknown": 168
+      },
+      "format": "spdx",
+      "packages": 546,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-3.0.1",
+      "target": "W-wordpress",
+      "tool": "cdxgen",
+      "unique_identities": 534,
+      "with_purl": 378,
+      "with_version": 546
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 6327,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "pypi": 3,
+        "rpm": 106
+      },
+      "format": "cyclonedx",
+      "packages": 109,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-amazonlinux",
+      "tool": "syft",
+      "unique_identities": 109,
+      "with_purl": 109,
+      "with_version": 109
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "pypi": 3,
+        "rpm": 106
+      },
+      "format": "spdx",
+      "packages": 109,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-amazonlinux",
+      "tool": "syft",
+      "unique_identities": 109,
+      "with_purl": 109,
+      "with_version": 109
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 548,
+        "operating-system": 1
+      },
+      "duplicates": 317,
+      "ecos": {
+        "apk": 53,
+        "golang": 739
+      },
+      "format": "cyclonedx",
+      "packages": 792,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-docker",
+      "tool": "syft",
+      "unique_identities": 475,
+      "with_purl": 792,
+      "with_version": 791
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 317,
+      "ecos": {
+        "apk": 53,
+        "golang": 739
+      },
+      "format": "spdx",
+      "packages": 792,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-docker",
+      "tool": "syft",
+      "unique_identities": 475,
+      "with_purl": 792,
+      "with_version": 791
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 868,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 35
+      },
+      "format": "cyclonedx",
+      "packages": 35,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-eclipse-mosquitto",
+      "tool": "syft",
+      "unique_identities": 35,
+      "with_purl": 35,
+      "with_version": 35
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 35
+      },
+      "format": "spdx",
+      "packages": 35,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-eclipse-mosquitto",
+      "tool": "syft",
+      "unique_identities": 35,
+      "with_purl": 35,
+      "with_version": 35
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 4871,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "rpm": 149
+      },
+      "format": "cyclonedx",
+      "packages": 149,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-fedora",
+      "tool": "syft",
+      "unique_identities": 149,
+      "with_purl": 149,
+      "with_version": 149
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "rpm": 149
+      },
+      "format": "spdx",
+      "packages": 149,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-fedora",
+      "tool": "syft",
+      "unique_identities": 149,
+      "with_purl": 149,
+      "with_version": 149
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 13655,
+        "operating-system": 1
+      },
+      "duplicates": 9,
+      "ecos": {
+        "deb": 207,
+        "generic": 1,
+        "golang": 20,
+        "pypi": 1
+      },
+      "format": "cyclonedx",
+      "packages": 229,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-golang",
+      "tool": "syft",
+      "unique_identities": 220,
+      "with_purl": 229,
+      "with_version": 219
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 9,
+      "ecos": {
+        "deb": 207,
+        "generic": 1,
+        "golang": 20,
+        "pypi": 1
+      },
+      "format": "spdx",
+      "packages": 229,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-golang",
+      "tool": "syft",
+      "unique_identities": 220,
+      "with_purl": 229,
+      "with_version": 219
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 2622,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 83,
+        "generic": 1
+      },
+      "format": "cyclonedx",
+      "packages": 84,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-haproxy",
+      "tool": "syft",
+      "unique_identities": 84,
+      "with_purl": 84,
+      "with_version": 84
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 83,
+        "generic": 1
+      },
+      "format": "spdx",
+      "packages": 84,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-haproxy",
+      "tool": "syft",
+      "unique_identities": 84,
+      "with_purl": 84,
+      "with_version": 84
+    },
+    {
+      "config": "default",
+      "dropped": {},
+      "duplicates": 0,
+      "ecos": {},
+      "format": "cyclonedx",
+      "packages": 0,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-hello-world",
+      "tool": "syft",
+      "unique_identities": 0,
+      "with_purl": 0,
+      "with_version": 0
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {},
+      "format": "spdx",
+      "packages": 0,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-hello-world",
+      "tool": "syft",
+      "unique_identities": 0,
+      "with_purl": 0,
+      "with_version": 0
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 2722,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 112,
+        "generic": 1
+      },
+      "format": "cyclonedx",
+      "packages": 113,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-httpd",
+      "tool": "syft",
+      "unique_identities": 113,
+      "with_purl": 113,
+      "with_version": 113
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 112,
+        "generic": 1
+      },
+      "format": "spdx",
+      "packages": 113,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-httpd",
+      "tool": "syft",
+      "unique_identities": 113,
+      "with_purl": 113,
+      "with_version": 113
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 3352,
+        "operating-system": 1
+      },
+      "duplicates": 11,
+      "ecos": {
+        "deb": 124,
+        "golang": 291
+      },
+      "format": "cyclonedx",
+      "packages": 415,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-influxdb",
+      "tool": "syft",
+      "unique_identities": 404,
+      "with_purl": 415,
+      "with_version": 415
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 11,
+      "ecos": {
+        "deb": 124,
+        "golang": 291
+      },
+      "format": "spdx",
+      "packages": 415,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-influxdb",
+      "tool": "syft",
+      "unique_identities": 404,
+      "with_purl": 415,
+      "with_version": 415
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 7117,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 122,
+        "luarocks": 45
+      },
+      "format": "cyclonedx",
+      "packages": 167,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-kong",
+      "tool": "syft",
+      "unique_identities": 167,
+      "with_purl": 167,
+      "with_version": 167
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 122,
+        "luarocks": 45
+      },
+      "format": "spdx",
+      "packages": 167,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-kong",
+      "tool": "syft",
+      "unique_identities": 167,
+      "with_purl": 167,
+      "with_version": 167
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 2455,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 82,
+        "generic": 1
+      },
+      "format": "cyclonedx",
+      "packages": 83,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-memcached",
+      "tool": "syft",
+      "unique_identities": 83,
+      "with_purl": 83,
+      "with_version": 83
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 82,
+        "generic": 1
+      },
+      "format": "spdx",
+      "packages": 83,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-memcached",
+      "tool": "syft",
+      "unique_identities": 83,
+      "with_purl": 83,
+      "with_version": 83
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 10899,
+        "operating-system": 1
+      },
+      "duplicates": 13,
+      "ecos": {
+        "composer": 138,
+        "deb": 283,
+        "generic": 15,
+        "npm": 16,
+        "pear": 10,
+        "pypi": 1,
+        "unknown": 2
+      },
+      "format": "cyclonedx",
+      "packages": 465,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-nextcloud",
+      "tool": "syft",
+      "unique_identities": 452,
+      "with_purl": 463,
+      "with_version": 465
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 13,
+      "ecos": {
+        "composer": 138,
+        "deb": 283,
+        "generic": 15,
+        "npm": 16,
+        "pear": 10,
+        "pypi": 1,
+        "unknown": 2
+      },
+      "format": "spdx",
+      "packages": 465,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-nextcloud",
+      "tool": "syft",
+      "unique_identities": 452,
+      "with_purl": 463,
+      "with_version": 465
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 5944,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 92,
+        "generic": 2,
+        "golang": 13
+      },
+      "format": "cyclonedx",
+      "packages": 107,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-rabbitmq",
+      "tool": "syft",
+      "unique_identities": 107,
+      "with_purl": 107,
+      "with_version": 106
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 92,
+        "generic": 2,
+        "golang": 13
+      },
+      "format": "spdx",
+      "packages": 107,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-rabbitmq",
+      "tool": "syft",
+      "unique_identities": 107,
+      "with_purl": 107,
+      "with_version": 106
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 2437,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 78,
+        "generic": 1
+      },
+      "format": "cyclonedx",
+      "packages": 79,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-redis",
+      "tool": "syft",
+      "unique_identities": 79,
+      "with_purl": 79,
+      "with_version": 79
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 78,
+        "generic": 1
+      },
+      "format": "spdx",
+      "packages": 79,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-redis",
+      "tool": "syft",
+      "unique_identities": 79,
+      "with_purl": 79,
+      "with_version": 79
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 21005,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 455,
+        "gem": 84,
+        "generic": 1,
+        "pypi": 2
+      },
+      "format": "cyclonedx",
+      "packages": 542,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-ruby",
+      "tool": "syft",
+      "unique_identities": 542,
+      "with_purl": 542,
+      "with_version": 542
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 455,
+        "gem": 84,
+        "generic": 1,
+        "pypi": 2
+      },
+      "format": "spdx",
+      "packages": 542,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-ruby",
+      "tool": "syft",
+      "unique_identities": 542,
+      "with_purl": 542,
+      "with_version": 542
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 4501,
+        "operating-system": 1
+      },
+      "duplicates": 191,
+      "ecos": {
+        "deb": 145,
+        "generic": 1,
+        "maven": 799,
+        "unknown": 3
+      },
+      "format": "cyclonedx",
+      "packages": 948,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-sonarqube",
+      "tool": "syft",
+      "unique_identities": 757,
+      "with_purl": 945,
+      "with_version": 945
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 191,
+      "ecos": {
+        "deb": 145,
+        "generic": 1,
+        "maven": 799,
+        "unknown": 3
+      },
+      "format": "spdx",
+      "packages": 948,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-sonarqube",
+      "tool": "syft",
+      "unique_identities": 757,
+      "with_purl": 945,
+      "with_version": 945
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 4508,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 85
+      },
+      "format": "cyclonedx",
+      "packages": 85,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-spiped",
+      "tool": "syft",
+      "unique_identities": 85,
+      "with_purl": 85,
+      "with_version": 85
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 85
+      },
+      "format": "spdx",
+      "packages": 85,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-spiped",
+      "tool": "syft",
+      "unique_identities": 85,
+      "with_purl": 85,
+      "with_version": 85
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 8044,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 150,
+        "golang": 550
+      },
+      "format": "cyclonedx",
+      "packages": 700,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-telegraf",
+      "tool": "syft",
+      "unique_identities": 700,
+      "with_purl": 700,
+      "with_version": 700
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 150,
+        "golang": 550
+      },
+      "format": "spdx",
+      "packages": 700,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-telegraf",
+      "tool": "syft",
+      "unique_identities": 700,
+      "with_purl": 700,
+      "with_version": 700
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 806,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 18,
+        "golang": 369
+      },
+      "format": "cyclonedx",
+      "packages": 387,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-traefik",
+      "tool": "syft",
+      "unique_identities": 387,
+      "with_purl": 387,
+      "with_version": 386
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 18,
+        "golang": 369
+      },
+      "format": "spdx",
+      "packages": 387,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-traefik",
+      "tool": "syft",
+      "unique_identities": 387,
+      "with_purl": 387,
+      "with_version": 386
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "file": 10446,
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 255,
+        "generic": 10,
+        "npm": 1,
+        "pear": 6,
+        "unknown": 1
+      },
+      "format": "cyclonedx",
+      "packages": 273,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-wordpress",
+      "tool": "syft",
+      "unique_identities": 273,
+      "with_purl": 272,
+      "with_version": 273
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 255,
+        "generic": 10,
+        "npm": 1,
+        "pear": 6,
+        "unknown": 1
+      },
+      "format": "spdx",
+      "packages": 273,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-wordpress",
+      "tool": "syft",
+      "unique_identities": 273,
+      "with_purl": 272,
+      "with_version": 273
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "rpm": 106
+      },
+      "format": "cyclonedx",
+      "packages": 106,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-amazonlinux",
+      "tool": "trivy",
+      "unique_identities": 106,
+      "with_purl": 106,
+      "with_version": 106
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "rpm": 106
+      },
+      "format": "spdx",
+      "packages": 106,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-amazonlinux",
+      "tool": "trivy",
+      "unique_identities": 106,
+      "with_purl": 106,
+      "with_version": 106
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1,
+        "trivy-aggregation-node": 8
+      },
+      "duplicates": 317,
+      "ecos": {
+        "apk": 53,
+        "golang": 738
+      },
+      "format": "cyclonedx",
+      "packages": 791,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-docker",
+      "tool": "trivy",
+      "unique_identities": 474,
+      "with_purl": 791,
+      "with_version": 791
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1,
+        "trivy-aggregation-node": 8
+      },
+      "duplicates": 317,
+      "ecos": {
+        "apk": 53,
+        "golang": 738
+      },
+      "format": "spdx",
+      "packages": 791,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-docker",
+      "tool": "trivy",
+      "unique_identities": 474,
+      "with_purl": 791,
+      "with_version": 791
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 35
+      },
+      "format": "cyclonedx",
+      "packages": 35,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-eclipse-mosquitto",
+      "tool": "trivy",
+      "unique_identities": 35,
+      "with_purl": 35,
+      "with_version": 35
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 35
+      },
+      "format": "spdx",
+      "packages": 35,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-eclipse-mosquitto",
+      "tool": "trivy",
+      "unique_identities": 35,
+      "with_purl": 35,
+      "with_version": 35
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "rpm": 149
+      },
+      "format": "cyclonedx",
+      "packages": 149,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-fedora",
+      "tool": "trivy",
+      "unique_identities": 149,
+      "with_purl": 149,
+      "with_version": 149
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "rpm": 149
+      },
+      "format": "spdx",
+      "packages": 149,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-fedora",
+      "tool": "trivy",
+      "unique_identities": 149,
+      "with_purl": 149,
+      "with_version": 149
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1,
+        "trivy-aggregation-node": 10
+      },
+      "duplicates": 9,
+      "ecos": {
+        "deb": 207,
+        "golang": 10
+      },
+      "format": "cyclonedx",
+      "packages": 217,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-golang",
+      "tool": "trivy",
+      "unique_identities": 208,
+      "with_purl": 217,
+      "with_version": 217
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1,
+        "trivy-aggregation-node": 10
+      },
+      "duplicates": 9,
+      "ecos": {
+        "deb": 207,
+        "golang": 10
+      },
+      "format": "spdx",
+      "packages": 217,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-golang",
+      "tool": "trivy",
+      "unique_identities": 208,
+      "with_purl": 217,
+      "with_version": 217
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 83
+      },
+      "format": "cyclonedx",
+      "packages": 83,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-haproxy",
+      "tool": "trivy",
+      "unique_identities": 83,
+      "with_purl": 83,
+      "with_version": 83
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 83
+      },
+      "format": "spdx",
+      "packages": 83,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-haproxy",
+      "tool": "trivy",
+      "unique_identities": 83,
+      "with_purl": 83,
+      "with_version": 83
+    },
+    {
+      "config": "default",
+      "dropped": {},
+      "duplicates": 0,
+      "ecos": {},
+      "format": "cyclonedx",
+      "packages": 0,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-hello-world",
+      "tool": "trivy",
+      "unique_identities": 0,
+      "with_purl": 0,
+      "with_version": 0
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1
+      },
+      "duplicates": 0,
+      "ecos": {},
+      "format": "spdx",
+      "packages": 0,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-hello-world",
+      "tool": "trivy",
+      "unique_identities": 0,
+      "with_purl": 0,
+      "with_version": 0
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 112
+      },
+      "format": "cyclonedx",
+      "packages": 112,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-httpd",
+      "tool": "trivy",
+      "unique_identities": 112,
+      "with_purl": 112,
+      "with_version": 112
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 112
+      },
+      "format": "spdx",
+      "packages": 112,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-httpd",
+      "tool": "trivy",
+      "unique_identities": 112,
+      "with_purl": 112,
+      "with_version": 112
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1,
+        "trivy-aggregation-node": 3
+      },
+      "duplicates": 11,
+      "ecos": {
+        "deb": 124,
+        "golang": 291
+      },
+      "format": "cyclonedx",
+      "packages": 415,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-influxdb",
+      "tool": "trivy",
+      "unique_identities": 404,
+      "with_purl": 415,
+      "with_version": 415
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1,
+        "trivy-aggregation-node": 3
+      },
+      "duplicates": 11,
+      "ecos": {
+        "deb": 124,
+        "golang": 291
+      },
+      "format": "spdx",
+      "packages": 415,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-influxdb",
+      "tool": "trivy",
+      "unique_identities": 404,
+      "with_purl": 415,
+      "with_version": 415
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 122
+      },
+      "format": "cyclonedx",
+      "packages": 122,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-kong",
+      "tool": "trivy",
+      "unique_identities": 122,
+      "with_purl": 122,
+      "with_version": 122
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 122
+      },
+      "format": "spdx",
+      "packages": 122,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-kong",
+      "tool": "trivy",
+      "unique_identities": 122,
+      "with_purl": 122,
+      "with_version": 122
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 82
+      },
+      "format": "cyclonedx",
+      "packages": 82,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-memcached",
+      "tool": "trivy",
+      "unique_identities": 82,
+      "with_purl": 82,
+      "with_version": 82
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 82
+      },
+      "format": "spdx",
+      "packages": 82,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-memcached",
+      "tool": "trivy",
+      "unique_identities": 82,
+      "with_purl": 82,
+      "with_version": 82
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1,
+        "trivy-aggregation-node": 5
+      },
+      "duplicates": 12,
+      "ecos": {
+        "composer": 138,
+        "deb": 283,
+        "npm": 16
+      },
+      "format": "cyclonedx",
+      "packages": 437,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-nextcloud",
+      "tool": "trivy",
+      "unique_identities": 425,
+      "with_purl": 437,
+      "with_version": 437
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1,
+        "trivy-aggregation-node": 5
+      },
+      "duplicates": 12,
+      "ecos": {
+        "composer": 138,
+        "deb": 283,
+        "npm": 16
+      },
+      "format": "spdx",
+      "packages": 437,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-nextcloud",
+      "tool": "trivy",
+      "unique_identities": 425,
+      "with_purl": 437,
+      "with_version": 437
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1,
+        "trivy-aggregation-node": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 92,
+        "golang": 11
+      },
+      "format": "cyclonedx",
+      "packages": 103,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-rabbitmq",
+      "tool": "trivy",
+      "unique_identities": 103,
+      "with_purl": 103,
+      "with_version": 103
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1,
+        "trivy-aggregation-node": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 92,
+        "golang": 11
+      },
+      "format": "spdx",
+      "packages": 103,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-rabbitmq",
+      "tool": "trivy",
+      "unique_identities": 103,
+      "with_purl": 103,
+      "with_version": 103
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 78
+      },
+      "format": "cyclonedx",
+      "packages": 78,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-redis",
+      "tool": "trivy",
+      "unique_identities": 78,
+      "with_purl": 78,
+      "with_version": 78
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 78
+      },
+      "format": "spdx",
+      "packages": 78,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-redis",
+      "tool": "trivy",
+      "unique_identities": 78,
+      "with_purl": 78,
+      "with_version": 78
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 455,
+        "gem": 84
+      },
+      "format": "cyclonedx",
+      "packages": 539,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-ruby",
+      "tool": "trivy",
+      "unique_identities": 539,
+      "with_purl": 539,
+      "with_version": 539
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 455,
+        "gem": 84
+      },
+      "format": "spdx",
+      "packages": 539,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-ruby",
+      "tool": "trivy",
+      "unique_identities": 539,
+      "with_purl": 539,
+      "with_version": 539
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 85
+      },
+      "format": "cyclonedx",
+      "packages": 85,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-spiped",
+      "tool": "trivy",
+      "unique_identities": 85,
+      "with_purl": 85,
+      "with_version": 85
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 85
+      },
+      "format": "spdx",
+      "packages": 85,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-spiped",
+      "tool": "trivy",
+      "unique_identities": 85,
+      "with_purl": 85,
+      "with_version": 85
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1,
+        "trivy-aggregation-node": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 150,
+        "golang": 550
+      },
+      "format": "cyclonedx",
+      "packages": 700,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-telegraf",
+      "tool": "trivy",
+      "unique_identities": 700,
+      "with_purl": 700,
+      "with_version": 700
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1,
+        "trivy-aggregation-node": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 150,
+        "golang": 550
+      },
+      "format": "spdx",
+      "packages": 700,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-telegraf",
+      "tool": "trivy",
+      "unique_identities": 700,
+      "with_purl": 700,
+      "with_version": 700
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1,
+        "trivy-aggregation-node": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 18,
+        "golang": 368,
+        "unknown": 1
+      },
+      "format": "cyclonedx",
+      "packages": 387,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-traefik",
+      "tool": "trivy",
+      "unique_identities": 387,
+      "with_purl": 386,
+      "with_version": 386
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1,
+        "trivy-aggregation-node": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "apk": 18,
+        "golang": 368,
+        "unknown": 1
+      },
+      "format": "spdx",
+      "packages": 387,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-traefik",
+      "tool": "trivy",
+      "unique_identities": 387,
+      "with_purl": 386,
+      "with_version": 386
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "operating-system": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 255,
+        "npm": 1
+      },
+      "format": "cyclonedx",
+      "packages": 256,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "1.7",
+      "target": "W-wordpress",
+      "tool": "trivy",
+      "unique_identities": 256,
+      "with_purl": 256,
+      "with_version": 256
+    },
+    {
+      "config": "default",
+      "dropped": {
+        "document-subject": 1,
+        "purpose:OPERATING-SYSTEM": 1
+      },
+      "duplicates": 0,
+      "ecos": {
+        "deb": 255,
+        "npm": 1
+      },
+      "format": "spdx",
+      "packages": 256,
+      "parse_ok": true,
+      "rep": 1,
+      "spec": "SPDX-2.3",
+      "target": "W-wordpress",
+      "tool": "trivy",
+      "unique_identities": 256,
+      "with_purl": 256,
+      "with_version": 256
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+sbom,cdxgen,cdxgen,syft,syft,trivy,trivy
+scanner,grype,trivy,grype,trivy,grype,trivy
+mechanism,,,,,,
+go-module-in-binary,60,102,0,0,60,60
+manual-copy,0,0,1,1,0,0
+os-pm,8488,10510,0,9337,8057,0

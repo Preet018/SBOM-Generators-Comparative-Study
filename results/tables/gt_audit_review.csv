@@ -1,7 +1,7 @@
 id,verdict,note
 A102,correct,Static musl: build record work/buildinfo/tcp-server/musl-version.txt = musl-1.2.5-r13; binary is statically linked (no ELF interpreter).
 A105,correct,Vendored cJSON: build recipe downloads tag v1.7.18 (variants/tcp-server/Dockerfile); binary contains 162 cJSON_ symbols.
-B060,wrong,"GT convention issue: GT took the main-module version from Go build info (pseudo-version +dirty); the binary was built with ldflags version 3.16.0, so the tool's 3.16.0 is the correct release version. Scorer too strict."
+B060,correct,"Convention difference, GT correct: a pkg:golang version is the Go module version, which the build info records as a pseudo-version (dirty tree); Syft reports it. This tool reports the product release version 3.16.0, injected with -ldflags (github.com/prometheus/common/version.Version), which is not a module version (Prometheus 3.x is published as module v0.3xx). Lenient match is right."
 B061,correct,Same component named without a version (or with a different ecosystem); lenient match is right.
 B062,correct,"Same artifact and version, wrong Maven group in the tool record (pkg:maven/org/hibernate-models); GT group confirmed by the build's dependency list or Maven Central. Lenient match is right."
 B063,correct,"Same artifact and version, wrong Maven group in the tool record (pkg:maven/org/hibernate-models); GT group confirmed by the build's dependency list or Maven Central. Lenient match is right."
@@ -37,7 +37,7 @@ B092,correct,"Same artifact and version, wrong Maven group in the tool record (p
 B093,correct,"Same artifact and version, wrong Maven group in the tool record (pkg:maven/spring-boot-servlet/spring-boot-servlet); GT group confirmed by the build's dependency list or Maven Central. Lenient match is right."
 B094,correct,"Same artifact and version, wrong Maven group in the tool record (pkg:maven/org.hibernate/hibernate-graalvm); GT group confirmed by the build's dependency list or Maven Central. Lenient match is right."
 B095,correct,Tool reports a VCS pseudo-version derived from build info; the release is v4.44.3 (downloaded release asset). Version mismatch is right.
-B096,wrong,"GT convention issue: GT took the main-module version from Go build info (pseudo-version +dirty); the binary was built with ldflags version 3.16.0, so the tool's 3.16.0 is the correct release version. Scorer too strict."
+B096,correct,"Convention difference, GT correct: a pkg:golang version is the Go module version, which the build info records as a pseudo-version (dirty tree); Syft reports it. This tool reports the product release version 3.16.0, injected with -ldflags (github.com/prometheus/common/version.Version), which is not a module version (Prometheus 3.x is published as module v0.3xx). Lenient match is right."
 B097,correct,"Rust binary distributed as a PyPI package (installed by uv/pip); the tool reports it as a cargo package with the same name and version. Same software, different package type: lenient match is right."
 B098,correct,"Rust binary distributed as a PyPI package (installed by uv/pip); the tool reports it as a cargo package with the same name and version. Same software, different package type: lenient match is right."
 B099,correct,"Same artifact and version, wrong Maven group in the tool record (pkg:maven/org.hibernate/hibernate-core); GT group confirmed by the build's dependency list or Maven Central. Lenient match is right."

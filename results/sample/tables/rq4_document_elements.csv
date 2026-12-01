@@ -1,0 +1,4 @@
+tool,timestamp,tool_name,author,supplier_doc,dependency_graph,lifecycle_phase
+syft,1.0,1.0,0.0,0.0,0.95,0.0
+trivy,1.0,1.0,0.0,0.0,0.9473684210526315,0.0
+cdxgen,1.0,1.0,1.0,0.0,0.95,1.0

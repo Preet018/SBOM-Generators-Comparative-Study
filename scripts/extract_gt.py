@@ -37,7 +37,7 @@ from pathlib import Path
 
 from packageurl import PackageURL
 
-from common import (BUILDINFO_DIR, IMAGES_DIR, ROOT, ROOTFS_DIR, WORK, load_catalog, log, plain, scan_path,
+from common import (BUILDINFO_DIR, IMAGES_DIR, RESULTS_DIR, ROOT, ROOTFS_DIR, WORK, load_catalog, log, plain, scan_path,
                     write_json)
 from fsutil import Rootfs, elf_info, go_buildinfo, image_env
 
@@ -591,7 +591,7 @@ def public_java_ids() -> dict[str, dict]:
     resolve_public_java.py: candidates from the image's own build, confirmed by the repository's published SHA-1)."""
     global _PUBLIC_IDS
     if _PUBLIC_IDS is None:
-        f = ROOT / "results" / "public_java_ids.json"
+        f = RESULTS_DIR / "public_java_ids.json"
         _PUBLIC_IDS = json.loads(f.read_text(encoding="utf-8"))["by_sha1"] if f.exists() else {}
     return _PUBLIC_IDS
 
@@ -744,7 +744,7 @@ def jar_identity(data: bytes, fname: str, public: bool = False) -> tuple[list[di
 
 def add_jar(gt: GT, data: bytes, path: str, mechanism: str, tier: str = "primary", depth: int = 0):
     fname = Path(path).name
-    public = gt.target["id"].startswith("X-")
+    public = gt.target["id"].startswith(("X-", "W-"))   # public images: screened (X) and sampled (W)
     others, main = jar_identity(data, fname, public)
     if main.get("unresolved") and tier == "primary":
         # pom-less JAR whose identity no repository confirms (Quarkus build products, a renamed CLI jar):
@@ -857,8 +857,16 @@ def add_go_binaries(gt: GT, fs: Rootfs, owners: dict[str, str]):
                    mechanism=main_mech, evidence="Go build info (main module)", path=path,
                    alt_names=[Path(path).name])
         for d in info["deps"]:
-            gt.add("golang", d["path"], None if d["version"] == "(devel)" else d["version"],
-                   mechanism="go-module-in-binary", evidence="Go build info (dep)", path=path)
+            rep = d.get("replaced_by")
+            if rep and rep.startswith((".", "/")):
+                # `replace` with a local directory: that code belongs to the main module, not a separate component
+                gt.add("golang", d["path"], None, mechanism="go-module-in-binary", tier="secondary", path=path,
+                       evidence=f"Go build info (dep replaced by local directory {rep})")
+                continue
+            # `replace` with another module (a fork): the code compiled in is the replacement module at its version
+            gt.add("golang", rep or d["path"], None if d["version"] == "(devel)" else d["version"],
+                   mechanism="go-module-in-binary", path=path, alt_names=[d["path"]] if rep else (),
+                   evidence=f"Go build info (dep, replaces {d['path']})" if rep else "Go build info (dep)")
         gt.add("golang", "stdlib", info["go_version"], mechanism="go-module-in-binary", evidence="Go build info (toolchain)",
                path=path, alt_names=["stdlib", "go"])
 
@@ -935,7 +943,7 @@ def image_gt(gt: GT, target: dict):
     add_java_image(gt, fs, owners)
     add_runtimes(gt, fs, env, owners)
     add_go_binaries(gt, fs, owners)
-    if tid.startswith("X-"):
+    if tid.startswith(("X-", "W-")):
         add_unpackaged_busybox(gt, fs, owners)
         add_npm_roots(gt, fs)
     if tid == "N-S3-nginx":
