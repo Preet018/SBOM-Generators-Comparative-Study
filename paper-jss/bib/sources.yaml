@@ -1,0 +1,350 @@
+# Bibliography sources. scripts/build_bib.py turns this file into paper/references.bib.
+# Bibliographic data is never typed by hand where an authoritative record exists:
+#   doi:    metadata fetched from Crossref (api.crossref.org/works/<doi>)
+#   arxiv:  metadata fetched from the arXiv API (export.arxiv.org)
+#   manual: standards, reports, software and web pages without a DOI; fields below, checked against the
+#           official page (url) on the date given in `checked`.
+# Every record is checked against `title`: the fetched title must match it, or the build fails.
+# `for` says what the paper uses the work for (to keep every citation purposeful).
+
+# ---------------------------------------------------------------- SBOM generator evaluations
+- key: balliu2023challenges
+  doi: 10.1109/msec.2023.3302956
+  title: "Challenges of Producing Software Bill of Materials for Java"
+  for: "Java/Maven source projects, six generators incl. cdxgen; precision/recall vs mvn dependency:tree"
+- key: yu2024correctness
+  doi: 10.1109/dsn58291.2024.00018
+  title: "On the Correctness of Metadata-Based SBOM Generation: A Differential Analysis Approach"
+  for: "differential analysis of Syft/Trivy/sbom-tool/GitHub on source repos; parser confusion"
+- key: rabbi2024microscope
+  doi: 10.1145/3605098.3635927
+  title: "SBOM Generation Tools Under Microscope: A Focus on The npm Ecosystem"
+  for: "npm generator comparison"
+- key: cofano2024python
+  doi: 10.1109/trustcom63139.2024.00077
+  title: "SBOM Generation Tools in the Python Ecosystem: an In-Detail Analysis"
+  for: "Python generator comparison (TrustCom 2024; also arXiv 2409.01214)"
+- key: benedetti2024impact
+  arxiv: "2409.06390"
+  title: "The Impact of SBOM Generators on Vulnerability Assessment in Python: A Comparison and a Novel Approach"
+  for: "generator choice changes Python vulnerability results"
+- key: odonoghue2024impacts
+  doi: 10.1145/3689944.3696164
+  title: "Impacts of Software Bill of Materials (SBOM) Generation on Vulnerability Detection"
+  # Crossref record inconsistent: published-print 2023-11-19 but published-online 2024-11-19, event CCS '24,
+  # volume "Proceedings of the 2024 Workshop on ... (SCORED)". The workshop took place in 2024.
+  year: 2024
+  for: "Syft vs Trivy on Docker Hub images without ground truth; scanner-SBOM vendor pairing (RQ5 related)"
+- key: manzimuneza2025compliance
+  doi: 10.1109/saner-c66551.2025.00019
+  title: "SBOM Generation Tools and Formats Affect Compliance with US Standard"
+  for: "NTIA field presence by tool x format on images"
+- key: bufalino2025sbomproof
+  arxiv: "2510.05798"
+  title: "SBOMproof: Beyond Alleged SBOM Compliance for Supply Chain Security of Container Images"
+  for: "OS-package identity in image SBOMs (closest image study; OS layer only)"
+- key: kawaguchi2024manual
+  doi: 10.58346/jisis.2024.i3.011
+  title: "Understanding the Effectiveness of SBOM Generation Tools for Manually Installed Packages in Docker Containers"
+  for: "manually installed software in images"
+- key: zhou2026reality
+  doi: 10.1145/3800506.3803490
+  title: "A Reality Check on SBOM-based Vulnerability Management: An Empirical Study and A Path Forward"
+  for: "lockfile-based SBOM accuracy and scanner false positives"
+- key: wu2026java
+  doi: 10.1145/3766073
+  title: "More than Meets the Eye: On Evaluating SBOM Tools in Java"
+  for: "Java/Maven source evaluation incl. Syft, Trivy, cdxgen"
+- key: wang2026adherence
+  doi: 10.1145/3788692
+  title: "A Large Scale Empirical Analysis on the Adherence Gap between Standards and Tools in SBOM"
+  for: "standards vs tools, longitudinal; license accuracy"
+- key: prado2026mindthegap
+  arxiv: "2609.19920"
+  title: "Mind the Gap: How SBOM Specification Ambiguities Lead to Divergent Software Bills of Materials"
+  title_match: prefix
+  for: "closest work: same three tools, JS/Rust source repos; field presence not correctness"
+- key: reichmann2026poking
+  arxiv: "2606.02442"
+  title: "Poking Around in the Dark: Why a Shared Understanding of Components Matters"
+  for: "component inclusion mechanisms (source level)"
+- key: halbritter2024accuracy
+  doi: 10.1145/3664476.3670926
+  title: "Accuracy Evaluation of SBOM Tools for Web Applications and System-Level Software"
+  for: "small hand-checked accuracy evaluation"
+
+# ---------------------------------------------------------------- adjacent work
+- key: sahay2026shoulder
+  manual: inproceedings
+  title: "Over the Shoulder: Improving SBOM Accuracy by Watching the Build"
+  author: "Sahay, Sanchit and Yadav, Vyom and Reddypalle, Abhishek and Jang, Uk and De Vincenzi, Marco and Torres-Arias, Santiago and Cappos, Justin"
+  booktitle: "Proceedings of the 2026 Conference on Software Supply Chain Offensive Research and Ecosystem Defenses (SCORED '26)"
+  year: 2026
+  url: https://ssl.engineering.nyu.edu/papers/sahay_sbomit_scored_2026.pdf
+  checked: "2026-11-26 (paper PDF; scored.dev accepted submissions; NYU SSL publication list)"
+  for: "build-observation SBOMs; qualitative comparison with static generators"
+- key: reddypalle2026darkmatter
+  arxiv: "2606.13966"
+  title: "Software Dark Matter: Gazing at Uncharted Files to Navigate SBOM Integrations"
+  for: "files without package metadata (RQ3)"
+- key: song2024coe
+  arxiv: "2408.16198"
+  title: "Chain-of-Experts (CoE): Reverse Engineering Software Bills of Materials for JavaScript Application Bundles through Code Clone Search"
+  title_match: prefix
+  for: "bundled JavaScript invisible to standard generators"
+- key: bufalino2025orca
+  doi: 10.1145/3733827.3765531
+  title: "ORCA: Unveiling Obscure Containers In The Wild"
+  # Crossref: published-print 2025-10-13 (SCORED '25), published-online 2026-07-29 (later online release)
+  year: 2025
+  for: "containers that hide contents from scanners"
+- key: liu2026binarytpl
+  doi: 10.1145/3808096
+  title: "Understanding the Limitations of C/C++ Binary Third-Party Library Detection Tool"
+  title_match: prefix
+  for: "binary third-party library detection is hard (C subject)"
+- key: plate2023sbomvssbom
+  manual: misc
+  title: "SBOM vs. SBOM: Comparing SBOMs from Different Tools and Lifecycle Stages"
+  author: "Plate, Henrik"
+  howpublished: "Endor Labs blog"
+  year: 2023
+  url: https://www.endorlabs.com/learn/sbom-vs-sbom-comparing-sboms-from-different-tools-and-lifecycle-stages
+  checked: "2026-11-26"
+  for: "only prior lifecycle comparison (one Spring Boot module, anonymised tools, not peer reviewed)"
+- key: odonoghue2025slr
+  arxiv: "2506.03507"
+  surnames: ["Manzi Muneza"]     # compound surname (as in the authors' SANER 2025 Crossref record)
+  title: "Software Bill of Materials in Software Supply Chain Security A Systematic Literature Review"
+  for: "SLR background"
+- key: mydin2026slr
+  doi: 10.1002/appl.70209
+  title: "SBOM Tooling Ecosystem: A Systematic Literature Review"
+  for: "SLR of SBOM tooling"
+- key: xia2023empirical
+  doi: 10.1109/icse48619.2023.00219
+  title: "An Empirical Study on Software Bill of Materials: Where We Stand and the Road Ahead"
+  for: "SBOM practice and challenges"
+- key: stalnaker2024bomsaway
+  doi: 10.1145/3597503.3623347
+  title: "BOMs Away! Inside the Minds of Stakeholders: A Comprehensive Study of Bills of Materials for Software Systems"
+  for: "stakeholder concerns incl. tool accuracy"
+- key: nocera2023adoption
+  doi: 10.1109/icsme58846.2023.00016
+  title: "Software Bill of Materials Adoption: A Mining Study from GitHub"
+  for: "SBOM adoption in OSS"
+
+# ---------------------------------------------------------------- standards, policy, reports
+- key: ecma424
+  manual: misc
+  title: "ECMA-424: CycloneDX Bill of Materials Specification, 2nd edition"
+  author: "{Ecma International}"
+  howpublished: "Ecma International, Technical Committee 54. Defines CycloneDX v1.7"
+  year: 2025
+  url: https://ecma-international.org/publications-and-standards/standards/ecma-424/
+  checked: "2026-11-26"
+  for: "CycloneDX 1.7 (the format all three tools emitted)"
+- key: ecma427
+  manual: misc
+  title: "ECMA-427: Package-URL (PURL) Specification, 1st edition"
+  author: "{Ecma International}"
+  howpublished: "Ecma International, Technical Committee 54"
+  year: 2025
+  url: https://ecma-international.org/publications-and-standards/standards/ecma-427/
+  checked: "2026-11-26"
+  for: "package URL identities used for matching"
+- key: spdx23
+  manual: misc
+  title: "The Software Package Data Exchange (SPDX) Specification, Version 2.3"
+  author: "{The Linux Foundation}"
+  year: 2022
+  url: https://spdx.github.io/spdx-spec/v2.3/
+  checked: "2026-11-26"
+  for: "SPDX 2.3 output of Syft and Trivy"
+- key: spdx301
+  manual: misc
+  title: "The System Package Data Exchange (SPDX) Specification, Version 3.0.1"
+  author: "{The Linux Foundation}"
+  year: 2024
+  url: https://spdx.github.io/spdx-spec/v3.0.1/
+  checked: "2026-11-26"
+  for: "SPDX 3.0.1 output of cdxgen"
+- key: iso5962
+  manual: misc
+  title: "ISO/IEC 5962:2021 Information technology -- SPDX Specification V2.2.1"
+  author: "{ISO/IEC}"
+  year: 2021
+  url: https://www.iso.org/standard/81870.html
+  checked: "2026-11-26"
+  for: "SPDX as an international standard"
+- key: ntia2021minimum
+  manual: misc
+  title: "The Minimum Elements For a Software Bill of Materials (SBOM)"
+  author: "{National Telecommunications and Information Administration}"
+  howpublished: "U.S. Department of Commerce"
+  year: 2021
+  url: https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom
+  checked: "2026-11-26"
+  for: "SBOM definition and minimum elements"
+- key: cisa2025minimum
+  manual: misc
+  title: "2025 Minimum Elements for a Software Bill of Materials (SBOM): Public Comment Draft"
+  author: "{Cybersecurity and Infrastructure Security Agency}"
+  year: 2025
+  url: https://www.cisa.gov/resources-tools/resources/2025-minimum-elements-software-bill-materials-sbom
+  verified_by: search
+  evidence: "CISA page and PDF (2025-08/2025_CISA_SBOM_Minimum_Elements.pdf): 'Public Comment Draft, August 2025'; new elements Component Hash, License, Generation Context; cisa.gov refuses automated requests (HTTP 403)"
+  checked: "2026-11-26"
+  for: "new elements: Component Hash, License, Generation Context"
+- key: enisa2026sbom
+  manual: misc
+  title: "SBOM Adoption State of Play -- 2026"
+  author: "{European Union Agency for Cybersecurity (ENISA)}"
+  year: 2026
+  url: https://www.enisa.europa.eu/publications/sbom-adoption-state-of-play-2026
+  checked: "2026-11-26"
+  for: "completeness is the top barrier; demand for benchmark-based tool selection guidance"
+- key: eo14028
+  manual: misc
+  title: "Executive Order 14028: Improving the Nation's Cybersecurity"
+  author: "{Executive Office of the President}"
+  howpublished: "Federal Register 86 FR 26633"
+  year: 2021
+  url: https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity
+  checked: "2026-11-26"
+  for: "US policy origin of SBOM requirements"
+- key: cra2024
+  manual: misc
+  title: "Regulation (EU) 2024/2847 of the European Parliament and of the Council of 23 October 2024 on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) 2019/1020 and Directive (EU) 2020/1828 (Cyber Resilience Act)"
+  author: "{European Parliament and Council of the European Union}"
+  howpublished: "Official Journal of the European Union, OJ L, 2024/2847"
+  year: 2024
+  url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
+  verified_by: search
+  evidence: "EUR-Lex text: full title as above, OJ L 2024/2847 of 20.11.2024, ELI http://data.europa.eu/eli/reg/2024/2847/oj; Annex I Part II(1) requires an SBOM covering at least top-level dependencies; EUR-Lex serves scripts no content"
+  checked: "2026-11-26"
+  for: "EU legal requirement to draw up an SBOM"
+- key: pep770
+  manual: misc
+  title: "PEP 770 -- Improving measurability of Python packages with Software Bill-of-Materials"
+  author: "Larson, Seth"
+  year: 2025
+  url: https://peps.python.org/pep-0770/
+  checked: "2026-11-26"
+  for: "SBOMs embedded in wheels (.dist-info/sboms)"
+
+# ---------------------------------------------------------------- software (versions used in the study)
+- key: syft
+  manual: misc
+  title: "Syft: CLI tool and library for generating a Software Bill of Materials (version 1.57.2)"
+  author: "{Anchore, Inc.}"
+  year: 2026
+  url: https://github.com/anchore/syft
+  checked: "2026-11-26"
+  for: "tool under study"
+- key: trivy
+  manual: misc
+  title: "Trivy: security scanner (version 0.76.2)"
+  author: "{Aqua Security}"
+  year: 2026
+  url: https://github.com/aquasecurity/trivy
+  checked: "2026-11-26"
+  for: "tool under study and RQ5 scanner"
+- key: cdxgen
+  manual: misc
+  title: "cdxgen: CycloneDX Generator (version 13.2.0)"
+  author: "{OWASP CycloneDX}"
+  year: 2026
+  url: https://github.com/CycloneDX/cdxgen
+  checked: "2026-11-26"
+  for: "tool under study"
+- key: grype
+  manual: misc
+  title: "Grype: vulnerability scanner for container images and filesystems (version 0.122.1)"
+  author: "{Anchore, Inc.}"
+  year: 2026
+  url: https://github.com/anchore/grype
+  checked: "2026-11-26"
+  for: "RQ5 scanner"
+
+# ---------------------------------------------------------------- statistics
+- key: cochran1950
+  # JSTOR DOI: the Oxford record (10.1093/biomet/37.3-4.256) stores title and author in capitals.
+  # Both records list Biometrika 37(3/4); the JSTOR one gives only the first page, the Oxford one 256-266.
+  doi: 10.2307/2332378
+  pages: "256--266"
+  title: "The Comparison of Percentages in Matched Samples"
+  for: "Cochran's Q"
+- key: mcnemar1947
+  doi: 10.1007/bf02295996
+  title: "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages"
+  # Crossref: published-print 1947, published-online 2025 (digitisation)
+  year: 1947
+  for: "exact McNemar test"
+- key: holm1979
+  # No DOI: 10.2307/4615733 (listed by some aggregators) is NOT registered (doi.org: "DOI Not Found", 2026-11-26).
+  manual: article
+  title: "A Simple Sequentially Rejective Multiple Test Procedure"
+  author: "Holm, Sture"
+  journal: "Scandinavian Journal of Statistics"
+  volume: 6
+  number: 2
+  pages: "65--70"
+  year: 1979
+  url: https://www.jstor.org/stable/4615733
+  verified_by: search
+  evidence: "Semantic Scholar record (vol 6, pp 65-70, 1979) and JSTOR issue listing Vol. 6, No. 2 (1979); JSTOR blocks automated access"
+  checked: "2026-11-26"
+  for: "Holm correction"
+- key: friedman1937
+  doi: 10.1080/01621459.1937.10503522
+  title: "The Use of Ranks to Avoid the Assumption of Normality Implicit in the Analysis of Variance"
+  for: "Friedman test"
+
+# ---------------------------------------------------------------- added for the JSS version (verified 3 Dec 2026)
+- key: dann2022challenges
+  doi: 10.1109/tse.2021.3101739
+  title: "Identifying Challenges for OSS Vulnerability Scanners - A Study & Test Suite"
+  for: "re-bundled, re-packaged and metadata-stripped dependencies defeat vulnerability scanners (shading, uber-JARs)"
+- key: tobar2025plugfest
+  manual: techreport
+  title: "Software Bill of Materials (SBOM) Harmonization Plugfest 2024"
+  author: "Tobar, David and Jamieson, Jessie and Priest, Mark and Vishnubhatla, Sasank and Fricke, Jason"
+  institution: "Software Engineering Institute, Carnegie Mellon University"
+  number: "CMU/SEI-2025-SR-002"
+  year: 2025
+  doi: 10.1184/R1/28893080
+  url: https://www.sei.cmu.edu/library/software-bill-of-materials-sbom-harmonization-plugfest-2024/
+  checked: "2026-12-03"
+  for: "243 SBOMs from 21 participants for nine targets vary in components and minimum elements; recommends recording the SBOM type"
+- key: shu2017dockerhub
+  doi: 10.1145/3029806.3029832
+  title: "A Study of Security Vulnerabilities on Docker Hub"
+  for: "356,218 Docker Hub images; >180 vulnerabilities on average; vulnerabilities propagate from parent images"
+- key: zerouali2019outdated
+  doi: 10.1109/saner.2019.8668013
+  title: "On the Relation between Outdated Docker Containers, Severity Vulnerabilities, and Bugs"
+  for: "7,380 Debian-based images; outdated packages, vulnerabilities and bugs in containers"
+- key: imtiaz2021sca
+  doi: 10.1145/3475716.3475769
+  title: "A comparative study of vulnerability reporting by software composition analysis tools"
+  for: "nine SCA tools on one application report very different vulnerable dependencies; do not rely on a single tool"
+- key: ponta2018beyond
+  doi: 10.1109/icsme.2018.00054
+  title: "Beyond Metadata: Code-Centric and Usage-Based Analysis of Known Vulnerabilities in Open-Source Software"
+  for: "metadata-based identification of vulnerable dependencies vs code-centric analysis"
+- key: ladisa2023sok
+  doi: 10.1109/sp46215.2023.10179304
+  title: "SoK: Taxonomy of Attacks on Open-Source Software Supply Chains"
+  for: "taxonomy of open-source supply-chain attacks (motivation)"
+- key: p16dataset
+  manual: misc
+  title: "Replication package for: A Ground-Truth Study of SBOM Generation for Container Images"
+  author: "Agarwal, Chahak and Sarkar, Devdeep and Chandrakar, Preet and Thangaraju, B."
+  howpublished: "[dataset] Zenodo, version 1"
+  year: 2026
+  doi: "10.5281/zenodo.RESERVED"
+  url: https://doi.org/10.5281/zenodo.RESERVED
+  verified_by: search
+  evidence: "our own replication package; the DOI is reserved on Zenodo and replaces RESERVED before submission (scripts/check_submission.py fails until then)"
+  for: "data availability (Option C research data)"

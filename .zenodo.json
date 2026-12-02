@@ -1,0 +1,18 @@
+{
+  "title": "Replication package for: A Ground-Truth Study of SBOM Generation for Container Images: Coverage, Root Causes and Vulnerability-Scanning Impact",
+  "upload_type": "dataset",
+  "version": "1",
+  "creators": [
+    {"name": "Agarwal, Chahak", "affiliation": "International Institute of Information Technology Bangalore"},
+    {"name": "Sarkar, Devdeep", "affiliation": "International Institute of Information Technology Bangalore"},
+    {"name": "Chandrakar, Preet", "affiliation": "International Institute of Information Technology Bangalore"},
+    {"name": "Thangaraju, B.", "affiliation": "International Institute of Information Technology Bangalore", "orcid": "0000-0002-1960-6585"}
+  ],
+  "description": "<p>Replication package for a ground-truth study of three open-source SBOM generators (Syft, Trivy and cdxgen) and two vulnerability scanners (Grype and Trivy) on container images.</p><p><b>p16-code-*.zip</b>: the repository: scripts, the frozen corpus (own projects, a public Gradle project, public and operating-system base images, all pinned by digest), the Docker Hub sample definition, the validated ground truth, all result tables, figures and the paper sources. <b>p16-data-*.tar.gz</b>: every SBOM (default, best-effort and network-blocked runs), the reference SBOMs, all scanner outputs and the tool logs, for the controlled corpus and the Docker Hub sample. SHA256SUMS and MANIFEST.json list checksums and contents.</p><p>Unpack the archives into the repository root and follow docs/REPLICATION.md; the scripts regenerate every table, figure and number in the paper from these data. Container images are not archived; they are re-pulled or rebuilt from the pinned digests.</p><p>Code is licensed under the MIT license (LICENSE) and data under CC BY 4.0 (LICENSE-DATA); third-party projects in the corpus keep their own licenses.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["software bill of materials", "SBOM", "container images", "software composition analysis", "vulnerability scanning", "software supply chain security", "Syft", "Trivy", "cdxgen", "Grype", "ground truth", "replication package"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/Preet018/SBOM-Generators-Comparative-Study", "relation": "isSupplementTo", "resource_type": "software"}
+  ]
+}

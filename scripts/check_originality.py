@@ -15,7 +15,7 @@ import argparse
 import json
 import re
 
-from common import ROOT, WORK, log
+from common import PAPER_DIR, ROOT, WORK, log
 
 ABS = WORK / "cache" / "abstracts"
 
@@ -61,7 +61,7 @@ def main() -> int:
     if not sources:
         log("no cached abstracts: run scripts/fetch_abstracts.py first")
         return 1
-    files = sorted((ROOT / "paper" / "sections").glob("*.tex")) + [ROOT / "paper" / "main.tex"]   # main.tex: abstract
+    files = sorted((PAPER_DIR / "sections").glob("*.tex")) + [PAPER_DIR / "main.tex"]   # main.tex: abstract
     longest, hits = 0, 0
     for f in files:
         ws = words(latex_to_text(f.read_text(encoding="utf-8")))

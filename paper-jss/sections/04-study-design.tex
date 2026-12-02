@@ -1,0 +1,113 @@
+\section{Study Design}\label{sec:design}
+
+Fig.~\ref{fig:pipeline} gives an overview. We build or pull each scan target, extract its ground truth from authoritative sources and check it against independent oracles, run the three generators under controlled conditions, normalize every SBOM to package identities, and match it against the ground truth. For RQ5, the SBOMs are additionally scanned for vulnerabilities and compared with a reference SBOM that contains exactly the ground truth. The same pipeline is applied, without changes to the rules, to a sample of Docker Hub official images (Section~\ref{sec:sample}). Every step is scripted, and every number in this paper is regenerated from the archived data by the replication package.
+
+\begin{figure}[!t]
+\centering
+\footnotesize
+\resizebox{0.8\textwidth}{!}{%
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=2.2em, inner sep=3pt, text width=#1},
+  box/.default=6.6em, arr/.style={-{Stealth[length=4pt]}, semithick}]
+\node[box] (t) {Scan targets\\(source, artifact,\\image)};
+\node[box, right=1.4em of t] (g) {Syft, Trivy,\\cdxgen (pinned,\\frozen databases)};
+\node[box, right=1.4em of g] (n) {Normalize to\\package identities};
+\node[box, below=1.4em of t] (x) {Ground-truth\\extraction};
+\node[box, below=1.4em of n] (m) {Match: strict\\and lenient};
+\node[box, below=1.4em of x] (o) {Independent\\oracle checks};
+\node[box, below=1.4em of m] (v) {RQ5: Grype and\\Trivy scans vs.\\reference SBOM};
+\node[box, left=1.4em of v] (r) {RQ1--RQ4: recall,\\precision, fields};
+\draw[arr] (t) -- (g); \draw[arr] (g) -- (n); \draw[arr] (n) -- (m);
+\draw[arr] (t) -- (x); \draw[arr] (x) -- (o); \draw[arr] (x) -- (m);
+\draw[arr] (m) -- (r); \draw[arr] (m) -- (v);
+\end{tikzpicture}}
+\caption{Study pipeline. The ground truth is extracted without using any of the evaluated generators.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Corpus}\label{sec:corpus}
+
+The corpus has \NTargets{} scan targets in four cohorts (Table~\ref{tab:corpus}). Each target belongs to one of four stages: a source tree (S1), a built artifact (S2), a container image (S3), or an image into which we planted components that are installed in unusual ways (P). We count S3 and P targets as images, which gives \NImages{} images and \NSrcArt{} source trees and artifacts.
+
+\begin{table}[!t]
+\caption{Scan targets per cohort and stage, with the number of primary ground-truth components.}
+\label{tab:corpus}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{generated/tab_corpus}
+\end{table}
+
+\emph{Own projects.} Our own projects serve as controlled experiments: because we control their builds, we can keep an application fixed and change one factor at a time, such as the lifecycle stage, the base image or the layout of the application in the image. Four such applications cover Java, JavaScript, Python and C: an inventory back end in Java 25 with Spring Boot 4.1 and Maven; its React front end, built with Vite and npm; a log-anomaly detection system made of Python services and a MongoDB data store; and a small TCP server in C. For each application we keep the source tree, build the artifact (an executable JAR, a JavaScript bundle, an ELF binary) and package it into several images that differ only in the base image or in the way the application is laid out: Ubuntu, Alpine and distroless bases, a layered JAR, an nginx image that serves only the bundle, and a C binary in an empty \texttt{scratch} image. The four original Dockerfiles of the Python services are used unchanged. To create cases that are hard by construction, the three planted images add an old \texttt{log4j-core} JAR copied in by hand and a shaded JAR to the Java image, a downloaded static \texttt{jq} binary, a downloaded Go binary and a copied Python module to a Python image, and a vendored copy of cJSON and a statically linked zlib to the C program. The source variants include the npm project without its lockfile and the Python project with and without pinned requirements, since both situations are common in practice.
+
+\emph{Gradle project.} Because our own Java project uses Maven, we added the Spring PetClinic application as a Gradle project, at the source, JAR and image stages.
+
+\emph{Public images.} To test whether the findings hold beyond our own builds, we screened \EvScreenCandidates{} popular public images and selected \EvScreenSelected{} that add operating-system families or ecosystems not already covered: PostgreSQL, MySQL, Jenkins, Keycloak, Ghost, Airflow, Prometheus and Gitea. Together they add Oracle Linux, a busybox image without a package database, Java web archives, a Quarkus application, a Node application installed with pnpm, a large Python installation and Go binaries. We rejected candidates whose content duplicated existing targets or could not be verified, such as bundled JavaScript without source maps.
+
+\emph{Operating-system baselines.} Plain Debian, Ubuntu, Alpine, Red Hat UBI and distroless images measure how well each tool reads the package databases on their own.
+
+Every base image and public image is pinned by digest. The C source tree and the C binary (\NGtEmptyTargets{} targets) contain no third-party component that a generator could list, so recall is undefined for them; the remaining \NScoreable{} targets are scored.
+
+\subsection{In-the-wild sample}\label{sec:sample}
+
+The corpus was chosen to cover ecosystems and installation methods, not to be representative. To see how the tools fare on images that practitioners actually pull, we drew a second, separate set of images from Docker Hub's official images, with rules fixed before any image was scanned. The sampling frame is the list of all \NSampleFrame{} official images, retrieved on 1 December 2026. An image is eligible if it was updated in the twelve months before that date, has a \texttt{latest} tag for \texttt{linux/amd64}, is not already a target or a base image of our corpus, and is not the empty \texttt{scratch} image. This leaves \NSampleEligible{} eligible images; \NSampleExclStale{} were excluded as not updated, \NSampleExclCorpus{} as already measured, \NSampleExclPlatform{} for lack of a suitable \texttt{latest} image and \NSampleExclEmpty{} as empty. The strata are Docker Hub's categories (\NSampleStrata{} with eligible images). The \NSampleImages{} images are allocated to the strata in proportion to their eligible images, with at least one per stratum, and within a stratum the most-pulled eligible images are taken, so that the sample reflects images in wide use. Every sampled image is pinned by digest.
+
+The ground truth of the sample is extracted by the same rules as for the corpus, and the same kinds of oracle checks (\NSampleGtChecks{} in total) all pass. Because these images are built by others, they contain ecosystems that our ground-truth extraction does not read, namely Ruby gems, PHP packages and Lua rocks. A tool component from such an ecosystem that matches no ground-truth record is therefore counted as \emph{not evaluated} rather than as a false positive; recall on the sample covers the operating-system packages and the Java, npm, Python, Go and native components. One sampled image, \texttt{hello-world}, contains no component at all, so \NSampleScoreable{} images are scored.
+
+\subsection{Ground truth}\label{sec:gt}
+
+The ground truth lists, for each target, every component that is present in it, with its package URL, version, license, file hashes and the mechanism by which it entered the target. It is extracted from authoritative sources and never from the output of an evaluated tool:
+\begin{itemize}
+\item operating-system packages from the dpkg, apk and RPM databases of the exported file system, choosing the RPM database that the distribution itself configures;
+\item Java components from the \texttt{pom.properties} of every JAR, including JARs nested in Spring Boot archives and web archives; for JARs without Maven metadata, the identity comes from the build's own dependency list, and in public images, whose builds we did not run, a candidate identity is accepted only if the SHA-1 published by the Maven repository equals the file's SHA-1 (\EvPomlessResolvedTotal{} JARs in Jenkins and Keycloak, one of them a documented modified copy);
+\item npm packages from every installed \texttt{package.json}, and bundled packages from source maps generated during the build and removed afterwards;
+\item Python distributions from their \texttt{*.dist-info} metadata, together with the native libraries vendored into wheels and the SBOMs that wheels embed;
+\item Go modules from the build information in each binary, and native libraries from the dynamic section of ELF files and from the build recipe for static builds;
+\item language runtimes installed outside any package manager from their installation directories and version files, and planted components from a manifest written when they were planted;
+\item for source trees, the dependency closure that the build tool itself resolves (Maven, Gradle, npm, pip), with the scope of each dependency.
+\end{itemize}
+
+Records are divided into two tiers. \emph{Primary} components are those an SBOM of the target should list; they form the denominator of recall. \emph{Secondary} records (\NGtSecondaryAll{} in total) are correct if a tool reports them but are not required: for example, the source packages from which Debian or RPM binaries were built, Maven metadata of libraries shaded into another JAR, libraries vendored inside other packages (such as those that pip carries), and the project itself. A tool is credited for a secondary record when computing precision, but is not penalized for omitting it.
+
+The extraction was checked with \NVerifyGtChecks{} automated checks, all of which pass. Most compare the ground truth with an independent oracle, usually run inside the image itself: \texttt{dpkg-query}, \texttt{apk info} and \texttt{rpm -qa}; \texttt{pip list} and Python's \texttt{importlib.metadata}; \texttt{npm query} and pnpm's own lock file; \texttt{go version -m}; \texttt{readelf}; and Maven's dependency list for every JAR we built. Further structural checks guard against errors we found during development, such as duplicate records or a secondary record hiding a primary one. A separate set of \NVerifyBuildChecks{} checks confirms that every target was built as intended, for example that each image archive is valid, that a distroless image has no shell and that the planted files are present.
+
+Because the oracles were written by the same team as the extraction, we also audited the result independently. A random sample (fixed seed) of \NAuditRecords{} primary ground-truth records, stratified by image and source or artifact targets, was re-checked against the raw evidence in each artifact, with parsers written for the audit and sharing no code with the extraction: the package database text, the \texttt{pom.properties} inside each JAR, the installed \texttt{package.json} or \texttt{METADATA} file, \texttt{go version -m} on the binary, and the build record for components without package metadata. In the same way, \NAuditMatches{} classifications made by the matcher, drawn from strict matches, lenient matches and unmatched tool components, were re-judged from the tool's own record and the ground-truth record. Automatic rules confirmed \NAuditRecordsAuto{} records and \NAuditMatchesAuto{} classifications; the remaining \NAuditRecordsReview{} records and \NAuditMatchesReview{} classifications, mostly lenient matches and unmatched components, whose verdict depends on naming conventions or on what a file is, were decided one by one against the evidence, and the reason for each decision is recorded in the replication package. All \NAuditRecordsCorrect{} records and all \NAuditMatchesCorrect{} classifications were confirmed.
+
+\subsection{Generators and configurations}
+
+We evaluate Syft 1.57.2, Trivy 0.76.2 and cdxgen 13.2.0, each run from its official container image pinned by digest. Table~\ref{tab:config} lists the commands. All tools receive identical input: the same image archive, or a fresh private copy of the same directory, because cdxgen may install dependencies into the directory it scans. The \emph{default} configuration, our main condition, is the tool's minimal documented command for the input type. A \emph{best-effort} configuration enables the options that each tool documents for more complete results, to separate what a tool can do from what it does by default. Each tool writes CycloneDX 1.7 and SPDX (version 2.3 for Syft and Trivy, 3.0.1 for cdxgen). Every default CycloneDX run was repeated to test determinism. Syft 1.57.2 and Grype 0.122.1 were still the newest releases when this paper was written. cdxgen and Trivy published newer releases (13.9.0 and 0.77.0) during the study, so we re-ran every root-cause check of Section~\ref{sec:rq3} on those releases, with the same inputs and commands.
+
+\begin{table}[!t]
+\caption{Generator invocations. Images are passed as archives; source trees and artifacts as fresh directory copies.}
+\label{tab:config}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.43\linewidth}>{\raggedright\arraybackslash}p{0.40\linewidth}@{}}
+\toprule
+Tool & Default: image; directory & Best-effort additions \\
+\midrule
+Syft & \texttt{syft docker-archive:}\emph{img};\newline \texttt{syft dir:}\emph{dir} & all catalogers; transitive Maven resolution from a local repository; npm development dependencies; guessed versions for unpinned Python requirements \\
+Trivy & \texttt{trivy image -{}-input} \emph{img};\newline \texttt{trivy fs} \emph{dir} & comprehensive detection priority; development dependencies for source trees \\
+cdxgen & \texttt{cdxgen -t docker} \emph{img};\newline \texttt{cdxgen} \emph{dir} & \texttt{-{}-deep} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Controlling the network.} Generators that consult online services can return different results on different days. Trivy's vulnerability and Java databases were downloaded once and frozen, and the Maven parent files that Trivy fetches for a \texttt{pom.xml} were served from a pre-populated local repository after Maven Central rate-limited it. Syft made no network requests in its default configuration. cdxgen, however, identifies JARs that lack Maven metadata by looking up their SHA-1 on Maven Central, and during the study the service throttled these lookups without cdxgen reporting it. We therefore ran every cdxgen job that needs the service at paced intervals and accepted a run only if its output showed the full number of hash-based identifications for that target, for example \EvCdxgenHashLookupsXKeycloak{} for Keycloak. The \NNetblockedRuns{} runs made while the service was throttling us are kept as a separate condition and analyzed in Section~\ref{sec:results}.
+
+\subsection{Matching and metrics}
+
+Each SBOM is reduced to its package components; files and Trivy's grouping nodes are dropped, and duplicates collapse to unique identities. Identities are normalized in the same way on both sides: package URLs are decoded, Python names follow PEP~503, and versions are compared without Debian and RPM epochs and without the \texttt{go} or \texttt{v} prefix of Go versions. A tool component then receives the first class that applies. A \emph{strict} match requires the same ecosystem, namespace, name and version; for runtimes and planted binaries, which have no canonical package URL, a known alternative name with the same version also counts. A \emph{lenient} match additionally accepts a different or missing version, a different namespace (for example a guessed Maven group), a different package type with the same name and version, or a file path that holds the component.
+
+Recall is the share of primary ground-truth components that a tool matches, and precision the share of a tool's components that match any ground-truth record. Unless stated otherwise we report strict values. A tool run that failed on a target counts as finding nothing there. We aggregate in two ways: \emph{pooled} over all components of a group of targets, which weights large images heavily, and as the \emph{mean over targets}, in which every image counts equally. Recall is broken down by layer (operating system, Java, npm, Python, Go, native) and, for RQ3, by inclusion mechanism. For RQ4 we compare, on strictly matched components, the reported hashes with the hashes of the actual files and the reported licenses with the declared ones after mapping both to SPDX identifiers with the SPDX License List version 3.29.0; we also compare the package identities in each tool's CycloneDX and SPDX output.
+
+\emph{Statistics.} Recall is a paired measurement, because all tools scan the same images. The components of one image are not independent, since they share a base image, a build and a package manager, so tests at the component level, such as Cochran's Q \citep{cochran1950} and McNemar's test \citep{mcnemar1947}, would overstate the evidence; we therefore treat the image as the unit of analysis and report effect sizes with confidence intervals rather than component-level $p$-values. For each tool we report pooled recall, mean per-image recall and pooled precision. For each pair of tools we report the difference in pooled recall, the difference in mean per-image recall and the matched-pairs rank-biserial correlation of the per-image recalls, which ranges from $-1$ (the second tool is better on every image that differs) to $1$ (the first is), together with the number of images on which each tool is ahead. All intervals are 95\% percentile intervals of a cluster bootstrap that resamples images with replacement (\NBootstrap{} resamples, seed \BootstrapSeed{}) and recomputes pooled values from the counts of the resampled images. As an omnibus test across the three tools we keep the Friedman test \citep{friedman1937} on the per-image recall of the \NFriedmanImages{} images. A sensitivity analysis recomputes the image results under alternative ground-truth choices, with and without individual images, without re-running any tool.
+
+\subsection{Vulnerability impact}\label{sec:design-rq5}
+
+For RQ5, each tool's default CycloneDX SBOM of every image is scanned by Grype 0.122.1 and by Trivy, both with frozen vulnerability databases, which gives same-vendor pairs (Syft into Grype, Trivy into Trivy) and cross-vendor pairs. As the expected result we scan a reference SBOM that contains exactly the primary ground-truth components. A naive reference is not enough, because the scanners read different, vendor-specific metadata: Grype takes the source package of a Debian binary from a package-URL qualifier written by Syft, whereas Trivy reads its own properties. The reference is therefore written separately for each scanner in its native conventions, reusing the record of the scanner vendor's own generator wherever that generator found the component. We validated the reference by comparing its findings with a direct scan of each image by the same scanner. Across \NValPairs{} image and scanner pairs, \NValExact{} gave identical sets of vulnerabilities, and none of the remaining differences concerned a primary ground-truth package that the reference missed (\NValPrimaryGaps{} cases); all differences were traced to secondary copies or to components that the direct scan cannot see. We report recall at two levels: CVE identifiers per image, and findings, that is, pairs of vulnerability and package name. As a baseline that does not depend on how we wrote the reference, we also report the CVE recall of each scanner's own direct scan of the image against the same reference: it shows how much of the reference a scanner recovers when no SBOM is exchanged at all.
+
+\subsection{Implementation and verification}
+
+All steps, from building the targets to printing the numbers in this paper, are implemented as scripts in the replication package. The analysis scripts were developed with the help of an AI coding assistant. Every number reported here is therefore checked twice: it is recomputed along a second, independently written code path from the raw data (for example, recall from the list of misses rather than from the metrics table, and the bootstrap intervals by a separate implementation), and the ground truth behind it is checked by the oracles and the audit described above.

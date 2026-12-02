@@ -9,7 +9,7 @@ Conventions: rates are printed with 3 decimals (0.882); counts with thousands se
 p-values in scientific notation. Macro names use letters only (LaTeX); tools are Syft, Trivy, Cdxgen.
 "Images" = stages S3 and P; "source/artifact" = S1 and S2. Main condition: default config, repetition 1, CycloneDX.
 
-Usage: python scripts/paper_numbers.py
+Usage: python scripts/paper_numbers.py        (P16_PAPER=jss: paper-jss/generated/, with the JSS additions of build_jss)
 """
 from __future__ import annotations
 
@@ -20,9 +20,9 @@ from collections import Counter
 
 import pandas as pd
 
-from common import RESULTS_DIR, ROOT, load_catalog, log
+from common import PAPER_DIR, PAPER_NAME, RESULTS_DIR, ROOT, load_catalog, log
 
-OUT = ROOT / "paper" / "generated"
+OUT = PAPER_DIR / "generated"
 T = RESULTS_DIR / "tables"
 TOOLS = ["syft", "trivy", "cdxgen"]
 TOOLNAME = {"syft": "Syft", "trivy": "Trivy", "cdxgen": "Cdxgen"}
@@ -437,6 +437,274 @@ def build(R: Registry):
     return tables
 
 
+# ----------------------------------------------------------------------------- JSS version only (P16_PAPER=jss)
+SAMPLE_DIR = ROOT / "results" / "sample"
+SAMPLING = ROOT / "results" / "sampling" / "sample_20261201.json"
+
+
+def fdiff(x) -> str:
+    """A signed difference or correlation in math mode, so that a negative value gets a real minus sign."""
+    return "$0.000$" if round(x, 3) == 0 else f"${x:.3f}$"
+
+
+def fci(lo: str, hi: str) -> str:
+    return f"[{lo}, {hi}]"
+
+
+def cargo_layer() -> pd.DataFrame:
+    """Rust crates in images (ecosystem cargo), the layer that rq1_by_layer_images.csv does not list.
+
+    Ground truth: primary cargo records of the image targets (they come only from SBOMs embedded in Python wheels).
+    Recall: those records minus the tool's strict misses (misses.csv). Precision: the tool's cargo components that
+    match strictly, from the per-component match records. Same columns as rq1_by_layer_images.csv."""
+    targets = {t["id"]: t for t in load_catalog()["targets"]}
+    img = [tid for tid, t in targets.items() if t["stage"] in IMAGE_STAGES]
+    gt = {tid: [c for c in json.loads((ROOT / "ground_truth" / f"{tid}.json").read_text(encoding="utf-8"))["components"]
+                if c["tier"] == "primary" and c["eco"] == "cargo"] for tid in img}
+    n = sum(len(v) for v in gt.values())
+    ms = main_slice(pd.read_csv(RESULTS_DIR / "misses.csv"))
+    ms = ms[ms.stage.isin(IMAGE_STAGES) & (ms.eco == "cargo")]
+    rows = []
+    for tool in TOOLS:
+        comps = []
+        for tid in img:
+            f = RESULTS_DIR / "matches" / f"default-{tool}-rep1-cyclonedx-{tid}.json"
+            if f.exists():
+                comps += [c for c in json.loads(f.read_text(encoding="utf-8"))["tool_components"] if c["eco"] == "cargo"]
+        strict = sum(c["class"] in ("exact", "alias") for c in comps)
+        rows.append({"layer": "cargo", "tool": tool, "targets": sum(1 for v in gt.values() if v), "gt_components": n,
+                     "tool_components": len(comps), "recall_strict": 1 - (ms.tool == tool).sum() / n,
+                     "precision_strict": strict / len(comps) if comps else float("nan")})
+    return pd.DataFrame(rows)
+
+
+def build_jss(R: Registry, tables: dict):
+    """Numbers and tables that only the JSS version uses: effect sizes with bootstrap CIs, the in-the-wild sample,
+    the direct-scan baseline, the ground-truth audit, the re-check on newer tool versions and the Rust-crate layer.
+    Tables of the IEEE version that the JSS version changes are replaced here (cohort, fields, RQ5)."""
+    ST = SAMPLE_DIR / "tables"
+
+    # ---------------- Rust crates in images: the seventh layer of Fig. 2
+    cg = cargo_layer().set_index("tool")
+    R.add("NGtLayerCargo", int(cg.gt_components.iloc[0]), fint, "ground_truth/*.json", "GT components in images, Rust crates (cargo)")
+    for t in TOOLS:
+        R.add(f"RecLayerCargo{TOOLNAME[t]}", cg.loc[t, "recall_strict"], f3, "results/misses.csv", f"{t}: recall, Rust crates in images")
+        R.add(f"PrecLayerCargo{TOOLNAME[t]}", cg.loc[t, "precision_strict"], f3, "results/matches/", f"{t}: precision, Rust crates in images")
+    layers = ("Os", "Java", "Npm", "Python", "Go", "Native", "Cargo")
+    assert sum(R.value(f"NGtLayer{L}") for L in layers) == R.value("NGtPrimaryImages"), "layers must sum to all image components"
+
+    # ---------------- effect sizes with bootstrap CIs (scripts/effects.py), corpus and sample
+    from effects import B as NBOOT, SEED
+    R.add("NBootstrap", NBOOT, fint, "scripts/effects.py", "bootstrap resamples")
+    R.add("BootstrapSeed", SEED, fint, "scripts/effects.py", "bootstrap seed")
+    met = {"pooled_recall": "Rec", "mean_image_recall": "RecMean", "pooled_precision": "Prec",
+           "pooled_recall_diff": "RecDiff", "mean_image_recall_diff": "RecMeanDiff", "rank_biserial": "Rb"}
+    for study, S, path in (("main", "Main", T / "rq1_effects.csv"), ("sample", "Sample", ST / "rq1_effects.csv")):
+        ef = pd.read_csv(path)
+        assert set(ef.study) == {study}
+        R.add(f"Eff{S}Images", int(ef.n_images.iloc[0]), fint, path.relative_to(ROOT).as_posix(), f"{study}: images in the bootstrap")
+        src = path.relative_to(ROOT).as_posix()
+        for r in ef.itertuples():
+            if r.kind == "tool":
+                tag, fmt = f"Eff{S}{met[r.metric]}{TOOLNAME[r.a]}", f3
+            else:
+                tag, fmt = f"Eff{S}{met[r.metric]}{TOOLNAME[r.a]}{TOOLNAME[r.b]}", fdiff
+            what = f"{study}: {r.metric} {r.a}{'' if r.kind == 'tool' else ' - ' + r.b}"
+            R.add(tag, r.estimate, fmt, src, what)
+            R.add(tag + "Lo", r.ci_low, fmt, src, what + ", 95% CI lower bound")
+            R.add(tag + "Hi", r.ci_high, fmt, src, what + ", 95% CI upper bound")
+            if r.metric == "rank_biserial":
+                pair = f"{TOOLNAME[r.a]}{TOOLNAME[r.b]}"
+                R.add(f"Eff{S}Better{pair}A", int(r.a_better), fint, src, f"{study}: images where {r.a} has higher recall than {r.b}")
+                R.add(f"Eff{S}Better{pair}B", int(r.b_better), fint, src, f"{study}: images where {r.b} has higher recall than {r.a}")
+                R.add(f"Eff{S}Equal{pair}", int(r.equal), fint, src, f"{study}: images where {r.a} and {r.b} have equal recall")
+    for t in TOOLS:   # the bootstrap's point estimates are the paper's RQ1 values (all corpus runs succeeded)
+        w = TOOLNAME[t]
+        assert abs(R.value(f"EffMainRec{w}") - R.value(f"RecImg{w}")) < 1e-12, t
+        assert abs(R.value(f"EffMainPrec{w}") - R.value(f"PrecImg{w}")) < 1e-12, t
+        assert abs(R.value(f"EffMainRecMean{w}") - R.value(f"RecMacroImg{w}")) < 1e-12, t
+    rows = [[TOOLTEX[t]] + [f"{R.get(f'EffMain{k}{TOOLNAME[t]}')} {fci(R.get(f'EffMain{k}{TOOLNAME[t]}Lo'), R.get(f'EffMain{k}{TOOLNAME[t]}Hi'))}"
+                            for k in ("Rec", "RecMean", "Prec")] for t in TOOLS]
+    tables["rq1_effects_tools"] = table(["Tool", "Pooled recall", "Mean per-image recall", "Pooled precision"], rows, "lccc")
+    rows = []
+    for a, b in (("syft", "trivy"), ("syft", "cdxgen"), ("trivy", "cdxgen")):
+        p = f"{TOOLNAME[a]}{TOOLNAME[b]}"
+        rows.append([f"{TOOLTEX[a]} -- {TOOLTEX[b]}"]
+                    + [f"{R.get(f'EffMain{k}{p}')} {fci(R.get(f'EffMain{k}{p}Lo'), R.get(f'EffMain{k}{p}Hi'))}" for k in ("RecDiff", "RecMeanDiff", "Rb")]
+                    + [f"{R.get(f'EffMainBetter{p}A')}/{R.get(f'EffMainBetter{p}B')}/{R.get(f'EffMainEqual{p}')}"])
+    tables["rq1_effects_pairs"] = table(["Pair", "Pooled recall diff.", "Mean recall diff.", "Rank-biserial $r$", "A/B/="], rows, "lcccc")
+
+    # ---------------- in-the-wild sample: frame, selection, ground truth, runs
+    smp = json.loads(SAMPLING.read_text(encoding="utf-8"))
+    src = "results/sampling/sample_20261201.json"
+    R.add("NSampleFrame", smp["frame_size"], fint, src, "Docker Hub official images in the sampling frame")
+    R.add("NSampleEligible", smp["eligible"], fint, src, "eligible images")
+    R.add("NSampleStrata", len(smp["allocation"]), fint, src, "strata (Docker Hub categories) with eligible images")
+    R.add("NSampleImages", smp["n"], fint, src, "images sampled")
+    excl = smp["excluded_by_reason"]
+    assert smp["frame_size"] - smp["eligible"] == sum(excl.values())
+    for reason, w in (("already in corpus", "Corpus"), ("no linux/amd64 latest", "Platform"),
+                      ("not updated in the last 12 months", "Stale"), ("empty base image", "Empty")):
+        R.add(f"NSampleExcl{w}", excl[reason], fint, src, f"images excluded: {reason}")
+    assert set(excl) == {"already in corpus", "no linux/amd64 latest", "not updated in the last 12 months", "empty base image"}
+    import yaml
+    cat = [t for t in yaml.safe_load((ROOT / "targets_sample.yaml").read_text(encoding="utf-8"))["targets"] if not t.get("cut")]
+    assert len(cat) == smp["n"] and all("@sha256:" in t["image"] for t in cat), "sample catalog: one digest-pinned image per sampled image"
+    sgt = {t["id"]: json.loads((ROOT / "ground_truth" / f"{t['id']}.json").read_text(encoding="utf-8"))["components"] for t in cat}
+    sprim = {tid: sum(c["tier"] == "primary" for c in comps) for tid, comps in sgt.items()}
+    R.add("NSampleGt", sum(sprim.values()), fint, "ground_truth/W-*.json", "primary GT components in the sample")
+    R.add("NSampleScoreable", sum(v > 0 for v in sprim.values()), fint, "ground_truth/W-*.json", "sample images with at least one primary GT component")
+    R.add("NSampleEmpty", sum(v == 0 for v in sprim.values()), fint, "ground_truth/W-*.json", "sample images without any component")
+    assert R.value("NSampleScoreable") == R.value("EffSampleImages")
+    svg = json.loads((SAMPLE_DIR / "verify_gt.json").read_text(encoding="utf-8"))
+    R.add("NSampleGtChecks", svg["total"], fint, "results/sample/verify_gt.json", "GT checks, sample")
+    R.add("NSampleGtChecksFailed", svg["failed"], fint, "results/sample/verify_gt.json", "GT checks failed, sample")
+    sm = main_slice(pd.read_csv(SAMPLE_DIR / "metrics.csv"))
+    sa = sm[sm.layer == "all"]
+    assert int(sa[sa.tool == "syft"].gt_primary.sum()) == R.value("NSampleGt")
+    for t in TOOLS:
+        R.add(f"NSampleNotEval{TOOLNAME[t]}", int(sa[sa.tool == t].not_evaluated.sum()), fint, "results/sample/metrics.csv",
+              f"{t}: sample components from ecosystems the GT does not read (not evaluated)")
+        R.add(f"NSampleToolIds{TOOLNAME[t]}", int(sa[sa.tool == t].tool_identities.sum()), fint, "results/sample/metrics.csv",
+              f"{t}: evaluated component identities reported on the sample")
+    ov = pd.read_csv(ST / "rq1_overall_images.csv").set_index("tool")
+    R.add("SampleRecTrivyCompleted", ov.loc["trivy", "recall_strict"], f3, "results/sample/tables/rq1_overall_images.csv",
+          "trivy: pooled recall on the sample images where its run completed")
+    sruns = json.loads((SAMPLE_DIR / "tool_runs.json").read_text(encoding="utf-8"))["runs"]
+    failed = [r for r in sruns if r["status"] != "ok"]
+    R.add("NSampleToolRuns", len(sruns), fint, "results/sample/tool_runs.json", "tool runs on the sample")
+    R.add("NSampleToolRunsFailed", len(failed), fint, "results/sample/tool_runs.json", "failed tool runs on the sample")
+    assert {(r["tool"], r["target"]) for r in failed} == {("trivy", "W-sonarqube")}, "the only failure is Trivy on SonarQube"
+    lay = pd.read_csv(ST / "rq1_by_layer_images.csv")
+    for L in ("os", "go", "java"):
+        R.add(f"NSampleGtLayer{mname(L)}", int(lay[(lay.layer == L) & (lay.tool == "syft")].gt_components.iloc[0]), fint,
+              "results/sample/tables/rq1_by_layer_images.csv", f"sample GT components, layer {L}")
+
+    # cohort table of the corpus plus the sample as its own row
+    mi = main_slice(pd.read_csv(RESULTS_DIR / "metrics.csv"))
+    mi = mi[(mi.layer == "all") & mi.stage.isin(IMAGE_STAGES) & (mi.tool == "syft")]
+    coh_gt = mi.groupby(mi.target.map(cohort)).gt_primary.sum()
+    rows = [[label, R.get(f"NImages{cw}"), fint(coh_gt[cw.lower()])] + [R.get(f"RecImg{cw}{TOOLNAME[t]}") for t in TOOLS]
+            for cw, label in (("Own", "Own projects"), ("Gradle", "Spring PetClinic"), ("Public", "Public images"), ("OS", "OS base images"))]
+    rows.append(["All corpus images", R.get("NImages"), R.get("NGtPrimaryImages")] + [R.get(f"RecImg{TOOLNAME[t]}") for t in TOOLS])
+    rows.append(["Docker Hub sample", R.get("NSampleScoreable"), R.get("NSampleGt")] + [R.get(f"EffSampleRec{TOOLNAME[t]}") for t in TOOLS])
+    tables["rq1_cohort"] = table(["Cohort", "Images", "GT"] + [TOOLTEX[t] for t in TOOLS], rows, "lrrrrr", total_last=False)
+    rows = [[TOOLTEX[t]] + [f"{R.get(f'EffSample{k}{TOOLNAME[t]}')} {fci(R.get(f'EffSample{k}{TOOLNAME[t]}Lo'), R.get(f'EffSample{k}{TOOLNAME[t]}Hi'))}"
+                            for k in ("Rec", "Prec")] + [R.get(f"NSampleNotEval{TOOLNAME[t]}")] for t in TOOLS]
+    tables["sample"] = table(["Tool", "Pooled recall", "Pooled precision", "Not evaluated"], rows, "lccr")
+
+    # ---------------- ground-truth audit (scripts/audit_gt.py)
+    au = json.loads((T / "gt_audit_summary.json").read_text(encoding="utf-8"))
+    src = "results/tables/gt_audit_summary.json"
+    for part, w in (("components", "Records"), ("matches", "Matches")):
+        a = au[part]
+        assert a["unresolved"] == 0 and set(a["final"]) == {"correct"} and sum(a["auto"].values()) == a["sampled"]
+        R.add(f"NAudit{w}", a["sampled"], fint, src, f"audit: {part} sampled")
+        R.add(f"NAudit{w}Correct", a["final"]["correct"], fint, src, f"audit: {part} confirmed correct")
+        R.add(f"NAudit{w}Auto", a["auto"].get("correct", 0), fint, src, f"audit: {part} confirmed by the automatic rules")
+        R.add(f"NAudit{w}Review", a["auto"].get("review", 0), fint, src, f"audit: {part} decided one by one against the evidence")
+    R.add("AuditSeed", au["seed"], fint, src, "audit sampling seed")
+
+    # ---------------- re-check of the root causes on the newest cdxgen (scripts/recheck_versions.py)
+    rc = pd.read_csv(T / "rootcause_recheck.csv")
+    beh = rc[~rc.check.str.startswith("code_")]
+    old, new = [c for c in rc.columns if c.startswith("cdxgen_")]
+    def numerator(v):
+        return str(v).split("/")[0]
+    same = [numerator(r[old]) == numerator(r[new]) for _, r in beh.iterrows()]
+    R.add("NRecheckBehaviours", len(beh), fint, "results/tables/rootcause_recheck.csv", "behaviour checks re-run on the newer cdxgen")
+    R.add("NRecheckUnchanged", sum(same), fint, "results/tables/rootcause_recheck.csv", "behaviour checks with the same outcome")
+    assert all(same), "a root-cause behaviour changed in the newer cdxgen: revise the text"
+    rt = pd.read_csv(T / "rootcause_recheck_trivy.csv").set_index("check")
+    o, nw = "trivy_0.76.2", "trivy_0.77.0"
+    src = "results/tables/rootcause_recheck_trivy.csv"
+    R.add("NRecheckTrivyChecks", len(rt), fint, src, "Trivy checks re-run on 0.77.0")
+    R.add("NRecheckTrivyUnchanged", int((rt[o] == rt[nw]).sum()), fint, src, "Trivy checks with the same outcome on 0.77.0")
+    assert (rt[o] == rt[nw]).all(), "a Trivy behaviour changed in 0.77.0: revise the text"
+    assert rt.loc["ghost_app_npm_found", o] == R.value("EvGhostNpmGhostAppFoundTrivy"), "re-check reproduces the study value"
+    R.add("RecheckTrivyDebianSyft", int(rt.loc["debian_cves_from_syft_sbom", nw]), fint, src,
+          "trivy sbom 0.77.0 on Syft's SBOM of debian:bookworm-slim: distinct CVEs")
+    R.add("RecheckTrivyDebianOwn", int(rt.loc["debian_cves_from_own_sbom", nw]), fint, src,
+          "trivy sbom 0.77.0 on Trivy's own SBOM of debian:bookworm-slim: distinct CVEs")
+
+    # ---------------- RQ5: direct image scans (the scanner's own result on the image) and the sample
+    def rq5_recall(tables_dir, scanner, sbom, level):
+        """CVE- or finding-level recall over ALL images: an image without an SBOM or with an aborted scan finds nothing."""
+        pt = pd.read_csv(tables_dir / "rq5_per_target.csv")
+        g = pt[pt.scanner == scanner]
+        ref_col, found_col = ("ref_cves", "cves_found") if level == "cve" else ("ref_findings", "found")
+        ref = g.groupby("target")[ref_col].agg(["min", "max"])
+        assert (ref["min"] == ref["max"]).all(), "the reference is the same for every SBOM of an image"
+        return g[g.sbom == sbom][found_col].fillna(0).sum() / ref["max"].sum()
+    for sc in ("grype", "trivy"):
+        for sb in TOOLS:   # the rule reproduces the corpus values, where every SBOM exists
+            assert abs(rq5_recall(T, sc, sb, "cve") - R.value(f"CveRec{sc.capitalize()}{TOOLNAME[sb]}")) < 1e-12
+            assert abs(rq5_recall(T, sc, sb, "finding") - R.value(f"FindRec{sc.capitalize()}{TOOLNAME[sb]}")) < 1e-12
+    for study, S, d in (("main", "", T), ("sample", "Sample", ST)):
+        v = pd.read_csv(d / "rq5_reference_validation.csv")
+        pt = pd.read_csv(d / "rq5_per_target.csv")
+        for sc in ("grype", "trivy"):
+            g = v[v.scanner == sc]
+            ref = pt[pt.scanner == sc].groupby("target").ref_cves.max()
+            assert set(g.target) == set(ref.index)
+            R.add(f"{S}DirectCveRec{sc.capitalize()}", g.common.fillna(0).sum() / ref.sum(), f3, f"{d.relative_to(ROOT).as_posix()}/rq5_reference_validation.csv",
+                  f"{study}: {sc} scanning each image directly, CVE recall against the reference SBOM (failed scan = 0)")
+            R.add(f"{S}NDirectFailed{sc.capitalize()}", int((g.status != "ok").sum()), fint, f"{d.relative_to(ROOT).as_posix()}/rq5_reference_validation.csv",
+                  f"{study}: direct scans by {sc} that failed")
+    by = pd.read_csv(ST / "rq5_by_layer.csv").set_index(["layer", "scanner", "sbom"])
+    s5 = pd.read_csv(ST / "rq5_summary.csv").set_index(["scanner", "sbom"])
+    R.add("NSampleRefCvesGrype", int(pd.read_csv(ST / "rq5_per_target.csv").query("scanner == 'grype'").groupby("target").ref_cves.max().sum()), fint,
+          "results/sample/tables/rq5_per_target.csv", "sample: CVEs per image in Grype's reference scans, summed")
+    R.add("NSampleRefCvesTrivy", int(pd.read_csv(ST / "rq5_per_target.csv").query("scanner == 'trivy'").groupby("target").ref_cves.max().sum()), fint,
+          "results/sample/tables/rq5_per_target.csv", "sample: CVEs per image in Trivy's reference scans, summed")
+    for sc, scw in (("grype", "Grype"), ("trivy", "Trivy")):
+        for sb in TOOLS:
+            tag = f"{scw}{TOOLNAME[sb]}"
+            R.add(f"SampleCveRec{tag}", rq5_recall(ST, sc, sb, "cve"), f3, "results/sample/tables/rq5_per_target.csv", f"sample: {sc} on {sb} SBOMs, CVE recall")
+            R.add(f"SampleFindRec{tag}", rq5_recall(ST, sc, sb, "finding"), f3, "results/sample/tables/rq5_per_target.csv", f"sample: {sc} on {sb} SBOMs, finding recall")
+            for L, lw in (("os", "OS"), ("application", "App")):
+                ref = by.loc[(L, sc, "syft"), "ref_findings"]
+                assert ref == by.loc[(L, sc, "cdxgen"), "ref_findings"], "Syft and cdxgen SBOMs exist for every sample image"
+                R.add(f"SampleFindRec{lw}{tag}", by.loc[(L, sc, sb), "found"] / ref, f3, "results/sample/tables/rq5_by_layer.csv",
+                      f"sample: {sc} on {sb}: finding recall, {L} layer (missing SBOM = 0)")
+            R.add(f"SampleScansFailed{tag}", int(s5.loc[(sc, sb), "scans_failed"]), fint, "results/sample/tables/rq5_summary.csv", f"sample: {sc} on {sb}: aborted scans")
+            R.add(f"SampleNoSbom{tag}", R.value("NSampleImages") - int(s5.loc[(sc, sb), "targets"]), fint, "results/sample/tables/rq5_summary.csv",
+                  f"sample: images without a {sb} SBOM to scan")
+
+    def rq5_rows(S):
+        rows = []
+        for sc, scw in (("grype", "Grype"), ("trivy", "Trivy")):
+            for sb in TOOLS:
+                tag = f"{scw}{TOOLNAME[sb]}"
+                aborted = R.value(f"{S}ScansFailed{tag}") + (R.value(f"SampleNoSbom{tag}") if S else 0)
+                rows.append([scw, TOOLTEX[sb], R.get(f"{S}CveRec{tag}"), R.get(f"{S}FindRec{tag}"), R.get(f"{S}FindRecOS{tag}"),
+                             R.get(f"{S}FindRecApp{tag}"), fint(aborted)])
+            rows.append([scw, "direct scan", R.get(f"{S}DirectCveRec{scw}"), "--", "--", "--", R.get(f"{S}NDirectFailed{scw}")])
+        return rows
+    head = ["Scanner", "SBOM", "CVEs", "Findings", "OS", "App", "Failed"]
+    out = [f"\\begin{{tabular}}{{@{{}}llrrrrr@{{}}}}", "\\toprule",
+           " & & \\multicolumn{4}{c}{Recall} & \\\\", "\\cmidrule(lr){3-6}", " & ".join(head) + " \\\\", "\\midrule",
+           f"\\multicolumn{{7}}{{@{{}}l}}{{\\emph{{Corpus ({R.get('NImages')} images)}}}} \\\\"]
+    out += [" & ".join(r) + " \\\\" for r in rq5_rows("")]
+    out += ["\\midrule", f"\\multicolumn{{7}}{{@{{}}l}}{{\\emph{{Docker Hub sample ({R.get('NSampleImages')} images)}}}} \\\\"]
+    out += [" & ".join(r) + " \\\\" for r in rq5_rows("Sample")]
+    out += ["\\bottomrule", "\\end{tabular}"]
+    tables["rq5"] = "\n".join(out) + "\n"
+
+    # ---------------- RQ4 fields in one unit (per cent), replacing the table that mixed shares and percentages
+    fc = pd.read_csv(T / "rq4_field_correctness.csv").set_index("tool")
+    rows = []
+    for t in TOOLS:
+        w = TOOLNAME[t]
+        R.add(f"LicenseCorrectPct{w}", fc.loc[t, "license_correct_when_both_known"], fpct, "results/tables/rq4_field_correctness.csv",
+              f"{t}: license correct (SPDX) when both known, per cent")
+        rows.append([TOOLTEX[t], R.get(f"PurlPresent{w}"), R.get(f"CpePresent{w}"), R.get(f"HashPresent{w}"), R.get(f"HashCorrect{w}"),
+                     R.get(f"LicensePresent{w}"), R.get(f"LicenseCorrectPct{w}"), R.get(f"SpdxIdentical{w}")])
+    tables["rq4_fields"] = table(["Tool", "purl", "CPE", "present", "correct", "present", "correct", "identical"], rows, "lrrrrrrr",
+                                 groups=[("", 3), ("Hash", 2), ("License", 2), ("SPDX", 1)])
+    return tables
+
+
 # ----------------------------------------------------------------------------- LaTeX tables
 def table(header: list[str], rows: list[list[str]], spec: str, total_last: bool = False,
           groups: list[tuple[str, int]] | None = None) -> str:
@@ -463,6 +731,10 @@ def table(header: list[str], rows: list[list[str]], spec: str, total_last: bool 
 
 
 GROUPS = [  # (title, macro-name prefixes) for the human review list; first match wins
+    ("JSS: effect sizes with bootstrap CIs", ("Eff", "NBootstrap", "BootstrapSeed")),
+    ("JSS: in-the-wild sample", ("NSample", "Sample")),
+    ("JSS: ground-truth audit and re-check on newer versions", ("NAudit", "AuditSeed", "NRecheck", "RecheckTrivy")),
+    ("JSS: direct image scans (RQ5 baseline)", ("DirectCveRec", "NDirectFailed")),
     ("RQ2: recall per target (lifecycle and base images)", ("RecTgt", "RecApp", "NAppGt")),
     ("Composition of strict errors on images", ("NFpImg", "NJavaMiss")),
     ("Merged SBOMs (tool combinations)", ("RecUnion", "PrecUnion", "NMissAll")),
@@ -493,6 +765,8 @@ def write_review(R: Registry):
              "Sensitivity analysis", "RQ3: recall by inclusion mechanism (images)", "Root-cause evidence",
              "RQ4: fields, formats, licenses", "RQ5: vulnerability findings", "Network dependence (cdxgen, Maven Central)",
              "Best-effort vs default configuration"]
+    if PAPER_NAME == "jss":
+        order += [g for g, _ in GROUPS if g.startswith("JSS:")]
     out = ["# Every number the paper may use", "",
            f"Generated by `scripts/paper_numbers.py` ({len(R.items)} numbers). Each is cross-checked where an independent",
            "path exists (`scripts/check_paper.py --numbers`). Printed form = what appears in the paper.", ""]
@@ -508,6 +782,8 @@ def write_review(R: Registry):
 def main() -> int:
     R = Registry()
     tables = build(R)
+    if PAPER_NAME == "jss":
+        tables = build_jss(R, tables)
     OUT.mkdir(parents=True, exist_ok=True)
     lines = ["% Generated by scripts/paper_numbers.py from results/ and ground_truth/ -- do not edit by hand.", ""]
     for name, it in R.items.items():
@@ -518,7 +794,7 @@ def main() -> int:
     for name, tex in tables.items():
         (OUT / f"tab_{name}.tex").write_text("% Generated by scripts/paper_numbers.py -- do not edit by hand.\n" + tex, encoding="utf-8")
     write_review(R)
-    log(f"{len(R.items)} numbers -> paper/generated/numbers.tex; {len(tables)} tables -> paper/generated/tab_*.tex")
+    log(f"{len(R.items)} numbers -> {OUT.relative_to(ROOT).as_posix()}/numbers.tex; {len(tables)} tables -> tab_*.tex")
     return 0
 
 

@@ -1,0 +1,73 @@
+%% Journal of Systems and Software (Elsevier), elsarticle preprint: single column, line numbers, author-year references.
+%% Build: P16_PAPER=jss python scripts/build_paper.py  (pinned TeX Live container; tools/versions.lock)
+%% Every number about OUR results is a macro from generated/numbers.tex (P16_PAPER=jss python scripts/paper_numbers.py).
+%% Numbers quoted from other papers are wrapped in \prior{...} and were checked against those papers.
+\documentclass[preprint,12pt,authoryear]{elsarticle}
+
+\usepackage{lineno}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta}
+
+\graphicspath{{figures/}}
+\setlength{\emergencystretch}{3em}   % single column: avoid overfull lines
+\input{generated/numbers}
+\newcommand{\prior}[1]{#1}            % a number reported by a cited work (not one of our results)
+\newcommand{\tool}[1]{\textsf{#1}}    % tool and file names set consistently
+
+\journal{Journal of Systems and Software}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{A Ground-Truth Study of SBOM Generation for Container Images: Coverage, Root Causes and Vulnerability-Scanning Impact}
+
+\author[iiitb]{Chahak Agarwal}
+\ead{Chahak.Agarwal@iiitb.ac.in}
+\author[iiitb]{Devdeep Sarkar}
+\ead{Devdeep.Sarkar@iiitb.ac.in}
+\author[iiitb]{Preet Chandrakar\corref{cor1}}
+\ead{Preet.Chandrakar@iiitb.ac.in}
+\author[iiitb]{B. Thangaraju}
+\ead{b.thangaraju@iiitb.ac.in}
+\cortext[cor1]{Corresponding author.}
+\affiliation[iiitb]{organization={International Institute of Information Technology Bangalore},
+            addressline={26/C Electronics City Phase 1, Hosur Road},
+            city={Bengaluru},
+            postcode={560100},
+            country={India}}
+
+\input{sections/00-abstract}
+
+\begin{keyword}
+Software bill of materials \sep SBOM generation \sep Container images \sep Software composition analysis \sep
+Vulnerability scanning \sep Software supply chain security \sep Empirical study
+\end{keyword}
+
+\end{frontmatter}
+
+\linenumbers
+
+\input{sections/01-introduction}
+\input{sections/02-background}
+\input{sections/03-related-work}
+\input{sections/04-study-design}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-threats}
+\input{sections/08-conclusion}
+\input{sections/09-backmatter}
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{references}
+
+\input{sections/10-vitae}
+
+\end{document}

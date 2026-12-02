@@ -1,0 +1,54 @@
+key,source,id,fetched_title,status
+balliu2023challenges,doi,10.1109/msec.2023.3302956,Challenges of Producing Software Bill of Materials for Java,ok
+yu2024correctness,doi,10.1109/dsn58291.2024.00018,On the Correctness of Metadata-Based SBOM Generation: A Differential Analysis Approach,ok
+rabbi2024microscope,doi,10.1145/3605098.3635927,SBOM Generation Tools Under Microscope: A Focus on The npm Ecosystem,ok
+cofano2024python,doi,10.1109/trustcom63139.2024.00077,SBOM Generation Tools in the Python Ecosystem: an In-Detail Analysis,ok
+benedetti2024impact,arxiv,2409.06390,The Impact of SBOM Generators on Vulnerability Assessment in Python: A Comparison and a Novel Approach,ok
+odonoghue2024impacts,doi,10.1145/3689944.3696164,Impacts of Software Bill of Materials (SBOM) Generation on Vulnerability Detection,ok
+manzimuneza2025compliance,doi,10.1109/saner-c66551.2025.00019,SBOM Generation Tools and Formats Affect Compliance with US Standard,ok
+bufalino2025sbomproof,arxiv,2510.05798,SBOMproof: Beyond Alleged SBOM Compliance for Supply Chain Security of Container Images,ok
+kawaguchi2024manual,doi,10.58346/jisis.2024.i3.011,Understanding the Effectiveness of SBOM Generation Tools for Manually Installed Packages in Docker Containers,ok
+zhou2026reality,doi,10.1145/3800506.3803490,A Reality Check on SBOM-based Vulnerability Management: An Empirical Study and A Path Forward,ok
+wu2026java,doi,10.1145/3766073,More than Meets the Eye: On Evaluating SBOM Tools in Java,ok
+wang2026adherence,doi,10.1145/3788692,A Large Scale Empirical Analysis on the Adherence Gap between Standards and Tools in SBOM,ok
+prado2026mindthegap,arxiv,2609.19920,Mind the Gap: How SBOM Specification Ambiguities Lead to Divergent Software Bills of Materials. An Empirical Tool Study,ok
+reichmann2026poking,arxiv,2606.02442,Poking Around in the Dark: Why a Shared Understanding of Components Matters,ok
+halbritter2024accuracy,doi,10.1145/3664476.3670926,Accuracy Evaluation of SBOM Tools for Web Applications and System-Level Software,ok
+sahay2026shoulder,manual,https://ssl.engineering.nyu.edu/papers/sahay_sbomit_scored_2026.pdf,Over the Shoulder: Improving SBOM Accuracy by Watching the Build,ok
+reddypalle2026darkmatter,arxiv,2606.13966,Software Dark Matter: Gazing at Uncharted Files to Navigate SBOM Integrations,ok
+song2024coe,arxiv,2408.16198,Chain-of-Experts (CoE): Reverse Engineering Software Bills of Materials for JavaScript Application Bundles through Code Clone Search,ok
+bufalino2025orca,doi,10.1145/3733827.3765531,ORCA: Unveiling Obscure Containers In The Wild,ok
+liu2026binarytpl,doi,10.1145/3808096,Understanding the Limitations of C/C++ Binary Third-Party Library Detection Tool: An Empirical Study at Scale,ok
+plate2023sbomvssbom,manual,https://www.endorlabs.com/learn/sbom-vs-sbom-comparing-sboms-from-different-tools-and-lifecycle-stages,SBOM vs. SBOM: Comparing SBOMs from Different Tools and Lifecycle Stages,ok
+odonoghue2025slr,arxiv,2506.03507,Software Bill of Materials in Software Supply Chain Security A Systematic Literature Review,ok
+mydin2026slr,doi,10.1002/appl.70209,SBOM Tooling Ecosystem: A Systematic Literature Review,ok
+xia2023empirical,doi,10.1109/icse48619.2023.00219,An Empirical Study on Software Bill of Materials: Where We Stand and the Road Ahead,ok
+stalnaker2024bomsaway,doi,10.1145/3597503.3623347,BOMs Away! Inside the Minds of Stakeholders: A Comprehensive Study of Bills of Materials for Software Systems,ok
+nocera2023adoption,doi,10.1109/icsme58846.2023.00016,Software Bill of Materials Adoption: A Mining Study from GitHub,ok
+ecma424,manual,https://ecma-international.org/publications-and-standards/standards/ecma-424/,"ECMA-424: CycloneDX Bill of Materials Specification, 2nd edition",ok
+ecma427,manual,https://ecma-international.org/publications-and-standards/standards/ecma-427/,"ECMA-427: Package-URL (PURL) Specification, 1st edition",ok
+spdx23,manual,https://spdx.github.io/spdx-spec/v2.3/,"The Software Package Data Exchange (SPDX) Specification, Version 2.3",ok
+spdx301,manual,https://spdx.github.io/spdx-spec/v3.0.1/,"The System Package Data Exchange (SPDX) Specification, Version 3.0.1",ok
+iso5962,manual,https://www.iso.org/standard/81870.html,ISO/IEC 5962:2021 Information technology -- SPDX Specification V2.2.1,ok
+ntia2021minimum,manual,https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom,The Minimum Elements For a Software Bill of Materials (SBOM),ok
+cisa2025minimum,manual,https://www.cisa.gov/resources-tools/resources/2025-minimum-elements-software-bill-materials-sbom,2025 Minimum Elements for a Software Bill of Materials (SBOM): Public Comment Draft,"ok (web search: CISA page and PDF (2025-08/2025_CISA_SBOM_Minimum_Elements.pdf): 'Public Comment Draft, August 2025'; new elements Component Hash, License, Generation Context; cisa.gov refuses automated requests (HTTP 403))"
+enisa2026sbom,manual,https://www.enisa.europa.eu/publications/sbom-adoption-state-of-play-2026,SBOM Adoption State of Play -- 2026,ok
+eo14028,manual,https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity,Executive Order 14028: Improving the Nation's Cybersecurity,ok
+cra2024,manual,https://eur-lex.europa.eu/eli/reg/2024/2847/oj,Regulation (EU) 2024/2847 of the European Parliament and of the Council of 23 October 2024 on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) 2019/1020 and Directive (EU) 2020/1828 (Cyber Resilience Act),"ok (web search: EUR-Lex text: full title as above, OJ L 2024/2847 of 20.11.2024, ELI http://data.europa.eu/eli/reg/2024/2847/oj; Annex I Part II(1) requires an SBOM covering at least top-level dependencies; EUR-Lex serves scripts no content)"
+pep770,manual,https://peps.python.org/pep-0770/,PEP 770 -- Improving measurability of Python packages with Software Bill-of-Materials,ok
+syft,manual,https://github.com/anchore/syft,Syft: CLI tool and library for generating a Software Bill of Materials (version 1.57.2),ok
+trivy,manual,https://github.com/aquasecurity/trivy,Trivy: security scanner (version 0.76.2),ok
+cdxgen,manual,https://github.com/CycloneDX/cdxgen,cdxgen: CycloneDX Generator (version 13.2.0),ok
+grype,manual,https://github.com/anchore/grype,Grype: vulnerability scanner for container images and filesystems (version 0.122.1),ok
+cochran1950,doi,10.2307/2332378,The Comparison of Percentages in Matched Samples,ok
+mcnemar1947,doi,10.1007/bf02295996,Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages,ok
+holm1979,manual,https://www.jstor.org/stable/4615733,A Simple Sequentially Rejective Multiple Test Procedure,"ok (web search: Semantic Scholar record (vol 6, pp 65-70, 1979) and JSTOR issue listing Vol. 6, No. 2 (1979); JSTOR blocks automated access)"
+friedman1937,doi,10.1080/01621459.1937.10503522,The Use of Ranks to Avoid the Assumption of Normality Implicit in the Analysis of Variance,ok
+dann2022challenges,doi,10.1109/tse.2021.3101739,Identifying Challenges for OSS Vulnerability Scanners - A Study & Test Suite,ok
+tobar2025plugfest,manual,10.1184/R1/28893080,Software Bill of Materials (SBOM) Harmonization Plugfest 2024,ok
+shu2017dockerhub,doi,10.1145/3029806.3029832,A Study of Security Vulnerabilities on Docker Hub,ok
+zerouali2019outdated,doi,10.1109/saner.2019.8668013,"On the Relation between Outdated Docker Containers, Severity Vulnerabilities, and Bugs",ok
+imtiaz2021sca,doi,10.1145/3475716.3475769,A comparative study of vulnerability reporting by software composition analysis tools,ok
+ponta2018beyond,doi,10.1109/icsme.2018.00054,Beyond Metadata: Code-Centric and Usage-Based Analysis of Known Vulnerabilities in Open-Source Software,ok
+ladisa2023sok,doi,10.1109/sp46215.2023.10179304,SoK: Taxonomy of Attacks on Open-Source Software Supply Chains,ok
+p16dataset,manual,10.5281/zenodo.RESERVED,Replication package for: A Ground-Truth Study of SBOM Generation for Container Images,ok (web search: our own replication package; the DOI is reserved on Zenodo and replaces RESERVED before submission (scripts/check_submission.py fails until then))

@@ -9,7 +9,8 @@ The zip is then unpacked into a fresh directory and compiled there with the same
 (pinned TeX Live, no errors, no undefined citations or references, no missing files, no BibTeX warnings).
 On Overleaf: New Project > Upload Project > select the zip; the compiler is pdfLaTeX, main document main.tex.
 
-Usage: python scripts/make_overleaf.py
+Usage: python scripts/make_overleaf.py   (P16_PAPER=jss: paper-jss/ -> dist/p16-paper-jss-overleaf.zip,
+       with elsarticle.cls and elsarticle-harv.bst instead of the IEEE files)
 """
 from __future__ import annotations
 
@@ -18,14 +19,15 @@ import shutil
 import zipfile
 
 from build_paper import compile_dir
-from common import ROOT, WORK, log, plain
+from common import PAPER_DIR, PAPER_NAME, ROOT, WORK, log, plain
 
-PAPER = ROOT / "paper"
-ZIP = ROOT / "dist" / "p16-paper-overleaf.zip"
+PAPER = PAPER_DIR
+ZIP = ROOT / "dist" / ("p16-paper-jss-overleaf.zip" if PAPER_NAME == "jss" else "p16-paper-overleaf.zip")
+CLASS_FILES = ("elsarticle.cls", "elsarticle-harv.bst") if PAPER_NAME == "jss" else ("IEEEtran.cls", "IEEEtran.bst")
 
 
 def members() -> list:
-    files = [PAPER / f for f in ("main.tex", "references.bib", "IEEEtran.cls", "IEEEtran.bst")]
+    files = [PAPER / f for f in ("main.tex", "references.bib", *CLASS_FILES)]
     files += sorted((PAPER / "sections").glob("*.tex"))
     files += [PAPER / "generated" / "numbers.tex"] + sorted((PAPER / "generated").glob("tab_*.tex"))
     used = set()            # only the figures the text includes (the others stay in the repository)

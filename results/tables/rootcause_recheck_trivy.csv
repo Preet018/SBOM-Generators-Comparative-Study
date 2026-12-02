@@ -1,0 +1,6 @@
+check,description,trivy_0.76.2,trivy_0.77.0
+probe_regular_pkg,reports the regular package of the hard-link probe (1 = yes),1,1
+probe_linked_pkg,reports the linked package of the hard-link probe (1 = yes),0,0
+ghost_app_npm_found,Ghost application npm packages found strictly (of 890),5,5
+debian_cves_from_syft_sbom,distinct CVEs that trivy sbom finds in Syft's SBOM of debian:bookworm-slim,29,29
+debian_cves_from_own_sbom,distinct CVEs that trivy sbom finds in Trivy's own SBOM of the same image,118,118

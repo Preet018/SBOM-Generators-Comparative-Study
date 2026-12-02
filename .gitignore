@@ -31,3 +31,15 @@ dist/
 paper/**/*.fdb_latexmk
 paper/**/*.fls
 paper/main.pdf
+
+# JSS paper: LaTeX build files and outputs (rebuilt by P16_PAPER=jss python scripts/build_paper.py)
+paper-jss/*.aux
+paper-jss/*.log
+paper-jss/*.out
+paper-jss/*.bbl
+paper-jss/*.blg
+paper-jss/*.spl
+paper-jss/*.fls
+paper-jss/*.fdb_latexmk
+paper-jss/*.synctex.gz
+paper-jss/*.pdf

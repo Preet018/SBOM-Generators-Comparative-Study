@@ -46,6 +46,13 @@ if STUDY not in ("main", "sample"):
     raise SystemExit(f"P16_STUDY must be 'main' or 'sample', not {STUDY!r}")
 CATALOG_FILE = ROOT / ("targets_sample.yaml" if STUDY == "sample" else "targets.yaml")
 RESULTS_DIR = ROOT / "results" / "sample" if STUDY == "sample" else ROOT / "results"
+# Two versions of the paper share the scripts and the results but never each other's files:
+#   ieee (default)        the IEEE draft the supervisor reviewed: paper/
+#   jss  (P16_PAPER=jss)  the Journal of Systems and Software version (Elsevier elsarticle): paper-jss/
+PAPER_NAME = os.environ.get("P16_PAPER", "ieee")
+if PAPER_NAME not in ("ieee", "jss"):
+    raise SystemExit(f"P16_PAPER must be 'ieee' or 'jss', not {PAPER_NAME!r}")
+PAPER_DIR = ROOT / ("paper-jss" if PAPER_NAME == "jss" else "paper")
 
 PLATFORM = "linux/amd64"
 

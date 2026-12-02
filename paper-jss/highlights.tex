@@ -1,0 +1,16 @@
+%% Highlights (JSS: 3-5 bullets, each at most 85 characters including spaces; submitted as a separate file).
+%% Numbers are macros from generated/numbers.tex; scripts/check_submission.py expands them and checks the lengths.
+\documentclass[12pt]{article}
+\input{generated/numbers}
+\pagestyle{empty}
+\sloppy
+\begin{document}
+\section*{Highlights}
+\begin{itemize}
+\item Validated ground truth for Syft, Trivy and cdxgen on \NImages{} container images
+\item Scanners lose most OS findings when reading another vendor's SBOM
+\item pnpm hard links and registry throttling yield silently incomplete SBOMs
+\item No generator is best; merging Syft and cdxgen raises recall to \RecUnionSyftCdxgenImg{}
+\item Main tool-specific gaps are traced to causes and rechecked on the newest releases
+\end{itemize}
+\end{document}

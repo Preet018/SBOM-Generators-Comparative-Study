@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite it as below."
+title: "Replication package for: A Ground-Truth Study of SBOM Generation for Container Images: Coverage, Root Causes and Vulnerability-Scanning Impact"
+type: dataset
+version: "1"
+date-released: "2026-12-05"
+doi: "10.5281/zenodo.RESERVED"
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/Preet018/SBOM-Generators-Comparative-Study"
+authors:
+  - family-names: Agarwal
+    given-names: Chahak
+    affiliation: International Institute of Information Technology Bangalore
+  - family-names: Sarkar
+    given-names: Devdeep
+    affiliation: International Institute of Information Technology Bangalore
+  - family-names: Chandrakar
+    given-names: Preet
+    affiliation: International Institute of Information Technology Bangalore
+  - family-names: Thangaraju
+    given-names: B.
+    affiliation: International Institute of Information Technology Bangalore
+    orcid: "https://orcid.org/0000-0002-1960-6585"
+keywords:
+  - software bill of materials
+  - SBOM
+  - container images
+  - vulnerability scanning
+  - software supply chain security

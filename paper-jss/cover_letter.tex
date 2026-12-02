@@ -1,0 +1,29 @@
+%% Cover letter for the JSS submission. Numbers are macros from generated/numbers.tex (checked by check_paper.py).
+\documentclass[11pt]{letter}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\input{generated/numbers}
+\signature{Preet Chandrakar (corresponding author)\\on behalf of all authors}
+\address{International Institute of Information Technology Bangalore\\26/C Electronics City Phase 1, Hosur Road\\Bengaluru 560100, India\\\href{mailto:Preet.Chandrakar@iiitb.ac.in}{Preet.Chandrakar@iiitb.ac.in}}
+\date{5 December 2026}
+\begin{document}
+\begin{letter}{The Editors-in-Chief\\Journal of Systems and Software}
+\opening{Dear Editors,}
+
+We submit the manuscript ``A Ground-Truth Study of SBOM Generation for Container Images: Coverage, Root Causes and Vulnerability-Scanning Impact'' by Chahak Agarwal, Devdeep Sarkar, Preet Chandrakar and B.~Thangaraju for consideration as a research article in the Journal of Systems and Software.
+
+Software bills of materials are now required by regulation in the United States and the European Union, yet almost all of them are produced by generators whose output is rarely checked against what the software actually contains. We compare the three most widely used open-source generators, Syft, Trivy and cdxgen, against a validated, component-level ground truth on \NTargets{} controlled targets, \NImages{} of them container images, and repeat the measurement on \NSampleImages{} Docker Hub official images. The study makes three findings that matter for practice: a vulnerability scanner that reads another vendor's SBOM keeps only \FindRecOSTrivyCdxgen{} to \FindRecOSGrypeCdxgen{} of the operating-system findings, because the link from a binary package to its source package has no standard field; generators fail silently, producing valid-looking but incomplete SBOMs with a successful exit code; and because the tools miss different components, merging the SBOMs of Syft and cdxgen raises image recall to \RecUnionSyftCdxgenImg{}.
+
+The two most closely related evaluations, by Prado et al.\ and Reichmann et al.\ (both 2026), study the same generators on source projects. Our work differs in what is scanned (container images, where operating-system and language packages and unusual installation methods occur together), in the reference (an inventory extracted from the installed artifact and checked by independent oracles and an audit of a random sample), in following the same applications from source to artifact to image, in tracing each tool-specific behavior to its cause and re-checking it on the newest releases, and in measuring the downstream effect on vulnerability scanning. The last subsection of the related work states these differences in detail.
+
+The manuscript is longer than a typical JSS article (in the single-column review layout with line numbers). The length comes from five research questions on one shared corpus, the tables needed to make every number traceable to the data, and a practitioner guide; we would be glad to move material to an appendix or supplementary file if the editors prefer.
+
+All data, scripts and results are archived on Zenodo, and every number in the paper is regenerated from the archived data by the replication package. We would like to take part in the JSS Open Science Initiative.
+
+This manuscript has not been published and is not under consideration for publication elsewhere. All authors have approved the submitted version and declare no competing interests. The use of generative AI in preparing the manuscript is declared in the manuscript.
+
+\closing{Yours sincerely,}
+\end{letter}
+\end{document}

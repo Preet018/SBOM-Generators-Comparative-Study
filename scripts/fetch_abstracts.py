@@ -18,7 +18,7 @@ import xml.etree.ElementTree as ET
 
 import yaml
 
-from common import ROOT, WORK, log
+from common import PAPER_DIR, ROOT, WORK, log
 
 OUT = WORK / "cache" / "abstracts"
 UA = {"User-Agent": "p16-sbom-study (abstract check)"}
@@ -42,7 +42,7 @@ def get(url: str) -> bytes:
 
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
-    entries = yaml.safe_load((ROOT / "paper" / "bib" / "sources.yaml").read_text(encoding="utf-8"))
+    entries = yaml.safe_load((PAPER_DIR / "bib" / "sources.yaml").read_text(encoding="utf-8"))
     got = missing = 0
     for e in entries:
         f = OUT / f"{e['key']}.json"

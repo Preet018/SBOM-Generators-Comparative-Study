@@ -1,0 +1,60 @@
+\section{Related Work}\label{sec:related}
+
+\begin{table*}[!t]
+\caption{Selected prior evaluations of SBOM generators and this study. Counts are those reported by the cited authors.}
+\label{tab:related}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.21\textwidth}>{\raggedright\arraybackslash}p{0.16\textwidth}c>{\raggedright\arraybackslash}p{0.09\textwidth}@{}}
+\toprule
+Study & Generators & Subjects & Reference & Images & Stages \\
+\midrule
+\citet{wang2026adherence} & six tools & \prior{3,287} repositories & agreement between tools & -- & source \\
+\citet{prado2026mindthegap} & Syft, Trivy, cdxgen & over \prior{3,000} JS and Rust projects & lockfiles & -- & source \\
+\citet{reichmann2026poking} & cdxgen, Syft, Trivy, ORT, sbom-tool & six languages & constructed ground truth & -- & source \\
+\citet{tobar2025plugfest} & \prior{21} participants & \prior{nine} targets, \prior{243} SBOMs & baseline SBOMs & -- & source, build \\
+\citet{odonoghue2024impacts} & Syft, Trivy & \prior{2,313} Docker images & none & \checkmark & image \\
+\citet{manzimuneza2025compliance} & Syft, Trivy & \prior{2,225} Docker Hub images & none (quality score) & \checkmark & image \\
+\citet{kawaguchi2024manual} & two open-source tools & over \prior{3,500} Docker Hub images & manual installs only & \checkmark & image \\
+This study & Syft, Trivy, cdxgen & \NTargets{} targets and \NSampleImages{} sampled images & validated inventory & \checkmark & S1, S2, S3 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab:related} summarizes the evaluations closest to ours. We group them by what is scanned, then discuss work on vulnerability scanning and on components that leave little metadata, and finally state what our study adds to the two closest evaluations.
+
+\subsection{Generator evaluations on source code}
+
+Most evaluations scan source repositories, where a lockfile or the build tool can supply the expected dependencies. The largest is that of \citet{wang2026adherence}, who generated \prior{55,444} SBOMs with six tools from \prior{3,287} repositories; they measured inter-tool consistency of package detection as low as \prior{7.84}--\prior{12.77\%}, depending on the language, and found that fewer than \prior{20\%} of reported licenses are accurate. \citet{zhou2026reality} showed, on \prior{2,414} repositories, that lockfiles combined with a strong package manager yield accurate and consistent SBOMs, and moved the problem downstream: in their case study \prior{92.0\%} of scanner findings were false positives, mostly in unreachable code. \citet{yu2024correctness} compared four generators differentially on source repositories, found inconsistent SBOMs and omitted dependencies in all of them, and showed that differences in how the tools parse manifests can be exploited to hide packages from an SBOM.
+
+Several studies focus on one ecosystem. For Java, \citet{balliu2023challenges} examined six tools on complex open-source Java projects and reported challenges in producing accurate SBOMs, and \citet{wu2026java} built a benchmark of \prior{152} projects and found that the tools fall short on dependencies that are loaded dynamically or copied in as source code. For npm, \citet{rabbi2024microscope} compared four tools, among them Syft and cdxgen, on \prior{50} projects and found large differences in the component details they extract. For Python, \citet{cofano2024python} traced incomplete and incorrect SBOMs of four tools to dependency versions, metadata files and remote dependencies, and \citet{benedetti2024impact} showed that these inaccuracies change the results of vulnerability tools that consume the SBOMs. \citet{halbritter2024accuracy} checked small projects in four languages by hand and found that many tools produced incomplete SBOMs and that no tool met every requirement.
+
+The study closest to ours is that of \citet{prado2026mindthegap}, who evaluated the same three generators on over \prior{3,000} JavaScript and Rust projects against lockfile-derived ground truth. On JavaScript, Syft covered \prior{43.78\%} of the dependencies and Trivy \prior{32.71\%}, against \prior{98.72}--\prior{99.91\%} for cdxgen; on Rust the gap was smaller. They attribute most differences to deliberate choices about dependency scope, naming and provenance rather than to bugs. Their analysis of SBOM fields checks whether a field is present, and the authors point out that presence does not establish that the value is correct. \citet{reichmann2026poking} approached the problem from the other side: they first enumerated the mechanisms by which a component can enter software, then tested five generators, including our three, on each mechanism across six languages, and found that every tool misses some mechanisms. We adopt their notion of inclusion mechanisms to classify misses, but measure them in container images.
+
+\subsection{Generators on container images}
+
+Container studies are larger but rarely have a ground truth. \citet{odonoghue2024impacts} generated SBOMs for \prior{2,313} images with Syft and Trivy in both formats and scanned them with three vulnerability scanners; the number of reported vulnerabilities varied strongly with the generator. \citet{manzimuneza2025compliance} used \prior{2,225} images to show that NTIA compliance scores depend more on the generator than on the format. Neither study can say which SBOM is right. SBOMproof examines generators and scanners, including cloud services, but only for the operating-system packages of Linux base images; the tools proved largely incompatible, many vulnerabilities went undetected, and the authors describe an ``SBOM confusion'' vulnerability that arises from inconsistent formats \citep{bufalino2025sbomproof}. \citet{kawaguchi2024manual} focused on software installed outside any package manager: \prior{51\%} of more than \prior{3,500} popular images contained such software, and the tools missed \prior{30}--\prior{70\%} of it. \citet{bufalino2025orca} showed that popular images whose file systems were modified after installation can hide their contents from composition-analysis tools, many of which then fail to analyze them.
+
+The SEI SBOM Harmonization Plugfest collected \prior{243} SBOMs from \prior{21} participants for \prior{nine} software targets and found large differences in both the components listed and the minimum elements filled in, even for the same target at the same lifecycle phase \citep{tobar2025plugfest}. Its recommendations include stating the lifecycle phase for which an SBOM was generated, which our lifecycle results support with measurements. The only comparison across lifecycle stages of the same application that we are aware of is an industry report that follows a single Spring Boot application from source to image \citep{plate2023sbomvssbom}.
+
+\subsection{Vulnerability scanning and software composition analysis}
+
+SBOM generators share their detection problems with software composition analysis (SCA) tools, which identify vulnerable dependencies directly. \citet{imtiaz2021sca} compared nine SCA tools on one web application and found that the numbers of reported vulnerable dependencies and vulnerabilities differ by an order of magnitude between tools; they advise against relying on a single tool. \citet{dann2022challenges} showed that dependencies that are re-compiled, re-bundled, stripped of their metadata or re-packaged, which is common in Java, are handled by none of the scanners they tested in all cases, a finding that our shaded and metadata-less JARs reproduce for SBOM generators. \citet{ponta2018beyond} argued that identification by metadata alone is insufficient and proposed a code-centric analysis of the vulnerable code that an application can reach. On the image side, \citet{shu2017dockerhub} found more than \prior{180} vulnerabilities on average, across all versions, in official and community Docker Hub images, and \citet{zerouali2019outdated} related outdated packages in Debian-based images to vulnerabilities and bugs. These studies measure the vulnerabilities in images; we measure how much of that picture survives when the inventory is exchanged as an SBOM between tools of different vendors.
+
+\subsection{Components that leave little metadata}
+
+Several works target the components that metadata-based generators cannot see. \citet{reddypalle2026darkmatter} measured the share of files in Docker Hub images, Maven artifacts and plugin marketplaces that no package metadata accounts for and showed that such files can hide known-vulnerable software. \citet{song2024coe} reverse-engineered SBOMs from bundled JavaScript applications, the case that defeats all three of our generators, and \citet{liu2026binarytpl} built a large benchmark for detecting third-party libraries in C/C++ binaries and found that existing tools often underperform. \citet{sahay2026shoulder} avoid the problem by recording the components a build actually uses. Studies of practice point the same way: interviews and surveys describe the state of SBOM practice \citep{xia2023empirical} and name deficiencies in SBOM tools among the main challenges \citep{stalnaker2024bomsaway}, open-source adoption of SBOM tools is still low \citep{nocera2023adoption}, and two systematic reviews identify incomplete and inaccurate generation as a central open problem \citep{odonoghue2025slr,mydin2026slr}.
+
+\subsection{What this study adds to Prado et al.\ and Reichmann et al.}\label{sec:novelty}
+
+The two evaluations closest to ours test the same generators, so we state the differences explicitly.
+\begin{itemize}
+\item \emph{What is scanned.} \citet{prado2026mindthegap} and \citet{reichmann2026poking} scan source projects. We scan container images, where the operating-system packages and the language ecosystems appear together, and where installation methods such as hard links, custom directories, copied archives and static linking occur that a source project does not show.
+\item \emph{What counts as the truth.} Prado et al.\ derive the expected dependencies from lockfiles, and Reichmann et al.\ construct test cases for each mechanism. We extract the inventory of every target from the installed artifact itself, check it against independent oracles that run inside the image, and re-verify a random sample of records and matches against the raw evidence.
+\item \emph{The lifecycle.} We follow the same applications from source tree to built artifact to images on several base images, which separates what depends on the project files from what depends on the generator.
+\item \emph{Why tools miss components.} Beyond classifying misses, we trace each tool-specific behavior to the tool's configuration, its source code or a controlled probe, re-check it on the newest release, and report it to the maintainers where it was not already reported.
+\item \emph{Correctness and consequences.} Where Prado et al.\ check that fields are present, we check that hashes match the files and that licenses match the declared ones, and we measure the effect of each generator on two vulnerability scanners against a reference SBOM and against the scanners' own image scans.
+\item \emph{Generalization.} We complement the controlled corpus with a stratified sample of popular Docker Hub official images, selected by a documented rule from all official images.
+\end{itemize}
+Our corpus is much smaller than those of the large-scale studies. We traded scale for an inventory that is exact for every target, which is what allows recall, precision and field correctness to be measured rather than estimated from agreement between tools.

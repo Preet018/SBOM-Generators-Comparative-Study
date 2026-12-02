@@ -14,10 +14,10 @@ import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 
-from common import ROOT, RESULTS_DIR, log  # noqa: E402
+from common import PAPER_DIR, PAPER_NAME, RESULTS_DIR, ROOT, log  # noqa: E402
 
 T = RESULTS_DIR / "tables"
-OUT = ROOT / "paper" / "figures"
+OUT = PAPER_DIR / "figures"
 TOOLS = ["syft", "trivy", "cdxgen"]
 LABEL = {"syft": "Syft", "trivy": "Trivy", "cdxgen": "cdxgen"}
 COLOR = {"syft": "#2a78d6", "trivy": "#eb6834", "cdxgen": "#1baf7a"}
@@ -45,21 +45,24 @@ def save(fig, name):
     fig.savefig(OUT / f"{name}.pdf", bbox_inches="tight", metadata={"CreationDate": None})   # byte-stable PDFs
     fig.savefig(OUT / f"{name}.png", dpi=200, bbox_inches="tight")
     plt.close(fig)
-    log(f"wrote paper/figures/{name}.pdf/.png")
+    log(f"wrote {OUT.relative_to(ROOT).as_posix()}/{name}.pdf/.png")
 
 
 # ----------------------------------------------------------------------------- Fig. RQ1: recall & precision by layer
 LAYER_NAME = {"os": "OS packages", "java": "Java (Maven)", "npm": "npm", "python": "Python (PyPI)",
-              "go": "Go modules", "native": "Native / vendored"}
+              "go": "Go modules", "cargo": "Rust crates (in wheels)", "native": "Native / vendored"}
 
 
 def fig_rq1():
     overall = pd.read_csv(T / "rq1_overall_images.csv").set_index("tool")
     by_layer = pd.read_csv(T / "rq1_by_layer_images.csv")
-    rows = ["all"] + [l for l in ["os", "java", "npm", "python", "go", "native"] if l in set(by_layer.layer)]
+    if PAPER_NAME == "jss":   # the JSS version also shows the Rust crates, so that the layers add up to all components
+        from paper_numbers import cargo_layer
+        by_layer = pd.concat([by_layer, cargo_layer()], ignore_index=True)
+    rows = ["all"] + [l for l in ["os", "java", "npm", "python", "go", "cargo", "native"] if l in set(by_layer.layer)]
     n_of = {l: int(by_layer[by_layer.layer == l].gt_components.iloc[0]) for l in rows if l != "all"}
     n_of["all"] = int(overall.gt_components.iloc[0])
-    fig, axes = plt.subplots(1, 2, figsize=(WIDTH, 2.6), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(WIDTH, 2.6 if len(rows) <= 7 else 2.95), sharey=True)
     for ax, metric, title in zip(axes, ["recall_strict", "precision_strict"], ["Recall (strict)", "Precision (strict)"]):
         for i, layer in enumerate(rows):
             for j, tool in enumerate(TOOLS):

@@ -2,6 +2,7 @@
 # Format: name=image@digest  # version reported by the tool
 SYFT_IMAGE=anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a  # syft 1.57.2 (built 2026-11-16)
 TRIVY_IMAGE=aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb  # trivy 0.76.2
+TRIVY_RECHECK_IMAGE=aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36  # trivy 0.77.0 (released 2026-12-02), re-check only (scripts/recheck_trivy.py)
 CDXGEN_IMAGE=ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e  # cdxgen 13.2.0 (Node.js 24.21.0)
 # Re-check of the root causes on the latest release at submission time (scripts/recheck_versions.py, pulled 2 Dec 2026)
 CDXGEN_RECHECK_IMAGE=ghcr.io/cdxgen/cdxgen@sha256:c30044472bf49a4cb61d3b537db9e29610c3f9669fe66b4833f6ea6b1e0d2b73  # cdxgen 13.9.0 (Node.js 26.12.1)
