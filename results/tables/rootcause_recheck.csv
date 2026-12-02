@@ -1,0 +1,17 @@
+check,description,cdxgen_13.2.0,cdxgen_13.9.0
+probe_regular_pkg,reports the regular package of the hard-link probe (1 = yes),1,1
+probe_linked_pkg,reports the linked package of the hard-link probe (1 = yes),0,0
+ghost_app_npm_found,Ghost application npm packages found strictly (of 890),0,0
+ghost_pnpm_only_found,identities that exist only in a pnpm store found (of 1128),0,0
+shaded_found,libraries shaded into a JAR found (of 2),0,0
+python_outside_site_packages_found,Python packages installed with pip --target found (of 27),0,0
+wheel_embedded_crates_found,Rust crates from SBOMs embedded in wheels found (of 101),101,101
+gradle_build_failed,Gradle build failure in the log (1 = yes),1,1
+gradle_exit_code,exit code on the Gradle source tree,0,0
+gradle_maven_components,Maven components reported for the Gradle source tree,0,0
+empty_project_spdx_exit,exit code with CycloneDX + SPDX output on a project without components,1,1
+spdx_packages_with_purpose,SPDX 3 packages that state a primary purpose (P-S3-pred),0/459,0/623
+code_404_ignored,"source lines matching `includes(""404"")`: Maven search errors containing 404 are not reported",2,1
+code_first_pom_properties,source lines matching `pomPropertiesFiles[0]`: only the first pom.properties of a JAR is read,1,0
+code_eco_dir_names,source lines matching `ecoDirNames`: image scanner looks only in fixed ecosystem directory names,2,2
+code_dot_dirs,source lines matching `dot: includeDot`: file search skips dot-directories unless asked,1,1

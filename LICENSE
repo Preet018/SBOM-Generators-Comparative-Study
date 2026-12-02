@@ -1,0 +1,35 @@
+MIT License
+
+Copyright (c) 2026 Chahak Agarwal, Devdeep Sarkar, Preet Chandrakar and B. Thangaraju
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+Scope
+
+This licence covers the study's code (scripts/, variants/, run_all.sh,
+run_all.ps1, paper build files) and the authors' own projects in the corpus
+(corpus/bakery-inventory-management, corpus/log-anomaly-detection,
+corpus/multi-client-tcp-server).
+
+Third-party software in corpus/ keeps its own licence, for example
+corpus/spring-petclinic-gradle (Apache License 2.0, see its LICENSE.txt).
+
+Data and results (ground_truth/, results/, the generated SBOMs and scan
+outputs) are licensed under CC BY 4.0; see LICENSE-DATA.

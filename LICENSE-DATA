@@ -1,0 +1,25 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Chahak Agarwal, Devdeep Sarkar, Preet Chandrakar and B. Thangaraju
+
+The data and results of this study are licensed under the Creative Commons
+Attribution 4.0 International License:
+
+  ground_truth/      the validated ground truth of every scan target
+  results/           all result tables, run records, sampling frame and audit
+  paper figures      paper/figures/, paper-jss/figures/
+  data archive       the generated SBOMs, vulnerability-scanner outputs and
+                     tool logs published with the paper (Zenodo record)
+
+You are free to share (copy and redistribute in any medium or format) and to
+adapt (remix, transform and build upon) the material for any purpose, even
+commercially, provided you give appropriate credit, provide a link to the
+licence, and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Please cite the accompanying paper and the Zenodo record when you use the data.
+
+The SBOMs and scan outputs describe third-party container images and software;
+those images and packages remain under their own licences. The code of the
+study is licensed separately under the MIT licence (see LICENSE).
