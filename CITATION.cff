@@ -4,7 +4,7 @@ title: "Replication package for: A Ground-Truth Study of SBOM Generation for Con
 type: dataset
 version: "1"
 date-released: "2026-12-05"
-doi: "10.5281/zenodo.RESERVED"
+doi: "10.5281/zenodo.24776426"
 license: [MIT, CC-BY-4.0]
 repository-code: "https://github.com/Preet018/SBOM-Generators-Comparative-Study"
 authors:

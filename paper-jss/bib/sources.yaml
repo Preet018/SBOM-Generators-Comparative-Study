@@ -343,8 +343,8 @@
   author: "Agarwal, Chahak and Sarkar, Devdeep and Chandrakar, Preet and Thangaraju, B."
   howpublished: "[dataset] Zenodo, version 1"
   year: 2026
-  doi: "10.5281/zenodo.RESERVED"
-  url: https://doi.org/10.5281/zenodo.RESERVED
+  doi: "10.5281/zenodo.24776426"
+  url: https://doi.org/10.5281/zenodo.24776426
   verified_by: search
-  evidence: "our own replication package; the DOI is reserved on Zenodo and replaces RESERVED before submission (scripts/check_submission.py fails until then)"
+  evidence: "our own replication package; DOI reserved on Zenodo on 3 December 2026 and published with the record"
   for: "data availability (Option C research data)"

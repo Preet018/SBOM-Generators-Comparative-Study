@@ -117,7 +117,7 @@ The corpus has **45 scan targets, 34 of them container images**:
 
 ## Reproducing the Study
 
-The replication package has three archives (`scripts/make_archive.py`): the repository, the data (every SBOM and scan output, 394 MB) and, optionally, the frozen vulnerability-DB snapshots. Unpack them into one folder, then:
+The replication package is archived on Zenodo: [doi:10.5281/zenodo.24776426](https://doi.org/10.5281/zenodo.24776426). It has three archives (`scripts/make_archive.py`): the repository, the data (every SBOM and scan output, 394 MB) and, optionally, the frozen vulnerability-DB snapshots. Unpack them into one folder, then:
 
 ```bash
 ./run_all.sh analysis     # every table and figure from the archived SBOMs; no Docker; ~4 minutes; checks exactness

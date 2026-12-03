@@ -122,7 +122,8 @@ def main() -> int:
         info["bytes"] = p.stat().st_size
         info["sha256"] = sha256(p)
         sums.append(f"{info['sha256']}  {name}")
-    (DIST / "SHA256SUMS").write_text("\n".join(sums) + "\n", encoding="utf-8")
+    with open(DIST / "SHA256SUMS", "w", encoding="utf-8", newline="\n") as f:   # LF, so `sha256sum -c` works on any OS
+        f.write("\n".join(sums) + "\n")
     write_json(DIST / "MANIFEST.json", manifest)
     for name, info in manifest["archives"].items():
         log(f"  {name}: {info['bytes'] / 1e6:.1f} MB (from {info['bytes_uncompressed'] / 1e6:.1f} MB)")

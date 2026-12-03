@@ -51,4 +51,4 @@ zerouali2019outdated,doi,10.1109/saner.2019.8668013,"On the Relation between Out
 imtiaz2021sca,doi,10.1145/3475716.3475769,A comparative study of vulnerability reporting by software composition analysis tools,ok
 ponta2018beyond,doi,10.1109/icsme.2018.00054,Beyond Metadata: Code-Centric and Usage-Based Analysis of Known Vulnerabilities in Open-Source Software,ok
 ladisa2023sok,doi,10.1109/sp46215.2023.10179304,SoK: Taxonomy of Attacks on Open-Source Software Supply Chains,ok
-p16dataset,manual,10.5281/zenodo.RESERVED,Replication package for: A Ground-Truth Study of SBOM Generation for Container Images,ok (web search: our own replication package; the DOI is reserved on Zenodo and replaces RESERVED before submission (scripts/check_submission.py fails until then))
+p16dataset,manual,10.5281/zenodo.24776426,Replication package for: A Ground-Truth Study of SBOM Generation for Container Images,ok (web search: our own replication package; DOI reserved on Zenodo on 3 December 2026 and published with the record)
