@@ -108,7 +108,8 @@ SUBJECT_TITLE = {"bakery-backend": "Bakery backend, Java dependencies",
 def fig_rq2():
     d = pd.read_csv(T / "rq2_app_layer_by_stage.csv")
     subjects = [s for s in SUBJECT_TITLE if s in set(d.subject)]
-    fig, axes = plt.subplots(len(subjects), 1, figsize=(WIDTH, 1.87 * len(subjects)))
+    panel = 1.45 if PAPER_NAME == "jss" else 1.87   # JSS: one column of a two-column page, so keep panels compact
+    fig, axes = plt.subplots(len(subjects), 1, figsize=(WIDTH, panel * len(subjects)))
     for ax, subj in zip(axes, subjects):
         s = d[d.subject == subj]
         order = [t for t in STAGE_LABEL if t in set(s.target)]
@@ -149,7 +150,8 @@ def fig_rq3():
     d = pd.read_csv(T / "rq3_recall_by_mechanism_images.csv").set_index("mechanism")
     d = d.sort_values("gt_components", ascending=False)
     vals = d[TOOLS].to_numpy(dtype=float)
-    fig, ax = plt.subplots(figsize=(WIDTH * 0.72, 0.24 * len(d) + 0.8))
+    row = 0.18 if PAPER_NAME == "jss" else 0.24      # JSS: one column of a two-column page
+    fig, ax = plt.subplots(figsize=(WIDTH * 0.72, row * len(d) + 0.8))
     ax.imshow(vals, cmap=SEQ, vmin=0, vmax=1, aspect="auto")
     for i in range(vals.shape[0]):
         for j in range(vals.shape[1]):

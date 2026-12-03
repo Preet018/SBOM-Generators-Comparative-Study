@@ -1,10 +1,10 @@
-%% Journal of Systems and Software (Elsevier), elsarticle preprint: single column, line numbers, author-year references.
+%% Journal of Systems and Software (Elsevier), elsarticle journal layout: two columns (5p), Times, author-year references.
+%% The guide for authors encourages full papers of less than 18 double-column pages and permits double columns for LaTeX.
 %% Build: P16_PAPER=jss python scripts/build_paper.py  (pinned TeX Live container; tools/versions.lock)
 %% Every number about OUR results is a macro from generated/numbers.tex (P16_PAPER=jss python scripts/paper_numbers.py).
 %% Numbers quoted from other papers are wrapped in \prior{...} and were checked against those papers.
-\documentclass[preprint,12pt,authoryear]{elsarticle}
+\documentclass[final,5p,times,twocolumn,authoryear]{elsarticle}
 
-\usepackage{lineno}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
 \usepackage{booktabs}
@@ -16,7 +16,7 @@
 \usepackage{tikz}\usetikzlibrary{positioning,arrows.meta}
 
 \graphicspath{{figures/}}
-\setlength{\emergencystretch}{3em}   % single column: avoid overfull lines
+\setlength{\emergencystretch}{2em}   % narrow columns: avoid overfull lines
 \input{generated/numbers}
 \newcommand{\prior}[1]{#1}            % a number reported by a cited work (not one of our results)
 \newcommand{\tool}[1]{\textsf{#1}}    % tool and file names set consistently
@@ -53,8 +53,6 @@ Vulnerability scanning \sep Software supply chain security \sep Empirical study
 
 \end{frontmatter}
 
-\linenumbers
-
 \input{sections/01-introduction}
 \input{sections/02-background}
 \input{sections/03-related-work}
@@ -68,6 +66,7 @@ Vulnerability scanning \sep Software supply chain security \sep Empirical study
 \bibliographystyle{elsarticle-harv}
 \bibliography{references}
 
-\input{sections/10-vitae}
+% The author biographies (sections/10-vitae.tex) are submitted separately as text (dist/jss/vitae.txt),
+% as the guide for authors asks; they are not part of the manuscript PDF.
 
 \end{document}
