@@ -25,7 +25,8 @@
   title: "SBOM Generation Tools in the Python Ecosystem: an In-Detail Analysis"
   for: "Python generator comparison (TrustCom 2024; also arXiv 2409.01214)"
 - key: benedetti2024impact
-  arxiv: "2409.06390"
+  doi: 10.1007/978-3-031-95764-2_19
+  # published version (Applied Cryptography and Network Security, LNCS, 2025) of arXiv:2409.06390; found 3 Dec 2026
   title: "The Impact of SBOM Generators on Vulnerability Assessment in Python: A Comparison and a Novel Approach"
   for: "generator choice changes Python vulnerability results"
 - key: odonoghue2024impacts
@@ -60,9 +61,16 @@
   title: "A Large Scale Empirical Analysis on the Adherence Gap between Standards and Tools in SBOM"
   for: "standards vs tools, longitudinal; license accuracy"
 - key: prado2026mindthegap
-  arxiv: "2609.19920"
-  title: "Mind the Gap: How SBOM Specification Ambiguities Lead to Divergent Software Bills of Materials"
-  title_match: prefix
+  manual: inproceedings
+  # accepted at SCORED 2026 (arXiv journal reference, checked 3 Dec 2026); no proceedings DOI found in Crossref yet,
+  # so the arXiv record is the link, as for sahay2026shoulder
+  title: "Mind the Gap: How SBOM Specification Ambiguities Lead to Divergent Software Bills of Materials. An Empirical Tool Study"
+  author: "Prado, Alan and Zendra, Olivier and Boinot, Philippe and Barais, Olivier"
+  booktitle: "Proceedings of the 2026 Conference on Software Supply Chain Offensive Research and Ecosystem Defenses (SCORED '26)"
+  year: 2026
+  doi: 10.48550/arXiv.2609.19920
+  url: https://arxiv.org/abs/2609.19920
+  checked: "2026-12-03 (arXiv journal reference: SCORED 2026, October 2026, Prague)"
   for: "closest work: same three tools, JS/Rust source repos; field presence not correctness"
 - key: reichmann2026poking
   arxiv: "2606.02442"
@@ -112,11 +120,7 @@
   url: https://www.endorlabs.com/learn/sbom-vs-sbom-comparing-sboms-from-different-tools-and-lifecycle-stages
   checked: "2026-11-26"
   for: "only prior lifecycle comparison (one Spring Boot module, anonymised tools, not peer reviewed)"
-- key: odonoghue2025slr
-  arxiv: "2506.03507"
-  surnames: ["Manzi Muneza"]     # compound surname (as in the authors' SANER 2025 Crossref record)
-  title: "Software Bill of Materials in Software Supply Chain Security A Systematic Literature Review"
-  for: "SLR background"
+# odonoghue2025slr (arXiv:2506.03507) removed 3 Dec 2026: the authors withdrew the preprint (v2, 5 Jun 2025).
 - key: mydin2026slr
   doi: 10.1002/appl.70209
   title: "SBOM Tooling Ecosystem: A Systematic Literature Review"
@@ -300,6 +304,14 @@
   doi: 10.1080/01621459.1937.10503522
   title: "The Use of Ranks to Avoid the Assumption of Normality Implicit in the Analysis of Variance"
   for: "Friedman test"
+- key: field2007bootstrapping
+  doi: 10.1111/j.1467-9868.2007.00593.x
+  title: "Bootstrapping Clustered Data"
+  for: "cluster bootstrap (images resampled with replacement)"
+- key: kerby2014simple
+  doi: 10.2466/11.IT.3.1
+  title: "The Simple Difference Formula: An Approach to Teaching Nonparametric Correlation"
+  for: "matched-pairs rank-biserial correlation (difference of positive and negative rank sums)"
 
 # ---------------------------------------------------------------- added for the JSS version (verified 3 Dec 2026)
 - key: dann2022challenges

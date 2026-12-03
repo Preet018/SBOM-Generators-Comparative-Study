@@ -118,7 +118,9 @@ def protect(title: str) -> str:
 def from_crossref(e: dict, refresh: bool) -> tuple[dict, str]:
     m = json.loads(fetch(f"https://api.crossref.org/works/{urllib.parse.quote(e['doi'])}", "json", refresh))["message"]
     ctype = m.get("type")
-    entry = "article" if ctype == "journal-article" else "inproceedings" if ctype == "proceedings-article" else "misc"
+    # a chapter of a proceedings volume (e.g. Springer LNCS) is cited like a conference paper
+    entry = ("article" if ctype == "journal-article" else "inproceedings" if ctype in ("proceedings-article", "book-chapter")
+             else "misc")
     authors = " and ".join(f"{a.get('family', '')}, {a.get('given', '')}".strip(", ") if a.get("family") else a.get("name", "")
                            for a in m.get("author", []))
     date = (m.get("published-print") or m.get("published") or m.get("issued") or {}).get("date-parts", [[None]])[0]
@@ -128,6 +130,14 @@ def from_crossref(e: dict, refresh: bool) -> tuple[dict, str]:
     f = {"author": authors, "title": protect(tex_escape(m["title"][0])), "year": str(e.get("year") or date[0]),
          "doi": m["DOI"], "note": f"doi: {m['DOI']}"}
     venue = tex_escape((m.get("container-title") or [""])[0])
+    if ctype == "book-chapter":
+        # Crossref lists the book series first (e.g. "Lecture Notes in Computer Science"), then the volume title
+        series = {"Lecture Notes in Computer Science"}
+        titles = m.get("container-title") or []
+        volume_title = [t for t in titles if t not in series]
+        venue = tex_escape(volume_title[-1] if volume_title else (titles or [""])[0])
+        if any(t in series for t in titles):
+            f["series"] = "LNCS"
     if entry == "article":
         f["journal"] = venue
     elif entry == "inproceedings":
@@ -209,7 +219,7 @@ def title_ok(got: str, want: str, mode: str) -> bool:
 def bibtex(key: str, rec: dict) -> str:
     if rec["fields"].get("author"):                      # one spelling per person: O’Donoghue == O'Donoghue
         rec["fields"]["author"] = rec["fields"]["author"].replace("’", "'")
-    order = ["author", "title", "journal", "booktitle", "publisher", "institution", "howpublished", "volume", "number", "pages",
+    order = ["author", "title", "journal", "booktitle", "series", "publisher", "institution", "howpublished", "volume", "number", "pages",
              "year", "eprint", "archiveprefix", "doi", "url", "note"]
     fields = dict(rec["fields"])
     if PAPER_NAME == "jss" and fields.get("note"):

@@ -46,7 +46,10 @@ def compile_dir(d, main: str) -> int:
                  or "error message" in l]
     # Accepted: the SCORED '26 paper states only "11 pages" (no page range) and its printed DOI did not resolve on
     # 2026-12-03, so the entry has no pages; elsarticle-harv warns about that, the IEEE style does not.
-    problems = [x for x in problems if x != "Warning--empty pages in sahay2026shoulder"]
+    # Likewise prado2026mindthegap: accepted at SCORED '26 (arXiv journal reference), proceedings not yet indexed
+    # (no DOI or page range on 2026-12-03), so it is cited with its arXiv record and without pages.
+    problems = [x for x in problems if x not in ("Warning--empty pages in sahay2026shoulder",
+                                                  "Warning--empty pages in prado2026mindthegap")]
     sources =" ".join(f.read_text(encoding="utf-8", errors="replace") for f in d.rglob("*.tex"))
     if "I found no \\citation commands" in blg and not re.search(r"\\(no)?cite[tp]?\*?\{", sources):
         # a draft that cites nothing yet (skeleton): BibTeX's only complaint, accepted until the first \cite exists

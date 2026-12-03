@@ -4,7 +4,7 @@
 
 Which generator to use has no single answer for container images: the ranking depends on whether components or images are counted, and a single image with a pnpm installation was enough to reverse the pooled order. The tools do, however, fail in different places, and their blind spots overlap only partly. Merging the SBOMs of Syft and cdxgen, that is, taking the union of their components, raises image recall to \RecUnionSyftCdxgenImg{}, against \RecImgSyft{} for the best single tool, at a strict precision of \PrecUnionSyftCdxgenImg{}. Adding Trivy to this pair finds almost nothing new (\RecUnionAllImg{} for all three). Of the \NMissAllImg{} components that remain missed, the largest group are the Rust crates of the distroless Python image, which only cdxgen reads but which it misses there because the packages lie outside \texttt{site-packages}; the rest are the shared blind spots of RQ3 and a few runtimes installed from archives. The merged SBOM contains some components twice, typically a Java library under Syft's guessed group and under its correct group; a consumer can remove these by preferring the identity that a tool confirmed through the file's hash.
 
-On source trees and artifacts, combining tools does not help: all three together reach \RecUnionAllSrc{}, essentially cdxgen's own \RecSrcCdxgen{}. Here most misses do not come from detection gaps but from what the project files do not say, such as a missing lockfile, unpinned requirements or dependency scopes that the tools exclude by default.
+On source trees and artifacts, combining tools does not help: all three together reach \RecUnionAllSrc{}, essentially cdxgen's own \RecSrcCdxgen{}. Here most misses come not from detection gaps but from what the project files do not say (RQ2).
 
 \subsection{Where an SBOM is generated matters}
 
@@ -12,7 +12,7 @@ The CISA draft asks producers to state whether an SBOM was generated before, dur
 
 \subsection{Silent failures are the real risk}
 
-The most dangerous behaviors we observed were not low recall but failures that leave no trace. cdxgen produced an empty SBOM with exit code \EvGSOneCdxgenExit{} after the Gradle build it had started failed and degraded silently when Maven Central throttled its lookups, and Trivy and cdxgen dropped most of a pnpm installation with exit code zero; in each case the SBOM looked valid. Trivy's behavior when the repository refused its requests, to stop with an error, is preferable: a missing SBOM is noticed, an incomplete one is not. SBOM pipelines should therefore check more than the exit code, for example by comparing the number of components with the previous build or, for cdxgen, by counting the components identified by hash.
+The most dangerous behaviors we observed were not low recall but failures that leave no trace. cdxgen produced an empty SBOM with exit code \EvGSOneCdxgenExit{} after the Gradle build it had started failed and degraded silently when Maven Central throttled its lookups, and Trivy and cdxgen dropped most of a pnpm installation with exit code zero; in each case the SBOM looked valid. Trivy's behavior, stopping with an error when the repository refused its requests, is preferable: a missing SBOM is noticed, an incomplete one is not. SBOM pipelines should therefore check more than the exit code, for example by comparing the number of components with the previous build or, for cdxgen, by counting the components identified by hash.
 
 \subsection{Interoperability is a standards problem}
 
