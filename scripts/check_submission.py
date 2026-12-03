@@ -7,7 +7,8 @@
   graphical abs. PNG at least 1328 pixels wide, landscape
   placeholders   no "RESERVED" left (the Zenodo DOI must be filled in before submission)
 
-Writes dist/jss/highlights.txt and dist/jss/vitae.txt (editable files for the submission system).
+Writes dist/jss/highlights.txt, dist/jss/vitae.txt and dist/jss/declarations.txt (text to paste into the
+submission system; the declarations are taken from sections/09-backmatter.tex).
 Exit code 1 if any check fails.
 
 Usage: python scripts/check_submission.py
@@ -94,6 +95,28 @@ def main() -> int:
             bad.append(f"vita of {name} has {w} > 100 words")
         lines.append(text)
     (OUT / "vitae.txt").write_text("\n\n".join(lines) + "\n", encoding="utf-8")
+
+    # declarations, copied from the back matter so the submission form and the PDF say the same thing
+    bm = (JSS / "sections" / "09-backmatter.tex").read_text(encoding="utf-8")
+    bib = (JSS / "references.bib").read_text(encoding="utf-8")
+    doi = re.search(r"@\w+\{p16dataset,.*?doi\s*=\s*\{([^}]+)\}", bib, re.S)
+    if not doi:
+        bad.append("p16dataset has no DOI in references.bib")
+    bm = bm.replace("\\citep{p16dataset}", f"(https://doi.org/{doi.group(1) if doi else '?'})")
+    bm = re.sub(r"\\url\{([^}]+)\}", r"\1", bm)
+    parts = re.findall(r"\\section\*\{([^}]+)\}(.*?)(?=\\section\*|\Z)", bm, re.S)
+    decl = []
+    for title, body in parts:
+        paras = [plain(p, mac) for p in re.split(r"\n\s*\n", body) if p.strip()]
+        if title.startswith("CRediT"):    # one line per author
+            paras = [plain(p, mac) for p in re.split(r"\n(?=\\textbf)", body.strip())]
+        decl.append(title + "\n\n" + "\n".join(paras))
+        if any("\\" in p or "{" in p for p in paras):
+            bad.append(f"declaration '{title}' has unconverted LaTeX: {paras}")
+    if len(parts) != 5:
+        bad.append(f"{len(parts)} back-matter sections (expected 5: CRediT, competing interest, funding, data, AI)")
+    (OUT / "declarations.txt").write_text("\n\n\n".join(decl) + "\n", encoding="utf-8")
+    log(f"  declarations: {len(parts)} sections")
 
     # graphical abstract
     ga = JSS / "figures" / "graphical_abstract.png"

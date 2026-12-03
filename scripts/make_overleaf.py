@@ -9,8 +9,9 @@ The zip is then unpacked into a fresh directory and compiled there with the same
 (pinned TeX Live, no errors, no undefined citations or references, no missing files, no BibTeX warnings).
 On Overleaf: New Project > Upload Project > select the zip; the compiler is pdfLaTeX, main document main.tex.
 
-Usage: python scripts/make_overleaf.py   (P16_PAPER=jss: paper-jss/ -> dist/p16-paper-jss-overleaf.zip,
-       with elsarticle.cls and elsarticle-harv.bst instead of the IEEE files)
+Usage: python scripts/make_overleaf.py   (P16_PAPER=jss: paper-jss/ -> dist/jss/p16-paper-jss-source.zip,
+       with elsarticle.cls and elsarticle-harv.bst instead of the IEEE files, plus the compiled main.bbl,
+       which must match what BibTeX produces in the stand-alone build)
 """
 from __future__ import annotations
 
@@ -22,7 +23,8 @@ from build_paper import compile_dir
 from common import PAPER_DIR, PAPER_NAME, ROOT, WORK, log, plain
 
 PAPER = PAPER_DIR
-ZIP = ROOT / "dist" / ("p16-paper-jss-overleaf.zip" if PAPER_NAME == "jss" else "p16-paper-overleaf.zip")
+ZIP = (ROOT / "dist" / "jss" / "p16-paper-jss-source.zip" if PAPER_NAME == "jss"   # with the other submission files
+       else ROOT / "dist" / "p16-paper-overleaf.zip")
 CLASS_FILES = ("elsarticle.cls", "elsarticle-harv.bst") if PAPER_NAME == "jss" else ("IEEEtran.cls", "IEEEtran.bst")
 
 
@@ -35,6 +37,8 @@ def members() -> list:
         text = re.sub(r"(?<!\\)%.*", "", f.read_text(encoding="utf-8"))
         used |= {m.group(2) for m in re.finditer(r"\\includegraphics(\[[^\]]*\])?\{([^}]+)\}", text)}
     files += [PAPER / "figures" / (u if u.endswith(".pdf") else u + ".pdf") for u in sorted(used)]
+    if PAPER_NAME == "jss":
+        files.append(PAPER / "main.bbl")   # Elsevier asks for the compiled bibliography with the LaTeX source
     missing = [f for f in files if not f.exists()]
     if missing:
         raise SystemExit(f"missing: {[plain(f) for f in missing]}")
@@ -78,7 +82,14 @@ def main() -> int:
     test.mkdir(parents=True)
     with zipfile.ZipFile(ZIP) as z:
         z.extractall(test)
-    rc = compile_dir(test, "main.tex")
+    shipped_bbl = (test / "main.bbl").read_bytes() if (test / "main.bbl").exists() else None
+    rc = compile_dir(test, "main.tex")      # deletes the shipped main.bbl first and lets BibTeX rebuild it
+    if rc == 0 and shipped_bbl is not None:
+        if (test / "main.bbl").read_bytes().replace(b"\r\n", b"\n") != shipped_bbl.replace(b"\r\n", b"\n"):
+            log("shipped main.bbl differs from the one BibTeX produces (rebuild the paper first)")
+            rc = 1
+        else:
+            log("shipped main.bbl matches the stand-alone BibTeX run")
     log("package compiles stand-alone" if rc == 0 else "package FAILED to compile stand-alone")
     return rc
 
