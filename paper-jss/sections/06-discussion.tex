@@ -8,7 +8,7 @@ On source trees and artifacts, combining tools does not help: all three together
 
 \subsection{Where an SBOM is generated matters}
 
-The CISA draft asks producers to state whether an SBOM was generated before, during or after the build \citep{cisa2025minimum}, and our results show why. An SBOM of a source tree records what the build is expected to resolve and differs strongly between tools; an SBOM of the built artifact or image records what was actually shipped and, for the application layer, is stable across base images. For most purposes, and certainly for vulnerability management of deployed software, the SBOM should therefore be generated from the artifact or the image, and a source SBOM should be read as a statement of intent. Only cdxgen records the lifecycle phase in its output, so a consumer usually cannot tell which kind of SBOM it has received.
+The CISA draft asks producers to state whether an SBOM was generated before, during or after the build \citep{cisa2025minimum}, and our results show why. An SBOM of a source tree records what the build is expected to resolve and differs strongly between tools; an SBOM of the built artifact or image records what was actually shipped and, for the application layer, is stable across base images. For vulnerability management of deployed software, the SBOM should therefore be generated from the artifact or the image, and a source SBOM should be read as a statement of intent. Only cdxgen records the lifecycle phase in its output, so a consumer usually cannot tell which kind of SBOM it has received.
 
 \subsection{Silent failures are the real risk}
 
@@ -16,7 +16,7 @@ The most dangerous behaviors we observed were not low recall but failures that l
 
 \subsection{Interoperability is a standards problem}
 
-The cross-vendor loss of vulnerability findings in RQ5 arises not from missing packages but because the link from a binary package to the source package named in distribution advisories has no standard place in CycloneDX or in the package URL, so each vendor uses its own field. This confirms, and explains, the variability that \citet{odonoghue2024impacts} observed when they exchanged generators on Docker images. Until the specifications define such a field, an SBOM is only fully usable by the scanner of the same vendor. The same applies to the Go standard library, whose version each vendor writes differently, and to cdxgen's SPDX output, which loses information that its CycloneDX output carries.
+The cross-vendor loss of vulnerability findings in RQ5 arises not from missing packages but because the link from a binary package to the source package named in distribution advisories has no standard place in CycloneDX or in the package URL, so each vendor uses its own field. This confirms, and explains, the variability that \citet{odonoghue2024impacts} observed when they exchanged generators on Docker images. Until the specifications define such a field, an SBOM is only fully usable by the scanner of the same vendor. Likewise, each vendor writes the version of the Go standard library differently.
 
 \subsection{Practitioner guide}
 
@@ -47,7 +47,7 @@ SPDX required & Syft and Trivy give SPDX equivalent to their CycloneDX output; c
 
 \subsection{Implications for tool developers}
 
-Several of the gaps we found have local fixes: following hard links in image layers, entering directories whose names start with a dot, reading every \texttt{pom.properties} in a JAR, searching for Python metadata outside \texttt{site-packages}, and treating a throttled lookup as an error. Others need new capabilities, such as using, after filtering, the SBOM that a build embeds in its artifact. Finally, recording the lifecycle phase and the evidence behind each identification would let consumers judge an SBOM without re-running the generator.
+Most tool-specific gaps of Table~\ref{tab:rootcauses} have local fixes, and cdxgen's maintainers have already merged theirs. Others need new capabilities, such as using, after filtering, the SBOM that a build embeds in its artifact. Finally, recording the lifecycle phase and the evidence behind each identification would let consumers judge an SBOM without re-running the generator.
 
 \subsection{Relation to prior findings}
 
