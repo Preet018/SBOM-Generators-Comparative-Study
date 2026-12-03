@@ -8,11 +8,12 @@ This study can be reproduced at two levels. The **analysis level** recomputes ev
 
 | Archive | Size | Contents | Needed for |
 |---|---|---|---|
-| `p16-code-<date>.zip` | ~9 MB | The repository: scripts, frozen corpus, `targets.yaml`, ground truth, results, docs, figures | both levels |
-| `p16-data-<date>.tar.gz` | ~305 MB (1.8 GB unpacked) | `work/sboms` (every SBOM: default ×2, best-effort, netblocked), `work/rq5` (reference SBOMs, scanner outputs, validation scans), `work/buildinfo`, `work/artifacts` (S2 artifacts), `work/logs` (all tool logs, including the online-verification evidence) | both levels |
+| `p16-code-<date>.zip` | ~9 MB | The repository: scripts, frozen corpus, `targets.yaml` and `targets_sample.yaml`, ground truth, results (including `results/sample/` for the Docker Hub sample), docs, figures, both paper versions (`paper/`, `paper-jss/`) | both levels |
+| `p16-data-<date>.tar.gz` | ~394 MB (2.7 GB unpacked) | `work/sboms` (every SBOM: default ×2, best-effort, netblocked, and the newer-release re-checks), `work/rq5` (reference SBOMs, scanner outputs, validation scans), `work/buildinfo`, `work/artifacts` (S2 artifacts), `work/logs` (all tool logs, including the online-verification evidence); for the corpus and the Docker Hub sample (`W-*`) | both levels |
 | `p16-db-snapshots-<date>.tar.gz` | several GB | Frozen Grype DB, Trivy vulnerability DB, Trivy Java DB and the pre-populated Maven cache (`work/cache/`) | full level only |
 
 Unzip the code archive, then unpack the other archives **into the repository root** (they contain `work/…`).
+On Windows with Git Bash, use `tar --force-local -xzf …`, otherwise GNU tar reads `C:` in the path as a remote host.
 
 Not archived: container image tars and exported root filesystems (~16 GB). The full level rebuilds them.
 - Public images and tools are pinned by digest (`targets.yaml`, `tools/versions.lock`).
@@ -28,11 +29,13 @@ Not archived: container image tars and exported root filesystems (~16 GB). The f
 What it does:
 1. Creates `.venv` from `requirements.lock.txt` (Python ≥ 3.11; tested with 3.14).
 2. Copies the shipped `results/` to `work/expected_results/`.
-3. Runs `normalize → score → analyze → sensitivity → vuln_scan --skip-scan → figures`.
-4. Runs `scripts/check_reproduction.py`, which compares every regenerated result file with the shipped one. Rows are matched in any order and numbers within 1e-9; it exits 1 on any difference.
+3. Runs `normalize → score → analyze → sensitivity → effects → vuln_scan --skip-scan → vuln_scan --skip-scan --validate all --reuse → rootcause_evidence` on the corpus, then `normalize → score → analyze → effects → vuln_scan` (the same two steps) on the Docker Hub sample (`P16_STUDY=sample`).
+4. Regenerates the figures and the numbers of both paper versions (`paper_numbers.py`, and with `P16_PAPER=jss`) and recomputes them along an independent path (`check_paper.py --numbers`).
+5. Runs `scripts/check_reproduction.py` for the corpus and for the sample, which compares every regenerated result file with the shipped one. Rows are matched in any order and numbers within 1e-9; it exits 1 on any difference.
 
-**Verified** on a fresh copy built only from the two archives: `reproduced 46/46 result files exactly`, about 4 minutes.
+**Verified** on a fresh copy built only from the two archives (3 December 2026): `reproduced 54/54 result files exactly` for the corpus and `reproduced 31/31 result files exactly` for the Docker Hub sample, and both paper versions' numbers agree with their independent recomputation (319/319 and 525/525); about 4 minutes after the Python environment is set up.
 - The checker is not vacuous: changing one recall value by 0.001, or one character of one component name, is reported as a difference.
+- One sample image (`W-sonarqube`) has no Trivy direct scan: Trivy timed out on it in the study. `--reuse` keeps its recorded row instead of scanning again, so the analysis level needs no Docker.
 - Figures are regenerated but not compared, because PDF and PNG files embed creation dates.
 
 ## 3. Full level

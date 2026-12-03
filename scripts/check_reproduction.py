@@ -44,7 +44,9 @@ def same_csv(a, b) -> str | None:
         x = pd.read_csv(a, dtype=str, keep_default_na=False, header=None)
         y = pd.read_csv(b, dtype=str, keep_default_na=False, header=None)
     except pd.errors.EmptyDataError:
-        return None if a.stat().st_size == b.stat().st_size == 0 else "one file is empty"
+        # a table without rows is written as a bare line break, "\n" or "\r\n" depending on the platform
+        empty = [not p.read_text(encoding="utf-8").strip() for p in (a, b)]
+        return None if all(empty) else "one file is empty"
     if x.shape != y.shape:
         return f"shape {x.shape} vs {y.shape}"
     rows_x = sorted(map(tuple, x.values.tolist()))

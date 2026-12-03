@@ -15,6 +15,7 @@ For every image target (S3 + P):
 Outputs: work/rq5/ref/<target>.cdx.json, work/rq5/scans/<scanner>/<sbom>/<target>.json (raw scanner output),
          results/rq5_scans.json (run records), results/tables/rq5_*.csv
 Usage:   python scripts/vuln_scan.py [--only ID ...] [--skip-scan]
+         python scripts/vuln_scan.py --skip-scan --validate all --reuse   (re-classify the archived validation scans)
          python scripts/vuln_scan.py --validate ID ...   (reference-SBOM scan vs direct image scan, CVE sets)
 """
 from __future__ import annotations
@@ -316,6 +317,10 @@ def validate(tids: list[str], reuse: bool = False) -> pd.DataFrame:
             dir_out = RQ5 / "validate" / scanner / f"{tid}.direct.json"
             if reuse and ref_out.exists() and dir_out.exists():   # re-classify existing scan outputs only
                 r1 = r2 = {"status": "ok"}
+            elif reuse:
+                # a scan that failed in the study left no output: keep its recorded row, never re-scan with --reuse
+                log(f"[validate] {tid:14} {scanner:5} no archived output; recorded row kept")
+                continue
             else:
                 r1 = scan(scanner, RQ5 / "ref" / scanner / f"{tid}.cdx.json", ref_out,
                           WORK / "logs" / "rq5" / f"validate-{scanner}-ref-{tid}.log")
@@ -347,7 +352,9 @@ def validate(tids: list[str], reuse: bool = False) -> pd.DataFrame:
                          "direct_only_findings_not_in_gt": klass.get("not-in-gt", 0),
                          "reference_only_findings": len(fr - fd),
                          "primary_gaps": " ".join(gaps[:20]),
-                         "reference_only_packages": " ".join(f"{k}({n})" for k, n in ref_only_pkgs.most_common(8)),
+                         # ties in name order: most_common keeps set order, which varies between runs
+                         "reference_only_packages": " ".join(f"{k}({n})" for k, n in
+                                                             sorted(ref_only_pkgs.items(), key=lambda kn: (-kn[1], kn[0]))[:8]),
                          "direct_only": " ".join(sorted(direct - ref)[:15]), "reference_only": " ".join(sorted(ref - direct)[:15])})
             log(f"[validate] {tid:14} {scanner:5} direct={rows[-1]['cves_direct']:4} reference={rows[-1]['cves_reference']:4} "
                 f"Jaccard={rows[-1]['jaccard']:.3f}")
@@ -505,6 +512,9 @@ def main() -> int:
         raise SystemExit("Docker engine not reachable: start Docker and re-run")
     if args.validate:
         TABLES.mkdir(parents=True, exist_ok=True)
+        if args.validate == ["all"]:                      # every image target of the study, except cut ones
+            args.validate = [t["id"] for t in load_catalog()["targets"]
+                             if t["stage"] in ("S3", "P", "W") and "cut" not in t]
         validate(args.validate, reuse=args.reuse)
         return 0
     TABLES.mkdir(parents=True, exist_ok=True)

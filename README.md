@@ -104,19 +104,20 @@ The corpus has **45 scan targets, 34 of them container images**:
 | `corpus/` | Frozen snapshot of the three subject projects (read-only) |
 | `variants/` | Study Dockerfiles, planted hard cases and their ground truth (`planted.json`) |
 | `targets.yaml` | Catalogue of all scan targets |
+| `targets_sample.yaml`, `results/sampling/` | The in-the-wild check: 20 Docker Hub official images, drawn by a documented rule and pinned by digest |
 | `tools/versions.lock`, `tools/spdx/` | Pinned tool image digests and DB snapshots; SPDX License List 3.29.0 |
 | `scripts/` | Pipeline: build → verify → ground truth → SBOM generation → normalise → score → analyse → figures |
 | `ground_truth/` | Ground-truth component lists, one JSON file per target |
 | `run_all.sh`, `run_all.ps1` | One-command reproduction (analysis level or full re-run) |
-| `results/` | Build manifest, tool-run records, verification reports, metrics, tables |
-| `paper/figures/` | Figures (PDF + PNG) |
+| `results/` | Build manifest, tool-run records, verification reports, metrics, tables (`results/sample/` for the Docker Hub sample) |
+| `paper/`, `paper-jss/` | The paper in IEEE form and in the Journal of Systems and Software (Elsevier) form; every number is generated from `results/` |
 | `docs/` | Literature review, research design, implementation log, root causes, replication guide |
 
 ---
 
 ## Reproducing the Study
 
-The replication package has three archives (`scripts/make_archive.py`): the repository, the data (every SBOM and scan output, 305 MB) and, optionally, the frozen vulnerability-DB snapshots. Unpack them into one folder, then:
+The replication package has three archives (`scripts/make_archive.py`): the repository, the data (every SBOM and scan output, 394 MB) and, optionally, the frozen vulnerability-DB snapshots. Unpack them into one folder, then:
 
 ```bash
 ./run_all.sh analysis     # every table and figure from the archived SBOMs; no Docker; ~4 minutes; checks exactness
@@ -125,7 +126,7 @@ The replication package has three archives (`scripts/make_archive.py`): the repo
 
 On Windows use `.\run_all.ps1 analysis` or `.\run_all.ps1 full`.
 
-The analysis level was verified on a fresh copy: **46 of 46 result files reproduced exactly**. A two-target end-to-end re-run also reproduced the ground truth and all SBOM component sets exactly. Details, expected drift and the network caveats are in [`docs/REPLICATION.md`](docs/REPLICATION.md).
+The analysis level was verified on a fresh copy built only from the archives: **all 54 corpus and 31 sample result files reproduced exactly**. A two-target end-to-end re-run also reproduced the ground truth and all SBOM component sets exactly. Details, expected drift and the network caveats are in [`docs/REPLICATION.md`](docs/REPLICATION.md).
 
 Requirements: Python 3.11+ (tested with 3.14). For `full`: Docker and about 30 GB of free disk space. Intermediate outputs go to `work/`, which is not tracked.
 

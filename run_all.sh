@@ -27,6 +27,8 @@ PY=.venv/bin/python; [ -x "$PY" ] || PY=.venv/Scripts/python
 
 step() { echo; echo "== $(date +%H:%M:%S) $*"; }
 run() { step "$*"; "$PY" "$@"; }
+run_sample() { step "[sample] $*"; P16_STUDY=sample "$PY" "$@"; }   # the Docker Hub sample (results/sample/)
+run_jss() { step "[jss] $*"; P16_PAPER=jss "$PY" "$@"; }            # the JSS paper (paper-jss/)
 
 ANALYSIS_FILES=(sbom_inventory.json metrics.csv misses.csv false_positives.csv 'tables/*.csv')
 NET_TARGETS=(J-S2 J-S3-ubuntu J-S3-alpine J-S3-distroless J-S3-layered J-P G-S2 G-S3-ubuntu G-S3-alpine G-S3-distroless X-jenkins X-keycloak)
@@ -37,11 +39,23 @@ analysis() {
   run scripts/score.py
   run scripts/analyze.py
   run scripts/sensitivity.py
+  run scripts/effects.py                # effect sizes with bootstrap intervals
   run scripts/vuln_scan.py --skip-scan
+  run scripts/vuln_scan.py --skip-scan --validate all --reuse   # direct-scan baseline from the archived scans
   run scripts/rootcause_evidence.py
+  # the Docker Hub sample: same pipeline, its own results/sample/
+  run_sample scripts/normalize.py
+  run_sample scripts/score.py
+  run_sample scripts/analyze.py
+  run_sample scripts/effects.py
+  run_sample scripts/vuln_scan.py --skip-scan
+  run_sample scripts/vuln_scan.py --skip-scan --validate all --reuse
   run scripts/figures.py
-  run scripts/paper_numbers.py          # every number and table the paper prints
+  run scripts/paper_numbers.py          # every number and table the paper prints (IEEE version, paper/)
   run scripts/check_paper.py --numbers  # independent recomputation of the headline numbers
+  run_jss scripts/figures.py
+  run_jss scripts/paper_numbers.py      # the JSS version (paper-jss/), including the sample and effect sizes
+  run_jss scripts/check_paper.py --numbers
 }
 
 case "$LEVEL" in
@@ -51,6 +65,7 @@ case "$LEVEL" in
     rm -rf work/expected_results && cp -r results work/expected_results
     analysis
     run scripts/check_reproduction.py --only "${ANALYSIS_FILES[@]}"
+    run_sample scripts/check_reproduction.py --expected work/expected_results/sample --only "${ANALYSIS_FILES[@]}"
     ;;
   full)
     docker info >/dev/null 2>&1 || { echo "Docker engine not reachable"; exit 2; }

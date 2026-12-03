@@ -17,6 +17,11 @@ function Invoke-Step([string[]]$PyArgs) {
     if ($LASTEXITCODE -ne 0) { throw "failed: $($PyArgs -join ' ')" }
 }
 
+function Invoke-StepWith([string]$Var, [string]$Value, [string[]]$PyArgs) {   # one step with P16_STUDY / P16_PAPER set
+    Set-Item "env:$Var" $Value
+    try { Invoke-Step $PyArgs } finally { Remove-Item "env:$Var" }
+}
+
 function Save-Expected {
     Write-Host "`n== snapshot shipped results -> work\expected_results"
     if (Test-Path work\expected_results) { Remove-Item -Recurse -Force work\expected_results }
@@ -29,11 +34,22 @@ function Invoke-Analysis {
     Invoke-Step @("scripts/score.py")
     Invoke-Step @("scripts/analyze.py")
     Invoke-Step @("scripts/sensitivity.py")
+    Invoke-Step @("scripts/effects.py")
     Invoke-Step @("scripts/vuln_scan.py", "--skip-scan")
+    Invoke-Step @("scripts/vuln_scan.py", "--skip-scan", "--validate", "all", "--reuse")
     Invoke-Step @("scripts/rootcause_evidence.py")
+    # the Docker Hub sample: same pipeline, its own results\sample
+    foreach ($a in @(@("scripts/normalize.py"), @("scripts/score.py"), @("scripts/analyze.py"), @("scripts/effects.py"),
+                     @("scripts/vuln_scan.py", "--skip-scan"), @("scripts/vuln_scan.py", "--skip-scan", "--validate", "all", "--reuse"))) {
+        Invoke-StepWith "P16_STUDY" "sample" $a
+    }
     Invoke-Step @("scripts/figures.py")
     Invoke-Step @("scripts/paper_numbers.py")
     Invoke-Step @("scripts/check_paper.py", "--numbers")
+    # the JSS version of the paper (paper-jss\)
+    foreach ($a in @(@("scripts/figures.py"), @("scripts/paper_numbers.py"), @("scripts/check_paper.py", "--numbers"))) {
+        Invoke-StepWith "P16_PAPER" "jss" $a
+    }
 }
 
 $NetTargets = @("J-S2", "J-S3-ubuntu", "J-S3-alpine", "J-S3-distroless", "J-S3-layered", "J-P",
@@ -47,6 +63,8 @@ if ($Level -eq "analysis") {
     Invoke-Analysis
     Invoke-Step @("scripts/check_reproduction.py", "--only", "sbom_inventory.json", "metrics.csv", "misses.csv",
                   "false_positives.csv", "tables/*.csv")
+    Invoke-StepWith "P16_STUDY" "sample" @("scripts/check_reproduction.py", "--expected", "work/expected_results/sample", "--only",
+                  "sbom_inventory.json", "metrics.csv", "misses.csv", "false_positives.csv", "tables/*.csv")
 } else {
     docker info *> $null
     if ($LASTEXITCODE -ne 0) { throw "Docker engine not reachable" }

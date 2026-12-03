@@ -1,7 +1,7 @@
 target,scanner,status,cves_direct,cves_reference,common,jaccard,direct_only_findings_on_primary,direct_only_findings_on_secondary,direct_only_findings_not_in_gt,reference_only_findings,primary_gaps,reference_only_packages,direct_only,reference_only
 W-amazonlinux,grype,ok,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,,,
 W-amazonlinux,trivy,ok,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,,,
-W-docker,grype,ok,22.0,31.0,22.0,0.7096774193548387,0.0,0.0,0.0,9.0,,docker@v28.5.2+incompatible(3) net@v0.55.0/v0.58.0/v0.60.0(2) crypto@v0.57.0/v0.58.0(1) user@v0.4.0(1) net@v0.55.0(1) net@v0.55.0/v0.58.0(1),,CVE-2026-41567 CVE-2026-41568 CVE-2026-42306 CVE-2026-46600 CVE-2026-61801 CVE-2026-78660 CVE-2026-78661 CVE-2026-97045 GO-2026-5932
+W-docker,grype,ok,22.0,31.0,22.0,0.7096774193548387,0.0,0.0,0.0,9.0,,docker@v28.5.2+incompatible(3) net@v0.55.0/v0.58.0/v0.60.0(2) crypto@v0.57.0/v0.58.0(1) net@v0.55.0(1) net@v0.55.0/v0.58.0(1) user@v0.4.0(1),,CVE-2026-41567 CVE-2026-41568 CVE-2026-42306 CVE-2026-46600 CVE-2026-61801 CVE-2026-78660 CVE-2026-78661 CVE-2026-97045 GO-2026-5932
 W-docker,trivy,ok,19.0,19.0,19.0,1.0,0.0,0.0,0.0,0.0,,,,
 W-eclipse-mosquitto,grype,ok,31.0,31.0,31.0,1.0,0.0,0.0,0.0,0.0,,,,
 W-eclipse-mosquitto,trivy,ok,8.0,8.0,8.0,1.0,0.0,0.0,0.0,0.0,,,,
@@ -15,7 +15,7 @@ W-hello-world,grype,ok,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,,,
 W-hello-world,trivy,ok,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,,,
 W-httpd,grype,ok,188.0,186.0,186.0,0.9893617021276596,0.0,0.0,2.0,0.0,,,CVE-1999-0678 CVE-2025-3891,
 W-httpd,trivy,ok,180.0,180.0,180.0,1.0,0.0,0.0,0.0,0.0,,,,
-W-influxdb,grype,ok,218.0,259.0,218.0,0.8416988416988417,0.0,0.0,0.0,46.0,,stdlib@go1.25.8(38) crypto@v0.55.0(3) net@v0.58.0(2) go-jose.v2@v2.5.1(1) text@v0.28.0/v0.3.8(1) sys@v0.38.0(1),,CVE-2024-28180 CVE-2026-111943 CVE-2026-27145 CVE-2026-32280 CVE-2026-32281 CVE-2026-32282 CVE-2026-32283 CVE-2026-32288 CVE-2026-32289 CVE-2026-33811 CVE-2026-33814 CVE-2026-33818 CVE-2026-39820 CVE-2026-39821 CVE-2026-39822
+W-influxdb,grype,ok,218.0,259.0,218.0,0.8416988416988417,0.0,0.0,0.0,46.0,,stdlib@go1.25.8(38) crypto@v0.55.0(3) net@v0.58.0(2) go-jose.v2@v2.5.1(1) sys@v0.38.0(1) text@v0.28.0/v0.3.8(1),,CVE-2024-28180 CVE-2026-111943 CVE-2026-27145 CVE-2026-32280 CVE-2026-32281 CVE-2026-32282 CVE-2026-32283 CVE-2026-32288 CVE-2026-32289 CVE-2026-33811 CVE-2026-33814 CVE-2026-33818 CVE-2026-39820 CVE-2026-39821 CVE-2026-39822
 W-influxdb,trivy,ok,269.0,269.0,269.0,1.0,0.0,0.0,0.0,0.0,,,,
 W-kong,grype,ok,95.0,95.0,95.0,1.0,0.0,0.0,0.0,0.0,,,,
 W-kong,trivy,ok,32.0,32.0,32.0,1.0,0.0,0.0,0.0,0.0,,,,
