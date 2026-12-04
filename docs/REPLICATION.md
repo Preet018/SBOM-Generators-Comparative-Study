@@ -29,11 +29,11 @@ Not archived: container image tars and exported root filesystems (~16 GB). The f
 What it does:
 1. Creates `.venv` from `requirements.lock.txt` (Python ≥ 3.11; tested with 3.14).
 2. Copies the shipped `results/` to `work/expected_results/`.
-3. Runs `normalize → score → analyze → sensitivity → effects → vuln_scan --skip-scan → vuln_scan --skip-scan --validate all --reuse → rootcause_evidence` on the corpus, then `normalize → score → analyze → effects → vuln_scan` (the same two steps) on the Docker Hub sample (`P16_STUDY=sample`).
+3. Runs `normalize → score → analyze → sensitivity → effects → vuln_scan --skip-scan → vuln_scan --skip-scan --validate all --reuse → rootcause_evidence → audit_agreement` on the corpus, then `normalize → score → analyze → effects → vuln_scan` (the same two steps) on the Docker Hub sample (`P16_STUDY=sample`).
 4. Regenerates the figures and the numbers of both paper versions (`paper_numbers.py`, and with `P16_PAPER=jss`) and recomputes them along an independent path (`check_paper.py --numbers`).
 5. Runs `scripts/check_reproduction.py` for the corpus and for the sample, which compares every regenerated result file with the shipped one. Rows are matched in any order and numbers within 1e-9; it exits 1 on any difference.
 
-**Verified** on a fresh copy built only from the two archives (3 December 2026): `reproduced 54/54 result files exactly` for the corpus and `reproduced 31/31 result files exactly` for the Docker Hub sample, and both paper versions' numbers agree with their independent recomputation (319/319 and 525/525); about 4 minutes after the Python environment is set up.
+**Verified** on a fresh copy built only from the two archives (4 December 2026): `reproduced 56/56 result files exactly` for the corpus and `reproduced 31/31 result files exactly` for the Docker Hub sample, and both paper versions' numbers agree with their independent recomputation (319/319 and 529/529); about 6 minutes in total, including setting up the Python environment.
 - The checker is not vacuous: changing one recall value by 0.001, or one character of one component name, is reported as a difference.
 - One sample image (`W-sonarqube`) has no Trivy direct scan: Trivy timed out on it in the study. `--reuse` keeps its recorded row instead of scanning again, so the analysis level needs no Docker.
 - Figures are regenerated but not compared, because PDF and PNG files embed creation dates.
