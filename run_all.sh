@@ -43,6 +43,7 @@ analysis() {
   run scripts/vuln_scan.py --skip-scan
   run scripts/vuln_scan.py --skip-scan --validate all --reuse   # direct-scan baseline from the archived scans
   run scripts/rootcause_evidence.py
+  run scripts/audit_agreement.py        # second rater of the ground-truth audit: Cohen's kappa
   # the Docker Hub sample: same pipeline, its own results/sample/
   run_sample scripts/normalize.py
   run_sample scripts/score.py

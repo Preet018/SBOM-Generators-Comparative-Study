@@ -604,6 +604,15 @@ def build_jss(R: Registry, tables: dict):
         R.add(f"NAudit{w}Auto", a["auto"].get("correct", 0), fint, src, f"audit: {part} confirmed by the automatic rules")
         R.add(f"NAudit{w}Review", a["auto"].get("review", 0), fint, src, f"audit: {part} decided one by one against the evidence")
     R.add("AuditSeed", au["seed"], fint, src, "audit sampling seed")
+    # second, independent rater of the judgment items (scripts/audit_agreement.py)
+    ag = json.loads((T / "gt_audit_agreement.json").read_text(encoding="utf-8"))
+    src = "results/tables/gt_audit_agreement.json"
+    assert ag["items"] == au["components"]["auto"].get("review", 0) + au["matches"]["auto"].get("review", 0)
+    assert not ag["verdicts_changed"]
+    R.add("NAuditRated", ag["items"], fint, src, "audit: judgment items rated by both raters")
+    R.add("NAuditRatersAgree", ag["agree"], fint, src, "audit: judgment items on which the two raters agree")
+    R.add("NAuditRatersDisagree", ag["disagree"], fint, src, "audit: judgment items on which the two raters disagree")
+    R.add("AuditKappa", ag["kappa"], f3, src, "audit: Cohen's kappa between the two raters")
 
     # ---------------- re-check of the root causes on the newest cdxgen (scripts/recheck_versions.py)
     rc = pd.read_csv(T / "rootcause_recheck.csv")
@@ -733,7 +742,7 @@ def table(header: list[str], rows: list[list[str]], spec: str, total_last: bool 
 GROUPS = [  # (title, macro-name prefixes) for the human review list; first match wins
     ("JSS: effect sizes with bootstrap CIs", ("Eff", "NBootstrap", "BootstrapSeed")),
     ("JSS: in-the-wild sample", ("NSample", "Sample")),
-    ("JSS: ground-truth audit and re-check on newer versions", ("NAudit", "AuditSeed", "NRecheck", "RecheckTrivy")),
+    ("JSS: ground-truth audit and re-check on newer versions", ("NAudit", "AuditSeed", "AuditKappa", "NRecheck", "RecheckTrivy")),
     ("JSS: direct image scans (RQ5 baseline)", ("DirectCveRec", "NDirectFailed")),
     ("RQ2: recall per target (lifecycle and base images)", ("RecTgt", "RecApp", "NAppGt")),
     ("Composition of strict errors on images", ("NFpImg", "NJavaMiss")),

@@ -1,0 +1,44 @@
+{
+ "items": 91,
+ "records": 2,
+ "matches": 89,
+ "agree": 88,
+ "disagree": 3,
+ "observed_agreement": 0.967032967032967,
+ "expected_agreement": 0.39910638811737714,
+ "kappa": 0.9451366559485529,
+ "first_labels": {
+  "C": 2,
+  "N": 36,
+  "V": 8,
+  "F": 45
+ },
+ "second_labels": {
+  "C": 2,
+  "V": 11,
+  "N": 33,
+  "F": 45
+ },
+ "second_unsure": 3,
+ "disagreements": {
+  "B060": {
+   "first": "N",
+   "second": "V",
+   "final_verdict": "correct",
+   "how": "The tool reports the release version 3.16.0 and the ground truth the Go pseudo-version of the same (dirty) build. The matcher class alias-noversion covers a renamed component whose version is missing or not comparable, so both labels describe the same lenient match; the verdict and every metric stay unchanged."
+  },
+  "B061": {
+   "first": "N",
+   "second": "V",
+   "final_verdict": "correct",
+   "how": "Neither record has a version; the two differ only in package type (pypi vs generic). The matcher class alias-noversion covers this case, so both labels describe the same lenient match; the verdict and every metric stay unchanged."
+  },
+  "B096": {
+   "first": "N",
+   "second": "V",
+   "final_verdict": "correct",
+   "how": "Same situation as B060 (Prometheus release version 3.16.0 vs the pseudo-version of the same build); the verdict and every metric stay unchanged."
+  }
+ },
+ "verdicts_changed": []
+}

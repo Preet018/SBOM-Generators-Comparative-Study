@@ -335,6 +335,21 @@ def check_jss(L: dict, same) -> None:
         same(f"NAudit{w}Auto", int((a.auto_verdict == "correct").sum()))
         same(f"NAudit{w}Review", int((a.auto_verdict == "review").sum()))
 
+    # --- second rater: agreement and Cohen's kappa, re-derived from the two raters' files
+    sec = pd.read_csv(RESULTS_DIR / "tables" / "gt_audit_second_rater.csv", dtype=str).set_index("id").label.to_dict()
+    recs = set(pd.read_csv(RESULTS_DIR / "tables" / "gt_audit_components.csv").id)
+    mcls = pd.read_csv(RESULTS_DIR / "tables" / "gt_audit_matches.csv").set_index("id")["class"].to_dict()
+    as_label = {"exact": "E", "alias": "N", "alias-noversion": "N", "namespace-diff": "N", "eco-diff": "N",
+                "version-mismatch": "V", "unmatched": "F"}
+    pairs = [("C" if i in recs else as_label[mcls[i]], sec[i]) for i in sorted(rv)]
+    agree = sum(x == y for x, y in pairs)
+    po = agree / len(pairs)
+    pe = sum(sum(x == k for x, _ in pairs) * sum(y == k for _, y in pairs) for k in {p for q in pairs for p in q}) / len(pairs) ** 2
+    same("NAuditRated", len(pairs))
+    same("NAuditRatersAgree", agree)
+    same("NAuditRatersDisagree", len(pairs) - agree)
+    same("AuditKappa", (po - pe) / (1 - pe), tol=1e-12)
+
     # --- re-check on the newer cdxgen: every behaviour row gives the same outcome
     rc = pd.read_csv(RESULTS_DIR / "tables" / "rootcause_recheck.csv")
     beh = rc[~rc.check.str.startswith("code_")]

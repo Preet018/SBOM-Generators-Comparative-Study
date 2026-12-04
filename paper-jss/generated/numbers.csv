@@ -843,6 +843,10 @@ macro,value,printed,source,what
 \NAuditMatchesAuto,60.0,60,results/tables/gt_audit_summary.json,audit: matches confirmed by the automatic rules
 \NAuditMatchesReview,89.0,89,results/tables/gt_audit_summary.json,audit: matches decided one by one against the evidence
 \AuditSeed,16.0,16,results/tables/gt_audit_summary.json,audit sampling seed
+\NAuditRated,91.0,91,results/tables/gt_audit_agreement.json,audit: judgment items rated by both raters
+\NAuditRatersAgree,88.0,88,results/tables/gt_audit_agreement.json,audit: judgment items on which the two raters agree
+\NAuditRatersDisagree,3.0,3,results/tables/gt_audit_agreement.json,audit: judgment items on which the two raters disagree
+\AuditKappa,0.9451366559485529,0.945,results/tables/gt_audit_agreement.json,audit: Cohen's kappa between the two raters
 \NRecheckBehaviours,12.0,12,results/tables/rootcause_recheck.csv,behaviour checks re-run on the newer cdxgen
 \NRecheckUnchanged,12.0,12,results/tables/rootcause_recheck.csv,behaviour checks with the same outcome
 \NRecheckTrivyChecks,5.0,5,results/tables/rootcause_recheck_trivy.csv,Trivy checks re-run on 0.77.0

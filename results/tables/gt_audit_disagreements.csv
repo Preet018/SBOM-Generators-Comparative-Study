@@ -1,0 +1,4 @@
+id,first,second,final_verdict,how
+B060,N,V,correct,"The tool reports the release version 3.16.0 and the ground truth the Go pseudo-version of the same (dirty) build. The matcher class alias-noversion covers a renamed component whose version is missing or not comparable, so both labels describe the same lenient match; the verdict and every metric stay unchanged."
+B061,N,V,correct,"Neither record has a version; the two differ only in package type (pypi vs generic). The matcher class alias-noversion covers this case, so both labels describe the same lenient match; the verdict and every metric stay unchanged."
+B096,N,V,correct,"Same situation as B060 (Prometheus release version 3.16.0 vs the pseudo-version of the same build); the verdict and every metric stay unchanged."

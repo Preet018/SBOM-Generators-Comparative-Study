@@ -38,6 +38,7 @@ function Invoke-Analysis {
     Invoke-Step @("scripts/vuln_scan.py", "--skip-scan")
     Invoke-Step @("scripts/vuln_scan.py", "--skip-scan", "--validate", "all", "--reuse")
     Invoke-Step @("scripts/rootcause_evidence.py")
+    Invoke-Step @("scripts/audit_agreement.py")   # second rater of the ground-truth audit: Cohen's kappa
     # the Docker Hub sample: same pipeline, its own results\sample
     foreach ($a in @(@("scripts/normalize.py"), @("scripts/score.py"), @("scripts/analyze.py"), @("scripts/effects.py"),
                      @("scripts/vuln_scan.py", "--skip-scan"), @("scripts/vuln_scan.py", "--skip-scan", "--validate", "all", "--reuse"))) {

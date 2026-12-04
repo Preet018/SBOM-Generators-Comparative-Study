@@ -259,8 +259,8 @@
   title: "cdxgen: CycloneDX Generator (version 13.2.0)"
   author: "{OWASP CycloneDX}"
   year: 2026
-  url: https://github.com/CycloneDX/cdxgen
-  checked: "2026-11-26"
+  url: https://github.com/cdxgen/cdxgen
+  checked: "2026-12-04 (repository moved from CycloneDX/cdxgen to cdxgen/cdxgen; the old URL redirects)"
   for: "tool under study"
 - key: grype
   manual: misc
@@ -312,6 +312,10 @@
   doi: 10.2466/11.IT.3.1
   title: "The Simple Difference Formula: An Approach to Teaching Nonparametric Correlation"
   for: "matched-pairs rank-biserial correlation (difference of positive and negative rank sums)"
+- key: cohen1960coefficient
+  doi: 10.1177/001316446002000104
+  title: "A Coefficient of Agreement for Nominal Scales"
+  for: "Cohen's kappa between the two raters of the ground-truth audit"
 
 # ---------------------------------------------------------------- added for the JSS version (verified 3 Dec 2026)
 - key: dann2022challenges
