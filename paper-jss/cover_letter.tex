@@ -1,16 +1,32 @@
 %% Cover letter for the JSS submission. Numbers are macros from generated/numbers.tex (checked by check_paper.py).
-\documentclass[11pt]{letter}
-\usepackage[a4paper,margin=2.5cm]{geometry}
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=1.7cm,bottom=1.7cm,left=2.3cm,right=2.3cm]{geometry}
 \usepackage[T1]{fontenc}
+\usepackage{mathptmx}                 % Times, as in the manuscript
+\usepackage{microtype}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
+\urlstyle{same}                       % links in the body font
 \input{generated/numbers}
-\signature{Preet Chandrakar (corresponding author)\\on behalf of all authors}
-\address{International Institute of Information Technology Bangalore\\26/C Electronics City Phase 1, Hosur Road\\Bengaluru 560100, India\\\href{mailto:Preet.Chandrakar@iiitb.ac.in}{Preet.Chandrakar@iiitb.ac.in}}
-\date{5 December 2026}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{\medskipamount}
+\pagestyle{empty}
 \begin{document}
-\begin{letter}{The Editors-in-Chief\\Journal of Systems and Software}
-\opening{Dear Editors,}
+
+{\large\textbf{Preet Chandrakar}}\\
+International Institute of Information Technology Bangalore\\
+26/C Electronics City Phase 1, Hosur Road, Bengaluru 560100, India\\
+\href{mailto:Preet.Chandrakar@iiitb.ac.in}{Preet.Chandrakar@iiitb.ac.in}
+
+5 December 2026
+
+The Editors-in-Chief\\
+Journal of Systems and Software\\
+Elsevier
+
+\textbf{Re: Submission of the manuscript ``A Ground-Truth Study of SBOM Generation for Container Images: Coverage, Root Causes and Vulnerability-Scanning Impact''}
+
+Dear Editors,
 
 We submit the manuscript ``A Ground-Truth Study of SBOM Generation for Container Images: Coverage, Root Causes and Vulnerability-Scanning Impact'' by Chahak Agarwal, Devdeep Sarkar, Preet Chandrakar and B.~Thangaraju for consideration as a research article in the Journal of Systems and Software.
 
@@ -20,10 +36,16 @@ The two most closely related evaluations, by Prado et al.\ and Reichmann et al.\
 
 The manuscript is one page longer than the length recommended in the Guide for Authors, counting the references. The length reflects five research questions, a validated ground truth with an independent second rating of its audit, and the root-cause and upstream-report evidence behind the results.
 
-All data, scripts and results are archived on Zenodo (\url{https://doi.org/10.5281/zenodo.24776426}), and every number in the paper is regenerated from the archived data by the replication package. We would like to take part in the JSS Open Science Initiative.
+All data, scripts and results are archived on Zenodo (\mbox{\url{https://doi.org/10.5281/zenodo.24776426}}), and every number in the paper is regenerated from the archived data by the replication package. We would like to take part in the JSS Open Science Initiative.
 
-This manuscript has not been published and is not under consideration for publication elsewhere. All authors have approved the submitted version and declare no competing interests. The use of generative AI in preparing the manuscript is declared in the manuscript.
+This manuscript has not been published and is not under consideration for publication elsewhere. All authors have approved the submitted version, as has, tacitly or explicitly, the responsible authority at IIIT Bangalore where the work was carried out, and the authors declare no competing interests. If accepted, the article will not be published elsewhere in the same form, in English or in any other language, including electronically, without the written consent of the copyright holder. The use of generative AI in preparing the manuscript is declared in the manuscript.
 
-\closing{Yours sincerely,}
-\end{letter}
+Yours sincerely,
+
+\medskip
+Preet Chandrakar\\
+Corresponding author, on behalf of all authors\\
+International Institute of Information Technology Bangalore\\
+\href{mailto:Preet.Chandrakar@iiitb.ac.in}{Preet.Chandrakar@iiitb.ac.in}
+
 \end{document}
